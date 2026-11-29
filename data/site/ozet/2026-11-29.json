@@ -1,0 +1,138 @@
+{
+  "schema": "phd.ozet/1",
+  "schema_version": 1,
+  "source": "Piyasa Hava Durumu",
+  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
+  "generated_at": "2026-11-29T06:50:07Z",
+  "date": "2026-11-29",
+  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
+  "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
+  "items": [
+    {
+      "konu": "Altın ve emtia",
+      "baslik": "OPEC+ bugün toplanıyor; kaynaklara göre 2027'nin ilk çeyreği için üretim hedeflerinin değişmemesi bekleniyor",
+      "ozet": "Reuters'ın üç kaynağa dayandırdığı habere göre OPEC+ pazar günkü toplantıda 2027'nin ilk çeyreğine ait üretim hedeflerini sabit tutmaya hazırlanıyor. Bakanlar ayrıca gelecekteki kotalara temel olacak ülke bazlı azami kapasite seviyelerini belirleyecek. TASS'a göre video konferans toplantısı Moskova saatiyle 14.00'te (11.00 GMT) başlıyor.",
+      "baslik_en": "OPEC+ meets today; sources expect first-quarter 2027 output targets to stay unchanged",
+      "ozet_en": "Reuters, citing three sources, reported that OPEC+ is set to keep its first-quarter 2027 output targets steady at Sunday's meeting. Ministers are also due to set maximum capacity levels for each member, which will underpin future quotas. According to TASS, the videoconference starts at 2:00 p.m. Moscow time (11:00 GMT).",
+      "kaynaklar": [
+        {
+          "ad": "Oman Observer (Reuters)",
+          "url": "https://www.omanobserver.om/article/1200297/business/opec-set-to-keep-oil-production-targets-steady",
+          "zaman": "2026-11-27T13:00:58Z"
+        },
+        {
+          "ad": "TASS",
+          "url": "https://tass.com/economy/2226495"
+        }
+      ]
+    },
+    {
+      "konu": "Kripto",
+      "baslik": "Bitcoin 60.000 doların altına indi; ABD spot Bitcoin ETF'lerinde kasım çıkışları rekor seviyede",
+      "ozet": "TokenPost'a göre Bitcoin 28 Kasım'da 13.09 UTC itibarıyla 24 saatte yüzde 3,72 düşüşle 59.177 dolardan işlem gördü. Cryptonomist'in Farside verilerine dayandırdığı habere göre ABD spot Bitcoin ETF'lerinden kasımda 27 Kasım'a kadar net 5,78 milyar dolar çıktı; bu tutar haziranda görülen 4,51 milyar dolarlık rekoru aştı.",
+      "baslik_en": "Bitcoin slips below $60,000; November outflows from US spot Bitcoin ETFs at a record",
+      "ozet_en": "According to TokenPost, Bitcoin traded at $59,177 at 13:09 UTC on November 28, down 3.72% over 24 hours. Cryptonomist, citing Farside data, reported net outflows of $5.78 billion from US spot Bitcoin ETFs in November through November 27, exceeding the June record of $4.51 billion.",
+      "kaynaklar": [
+        {
+          "ad": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/64185",
+          "zaman": "2026-11-28T13:11:39Z"
+        },
+        {
+          "ad": "The Cryptonomist",
+          "url": "https://en.cryptonomist.ch/2026/11/28/bitcoin-price-decline-3/",
+          "zaman": "2026-11-28T15:57:38Z"
+        }
+      ]
+    },
+    {
+      "konu": "Asya",
+      "baslik": "Tokyo'da çekirdek enflasyon kasımda yüzde 2,9 ile 16 ayın en yüksek seviyesine çıktı",
+      "ozet": "Reuters'a dayanan habere göre taze gıda hariç Tokyo TÜFE kasımda yıllık yüzde 2,9 arttı; ekimde yüzde 2,6, beklenti yüzde 3,0 idi. Taze gıda ve enerji hariç gösterge yüzde 2,6'dan yüzde 2,5'e geriledi. Habere göre Japonya Merkez Bankası'nın bir sonraki toplantısı 17-18 Aralık'ta.",
+      "baslik_en": "Tokyo core inflation rises to 2.9% in November, a 16-month high",
+      "ozet_en": "According to a report citing Reuters, Tokyo CPI excluding fresh food rose 2.9% year on year in November, up from 2.6% in October and against a 3.0% forecast. The gauge excluding fresh food and energy eased to 2.5% from 2.6%. The report says the Bank of Japan's next policy meeting is on December 17-18.",
+      "kaynaklar": [
+        {
+          "ad": "investingLive",
+          "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/",
+          "zaman": "2026-11-27T00:52:06Z"
+        }
+      ]
+    },
+    {
+      "konu": "Türkiye",
+      "baslik": "2027 bütçesi TBMM Plan ve Bütçe Komisyonu'nda kabul edildi; SPK 26 fonun yeniden işlem görmesine izin verdi",
+      "ozet": "Bloomberg HT'nin 29 Kasım gündemine göre 2027 yılı bütçesi TBMM Plan ve Bütçe Komisyonu'ndan geçti. Aynı derlemeye göre SPK 26 yatırım fonunun yeniden işlem görmesine izin verdi ve TCMB bir elektronik para kuruluşunun faaliyet iznini iptal etti. BIST 100 haftayı yüzde 2,18 yükselişle 10.977 puanda tamamladı.",
+      "baslik_en": "Turkey's 2027 budget clears parliament's Plan and Budget Committee; CMB lets 26 funds resume trading",
+      "ozet_en": "According to Bloomberg HT's November 29 agenda, the 2027 budget was approved by the Turkish parliament's Plan and Budget Committee. The same roundup says the Capital Markets Board allowed 26 investment funds to resume trading and the central bank revoked one e-money institution's operating licence. The BIST 100 ended the week up 2.18% at 10,977 points.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003",
+          "zaman": "2026-11-29T05:59:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Merkez bankaları",
+      "baslik": "ECB'den Nagel: Ek faiz adımı gerekebilir, enflasyon 2027'de de zorlayıcı kalacak",
+      "ozet": "Bloomberg HT'nin aktardığına göre ECB Yönetim Konseyi üyesi ve Bundesbank Başkanı Joachim Nagel, ek faiz adımlarının gerekebileceğini ve enflasyonun 2027'de de zorlayıcı olacağını söyledi. Aynı gündemde TCMB Başkanı Karahan'ın Londra'da dezenflasyon üzerine konuştuğu da yer aldı.",
+      "baslik_en": "ECB's Nagel: further rate action may be needed, inflation to remain challenging in 2027",
+      "ozet_en": "According to Bloomberg HT, ECB Governing Council member and Bundesbank President Joachim Nagel said further rate action may be needed and that inflation will remain challenging in 2027. The same agenda noted that CBRT Governor Karahan spoke on disinflation in London.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003",
+          "zaman": "2026-11-29T05:59:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Dünya ekonomisi",
+      "baslik": "Almanya'nın bütçesi 210 milyar euroluk yeni borçlanmayla onaylandı",
+      "ozet": "Bloomberg HT'nin 29 Kasım gündemine göre Almanya'nın bütçesi 210 milyar euroluk yeni borçlanma içerecek şekilde onaylandı. Aynı derlemeye göre ABD'de cuma günü S&P 500 yüzde 1,6, Nasdaq 100 yüzde 2,6 yükselişle kapandı.",
+      "baslik_en": "Germany's budget approved with 210 billion euros of new borrowing",
+      "ozet_en": "According to Bloomberg HT's November 29 agenda, Germany's budget was approved with 210 billion euros of new borrowing. The same roundup says the S&P 500 closed Friday up 1.6% and the Nasdaq 100 up 2.6%.",
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003",
+          "zaman": "2026-11-29T05:59:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Latin Amerika",
+      "baslik": "Brezilya'da Lula, Trabuco'yu maliye bakanı olarak açıkladı; real yüzde 3,3 değer kazandı",
+      "ozet": "The Rio Times'a göre Bradesco yönetim kurulu başkanı Luiz Carlos Trabuco 2027'den itibaren geçerli olmak üzere maliye bakanlığına getirildi; atamayı Planalto 26 Kasım'da doğruladı. Bloomberg HT'nin gündemine göre bu atamanın ardından Brezilya reali yüzde 3,3 değer kazandı.",
+      "baslik_en": "Brazil's Lula names Trabuco finance minister; real gains 3.3%",
+      "ozet_en": "According to The Rio Times, Bradesco board chairman Luiz Carlos Trabuco was named finance minister effective 2027, with the Planalto confirming the appointment on November 26. Bloomberg HT's agenda reports that the Brazilian real gained 3.3% after the appointment.",
+      "kaynaklar": [
+        {
+          "ad": "The Rio Times",
+          "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/",
+          "zaman": "2026-11-28T04:14:21Z"
+        },
+        {
+          "ad": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003",
+          "zaman": "2026-11-29T05:59:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Şirketler",
+      "baslik": "Codelco üç madende 4,82 milyar dolarlık değer düşüklüğü kaydetti; dokuz ayda 377 milyon dolar zarar",
+      "ozet": "The Rio Times'a göre Şili'nin devlet bakır şirketi Codelco üç madeni için 4,82 milyar dolarlık değer düşüklüğü kaydetti ve dokuz aylık dönemde 377 milyon dolar zarar açıkladı. Aynı habere göre Şili'de işsizlik oranı son verilerde yüzde 10,0 oldu; ekonomistlerin beklentisi yüzde 9,8 idi.",
+      "baslik_en": "Codelco writes down $4.82 billion on three mines; nine-month loss of $377 million",
+      "ozet_en": "According to The Rio Times, Chile's state copper company Codelco wrote down $4.82 billion on three mines and reported a nine-month loss of $377 million. The same report says Chile's unemployment rate reached 10.0% in the latest reading, against 9.8% expected by economists.",
+      "kaynaklar": [
+        {
+          "ad": "The Rio Times",
+          "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/",
+          "zaman": "2026-11-28T04:14:21Z"
+        }
+      ]
+    }
+  ]
+}
