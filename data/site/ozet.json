@@ -3,135 +3,80 @@
   "schema_version": 1,
   "source": "Piyasa Hava Durumu",
   "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
-  "generated_at": "2026-11-29T06:50:07Z",
-  "date": "2026-11-29",
+  "generated_at": "2026-11-30T06:52:15Z",
+  "date": "2026-11-30",
   "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
   "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
   "items": [
     {
-      "konu": "Altın ve emtia",
-      "baslik": "OPEC+ bugün toplanıyor; kaynaklara göre 2027'nin ilk çeyreği için üretim hedeflerinin değişmemesi bekleniyor",
-      "ozet": "Reuters'ın üç kaynağa dayandırdığı habere göre OPEC+ pazar günkü toplantıda 2027'nin ilk çeyreğine ait üretim hedeflerini sabit tutmaya hazırlanıyor. Bakanlar ayrıca gelecekteki kotalara temel olacak ülke bazlı azami kapasite seviyelerini belirleyecek. TASS'a göre video konferans toplantısı Moskova saatiyle 14.00'te (11.00 GMT) başlıyor.",
-      "baslik_en": "OPEC+ meets today; sources expect first-quarter 2027 output targets to stay unchanged",
-      "ozet_en": "Reuters, citing three sources, reported that OPEC+ is set to keep its first-quarter 2027 output targets steady at Sunday's meeting. Ministers are also due to set maximum capacity levels for each member, which will underpin future quotas. According to TASS, the videoconference starts at 2:00 p.m. Moscow time (11:00 GMT).",
+      "konu": "Merkez bankaları",
+      "baslik": "BoJ Başkanı Ueda: Aralık toplantısı dahil her toplantıda uygun politika kararı verilecek",
+      "ozet": "Reuters'ın haberine göre Ueda, Nagoya'daki konuşmasında BoJ'nin gelişmeleri ayrıntılı inceleyip bir sonraki toplantı dahil her toplantıda uygun kararı vereceğini söyledi. Ueda, temel enflasyonun yüzde 2 hedefine kabaca ulaştığını ve yendeki son değer kaybının fiyatları yukarı itebileceğini belirtti. Politika faizi yüzde 1,25; bir sonraki toplantı 17-18 Aralık'ta.",
+      "baslik_en": "BoJ Governor Ueda: policy decisions will be made as appropriate at each meeting, including December",
+      "ozet_en": "According to Reuters, Ueda told business leaders in Nagoya that the BoJ will analyse developments thoroughly and decide policy as appropriate at each meeting, including the next one. He said underlying inflation has roughly reached the 2% target and that the yen's recent depreciation could push up prices. The policy rate is 1.25%; the next meeting is on 17-18 December.",
       "kaynaklar": [
-        {
-          "ad": "Oman Observer (Reuters)",
-          "url": "https://www.omanobserver.om/article/1200297/business/opec-set-to-keep-oil-production-targets-steady",
-          "zaman": "2026-11-27T13:00:58Z"
-        },
-        {
-          "ad": "TASS",
-          "url": "https://tass.com/economy/2226495"
-        }
-      ]
-    },
-    {
-      "konu": "Kripto",
-      "baslik": "Bitcoin 60.000 doların altına indi; ABD spot Bitcoin ETF'lerinde kasım çıkışları rekor seviyede",
-      "ozet": "TokenPost'a göre Bitcoin 28 Kasım'da 13.09 UTC itibarıyla 24 saatte yüzde 3,72 düşüşle 59.177 dolardan işlem gördü. Cryptonomist'in Farside verilerine dayandırdığı habere göre ABD spot Bitcoin ETF'lerinden kasımda 27 Kasım'a kadar net 5,78 milyar dolar çıktı; bu tutar haziranda görülen 4,51 milyar dolarlık rekoru aştı.",
-      "baslik_en": "Bitcoin slips below $60,000; November outflows from US spot Bitcoin ETFs at a record",
-      "ozet_en": "According to TokenPost, Bitcoin traded at $59,177 at 13:09 UTC on November 28, down 3.72% over 24 hours. Cryptonomist, citing Farside data, reported net outflows of $5.78 billion from US spot Bitcoin ETFs in November through November 27, exceeding the June record of $4.51 billion.",
-      "kaynaklar": [
-        {
-          "ad": "TokenPost",
-          "url": "https://www.tokenpost.com/news/investing/64185",
-          "zaman": "2026-11-28T13:11:39Z"
-        },
-        {
-          "ad": "The Cryptonomist",
-          "url": "https://en.cryptonomist.ch/2026/11/28/bitcoin-price-decline-3/",
-          "zaman": "2026-11-28T15:57:38Z"
-        }
-      ]
-    },
-    {
-      "konu": "Asya",
-      "baslik": "Tokyo'da çekirdek enflasyon kasımda yüzde 2,9 ile 16 ayın en yüksek seviyesine çıktı",
-      "ozet": "Reuters'a dayanan habere göre taze gıda hariç Tokyo TÜFE kasımda yıllık yüzde 2,9 arttı; ekimde yüzde 2,6, beklenti yüzde 3,0 idi. Taze gıda ve enerji hariç gösterge yüzde 2,6'dan yüzde 2,5'e geriledi. Habere göre Japonya Merkez Bankası'nın bir sonraki toplantısı 17-18 Aralık'ta.",
-      "baslik_en": "Tokyo core inflation rises to 2.9% in November, a 16-month high",
-      "ozet_en": "According to a report citing Reuters, Tokyo CPI excluding fresh food rose 2.9% year on year in November, up from 2.6% in October and against a 3.0% forecast. The gauge excluding fresh food and energy eased to 2.5% from 2.6%. The report says the Bank of Japan's next policy meeting is on December 17-18.",
-      "kaynaklar": [
-        {
-          "ad": "investingLive",
-          "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/",
-          "zaman": "2026-11-27T00:52:06Z"
-        }
-      ]
-    },
-    {
-      "konu": "Türkiye",
-      "baslik": "2027 bütçesi TBMM Plan ve Bütçe Komisyonu'nda kabul edildi; SPK 26 fonun yeniden işlem görmesine izin verdi",
-      "ozet": "Bloomberg HT'nin 29 Kasım gündemine göre 2027 yılı bütçesi TBMM Plan ve Bütçe Komisyonu'ndan geçti. Aynı derlemeye göre SPK 26 yatırım fonunun yeniden işlem görmesine izin verdi ve TCMB bir elektronik para kuruluşunun faaliyet iznini iptal etti. BIST 100 haftayı yüzde 2,18 yükselişle 10.977 puanda tamamladı.",
-      "baslik_en": "Turkey's 2027 budget clears parliament's Plan and Budget Committee; CMB lets 26 funds resume trading",
-      "ozet_en": "According to Bloomberg HT's November 29 agenda, the 2027 budget was approved by the Turkish parliament's Plan and Budget Committee. The same roundup says the Capital Markets Board allowed 26 investment funds to resume trading and the central bank revoked one e-money institution's operating licence. The BIST 100 ended the week up 2.18% at 10,977 points.",
-      "kaynaklar": [
-        {
-          "ad": "Bloomberg HT",
-          "url": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003",
-          "zaman": "2026-11-29T05:59:00Z"
-        }
+        {"ad": "The Edge Malaysia (Reuters)", "url": "https://theedgemalaysia.com/node/827819", "zaman": "2026-11-30T02:14:27Z"},
+        {"ad": "KELO (Reuters)", "url": "https://kelo.com/2026/11/29/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says/"}
       ]
     },
     {
       "konu": "Merkez bankaları",
-      "baslik": "ECB'den Nagel: Ek faiz adımı gerekebilir, enflasyon 2027'de de zorlayıcı kalacak",
-      "ozet": "Bloomberg HT'nin aktardığına göre ECB Yönetim Konseyi üyesi ve Bundesbank Başkanı Joachim Nagel, ek faiz adımlarının gerekebileceğini ve enflasyonun 2027'de de zorlayıcı olacağını söyledi. Aynı gündemde TCMB Başkanı Karahan'ın Londra'da dezenflasyon üzerine konuştuğu da yer aldı.",
-      "baslik_en": "ECB's Nagel: further rate action may be needed, inflation to remain challenging in 2027",
-      "ozet_en": "According to Bloomberg HT, ECB Governing Council member and Bundesbank President Joachim Nagel said further rate action may be needed and that inflation will remain challenging in 2027. The same agenda noted that CBRT Governor Karahan spoke on disinflation in London.",
+      "baslik": "Fed, 8-9 Aralık toplantısı öncesi sessizlik dönemine girdi",
+      "ozet": "The National'ın haberine göre Fed'in sessizlik dönemi 28 Kasım'dan 10 Aralık'a kadar sürüyor. Habere göre CME Group verileri, 8-9 Aralık toplantısında 25 baz puanlık faiz artışının yaygın olarak fiyatlandığını gösteriyor. Fed'in tercih ettiği enflasyon göstergesi ekimde yıllık yüzde 3,8, çekirdek gösterge yüzde 3,3 arttı.",
+      "baslik_en": "Fed enters its quiet period ahead of the December 8-9 meeting",
+      "ozet_en": "According to The National, the Fed's blackout period runs from 28 November to 10 December. The report says CME Group data show a 25 basis point rate increase widely expected at the December 8-9 meeting. The Fed's preferred inflation gauge rose at a 3.8% annual pace in October, with the core measure up 3.3%.",
       "kaynaklar": [
-        {
-          "ad": "Bloomberg HT",
-          "url": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003",
-          "zaman": "2026-11-29T05:59:00Z"
-        }
+        {"ad": "The National", "url": "https://www.thenationalnews.com/business/economy/2026/11/29/us-fed-enters-quiet-period-as-policymakers-see-inflation-broadening/", "zaman": "2026-11-29T17:17:38Z"}
       ]
     },
     {
-      "konu": "Dünya ekonomisi",
-      "baslik": "Almanya'nın bütçesi 210 milyar euroluk yeni borçlanmayla onaylandı",
-      "ozet": "Bloomberg HT'nin 29 Kasım gündemine göre Almanya'nın bütçesi 210 milyar euroluk yeni borçlanma içerecek şekilde onaylandı. Aynı derlemeye göre ABD'de cuma günü S&P 500 yüzde 1,6, Nasdaq 100 yüzde 2,6 yükselişle kapandı.",
-      "baslik_en": "Germany's budget approved with 210 billion euros of new borrowing",
-      "ozet_en": "According to Bloomberg HT's November 29 agenda, Germany's budget was approved with 210 billion euros of new borrowing. The same roundup says the S&P 500 closed Friday up 1.6% and the Nasdaq 100 up 2.6%.",
+      "konu": "Altın ve emtia",
+      "baslik": "OPEC+'ın yedi üyesi toplantıyı 2027 üretim hedeflerini açıklamadan tamamladı",
+      "ozet": "AP'nin haberine göre Suudi Arabistan ve Rusya'nın da aralarında bulunduğu yedi OPEC+ üyesi pazar günü video konferansla toplandı; üretim hedeflerinde değişiklik duyurulmadı ve 2027 planları açıklanmadı. Açıklamada enerji altyapısına saldırılar ve deniz yollarındaki aksamalar anıldı. Brent cuma günü varil başına 90,84 dolardan kapanmıştı.",
+      "baslik_en": "Seven OPEC+ members end meeting without disclosing 2027 production targets",
+      "ozet_en": "According to AP, seven OPEC+ members including Saudi Arabia and Russia met by videoconference on Sunday; no change to output targets was announced and 2027 plans were not disclosed. Their statement cited attacks on energy infrastructure and disruption of maritime routes. Brent settled at $90.84 a barrel on Friday.",
       "kaynaklar": [
-        {
-          "ad": "Bloomberg HT",
-          "url": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003",
-          "zaman": "2026-11-29T05:59:00Z"
-        }
+        {"ad": "Business Standard (AP)", "url": "https://www.business-standard.com/world-news/major-opec-members-end-meeting-without-disclosing-2027-production-targets-126113000028_1.html", "zaman": "2026-11-30T02:29:00Z"}
       ]
     },
     {
-      "konu": "Latin Amerika",
-      "baslik": "Brezilya'da Lula, Trabuco'yu maliye bakanı olarak açıkladı; real yüzde 3,3 değer kazandı",
-      "ozet": "The Rio Times'a göre Bradesco yönetim kurulu başkanı Luiz Carlos Trabuco 2027'den itibaren geçerli olmak üzere maliye bakanlığına getirildi; atamayı Planalto 26 Kasım'da doğruladı. Bloomberg HT'nin gündemine göre bu atamanın ardından Brezilya reali yüzde 3,3 değer kazandı.",
-      "baslik_en": "Brazil's Lula names Trabuco finance minister; real gains 3.3%",
-      "ozet_en": "According to The Rio Times, Bradesco board chairman Luiz Carlos Trabuco was named finance minister effective 2027, with the Planalto confirming the appointment on November 26. Bloomberg HT's agenda reports that the Brazilian real gained 3.3% after the appointment.",
+      "konu": "Altın ve emtia",
+      "baslik": "COMEX'te altın ons başına 3.663,20 dolar, gümüş 43,67 dolar seviyesinde",
+      "ozet": "Upstox'un piyasa takibine göre COMEX altın vadelisi önceki kapanışa göre yüzde 0,65 artışla ons başına 3.663,20 dolardan işlem gördü; son beş seansta artış yüzde 4'ü aştı. Aynı kaynağa göre COMEX gümüş yüzde 1,18 artışla 43,67 dolara çıktı ve beş seansta yüzde 6,3 yükseldi.",
+      "baslik_en": "COMEX gold at $3,663.20 an ounce, silver at $43.67",
+      "ozet_en": "According to Upstox's market tracker, COMEX gold futures traded at $3,663.20 an ounce, up 0.65% from the previous close, with gains of more than 4% over five sessions. The same source put COMEX silver at $43.67, up 1.18%, and up 6.3% over five sessions.",
       "kaynaklar": [
-        {
-          "ad": "The Rio Times",
-          "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/",
-          "zaman": "2026-11-28T04:14:21Z"
-        },
-        {
-          "ad": "Bloomberg HT",
-          "url": "https://www.bloomberght.com/ekonomi-ve-siyaset-gundemi-29-kasim-2026-3796003",
-          "zaman": "2026-11-29T05:59:00Z"
-        }
+        {"ad": "Upstox", "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/", "zaman": "2026-11-30T06:05:00Z"}
+      ]
+    },
+    {
+      "konu": "Asya",
+      "baslik": "Çin'de resmî imalat PMI kasımda 49,4'e çıktı, ikinci ay 50'nin altında kaldı",
+      "ozet": "Çin Ulusal İstatistik Bürosu (NBS) verilerini aktaran ActionForex'e göre imalat PMI ekimdeki 49,3'ten 49,4'e yükseldi, imalat dışı PMI 49,7'de sabit kaldı. Bileşik PMI 49,7'den 50,0'a çıktı; üretim alt endeksi 50,5'e yükselirken yeni siparişler 49,4'te kaldı.",
+      "baslik_en": "China's official manufacturing PMI rises to 49.4 in November, below 50 for a second month",
+      "ozet_en": "According to ActionForex, citing National Bureau of Statistics data, the manufacturing PMI rose to 49.4 from 49.3 in October, while the non-manufacturing PMI held at 49.7. The composite PMI rose to 50.0 from 49.7; the production sub-index climbed to 50.5 while new orders stayed at 49.4.",
+      "kaynaklar": [
+        {"ad": "ActionForex", "url": "https://www.actionforex.com/live-comments/662461-china-pmi-manufacturing-edges-up-to-49-4-production-recovers-but-demand-lags/", "zaman": "2026-11-30T03:57:00Z"}
+      ]
+    },
+    {
+      "konu": "Kripto",
+      "baslik": "ABD spot Bitcoin ETF'lerinden kasımda 5,78 milyar dolar çıkış; Bitcoin bir ayda yüzde 26,3 düştü",
+      "ozet": "crypto.news'in Farside Investors verilerine dayanan haberine göre ABD spot Bitcoin ETF'lerinden kasımda net 5,78 milyar dolar çıktı; bu, haziranın 4,51 milyar dolarlık rekorunu geçti. Habere göre Bitcoin 28 Ekim–27 Kasım arasında yüzde 26,3 düşerek 59.857 dolardan kapandı.",
+      "baslik_en": "US spot Bitcoin ETFs see $5.78 billion of November outflows; Bitcoin down 26.3% in a month",
+      "ozet_en": "According to crypto.news, citing Farside Investors data, US spot Bitcoin ETFs recorded net outflows of $5.78 billion in November, surpassing June's $4.51 billion record. The report says Bitcoin fell 26.3% between 28 October and 27 November, closing at $59,857.",
+      "kaynaklar": [
+        {"ad": "crypto.news", "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/", "zaman": "2026-11-28T07:09:48Z"}
       ]
     },
     {
       "konu": "Şirketler",
-      "baslik": "Codelco üç madende 4,82 milyar dolarlık değer düşüklüğü kaydetti; dokuz ayda 377 milyon dolar zarar",
-      "ozet": "The Rio Times'a göre Şili'nin devlet bakır şirketi Codelco üç madeni için 4,82 milyar dolarlık değer düşüklüğü kaydetti ve dokuz aylık dönemde 377 milyon dolar zarar açıkladı. Aynı habere göre Şili'de işsizlik oranı son verilerde yüzde 10,0 oldu; ekonomistlerin beklentisi yüzde 9,8 idi.",
-      "baslik_en": "Codelco writes down $4.82 billion on three mines; nine-month loss of $377 million",
-      "ozet_en": "According to The Rio Times, Chile's state copper company Codelco wrote down $4.82 billion on three mines and reported a nine-month loss of $377 million. The same report says Chile's unemployment rate reached 10.0% in the latest reading, against 9.8% expected by economists.",
+      "baslik": "Aksa Enerji: Dört yenilenebilir santral 2027'de YEKDEM kapsamında dolar bazlı fiyatla elektrik satacak",
+      "ozet": "KAP açıklamalarını derleyen Borsa Gündem'e göre Aksa Enerji (AKSEN), depolamalı dört GES/RES santralinden 2027'de YEKDEM kapsamında ABD doları bazlı sabit fiyat garantisiyle elektrik satışı yapacağını bildirdi. Şirketin beklentisine göre ortalama satış fiyatı depolamalı GES'lerde megavatsaat başına 75 dolar, RES'lerde 61 dolar olacak.",
+      "baslik_en": "Aksa Enerji: four renewable plants to supply power under YEKDEM in 2027 at a dollar-based price",
+      "ozet_en": "According to Borsa Gündem, which compiles KAP disclosures, Aksa Enerji (AKSEN) said four storage-equipped solar and wind plants will supply electricity in 2027 under YEKDEM with a US dollar-based fixed price guarantee. The company expects average prices of $75 per megawatt-hour for the storage-equipped solar plants and $61 for wind.",
       "kaynaklar": [
-        {
-          "ad": "The Rio Times",
-          "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-november-28-2026/",
-          "zaman": "2026-11-28T04:14:21Z"
-        }
+        {"ad": "Borsa Gündem", "url": "https://www.borsagundem.com.tr/borsa-istanbul-sirket-haberleri-30-kasim", "zaman": "2026-11-30T06:15:00Z"}
       ]
     }
   ]
