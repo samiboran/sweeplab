@@ -3,80 +3,116 @@
   "schema_version": 1,
   "source": "Piyasa Hava Durumu",
   "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
-  "generated_at": "2026-11-30T06:52:15Z",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-01T06:55:15Z",
+  "date": "2026-12-01",
   "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
   "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
   "items": [
     {
       "konu": "Merkez bankaları",
-      "baslik": "BoJ Başkanı Ueda: Aralık toplantısı dahil her toplantıda uygun politika kararı verilecek",
-      "ozet": "Reuters'ın haberine göre Ueda, Nagoya'daki konuşmasında BoJ'nin gelişmeleri ayrıntılı inceleyip bir sonraki toplantı dahil her toplantıda uygun kararı vereceğini söyledi. Ueda, temel enflasyonun yüzde 2 hedefine kabaca ulaştığını ve yendeki son değer kaybının fiyatları yukarı itebileceğini belirtti. Politika faizi yüzde 1,25; bir sonraki toplantı 17-18 Aralık'ta.",
-      "baslik_en": "BoJ Governor Ueda: policy decisions will be made as appropriate at each meeting, including December",
-      "ozet_en": "According to Reuters, Ueda told business leaders in Nagoya that the BoJ will analyse developments thoroughly and decide policy as appropriate at each meeting, including the next one. He said underlying inflation has roughly reached the 2% target and that the yen's recent depreciation could push up prices. The policy rate is 1.25%; the next meeting is on 17-18 December.",
+      "baslik": "BoJ Başkanı Ueda: Gevşek finansal koşullar altında politika faizini artırmaya devam etmeliyiz",
+      "ozet": "Seoul Economic Daily'nin Nikkei'ye dayandırdığı habere göre Kazuo Ueda 30 Kasım'da Nagoya'da yaptığı konuşmada %2 enflasyonun kalıcı biçimde sağlanması gerektiğini ve faiz artışlarının sürmesi gerektiğini söyledi. Habere göre politika faizi %1,25; gecelik endeksli swaplar aralıkta 25 baz puanlık artışa %86,4 olasılık veriyordu.",
+      "baslik_en": "BoJ Governor Ueda: policy rate should keep rising given accommodative financial conditions",
+      "ozet_en": "According to Seoul Economic Daily, citing Nikkei, Kazuo Ueda said in Nagoya on 30 November that 2% inflation must be achieved on a sustained basis and that rate increases should continue. The report puts the policy rate at 1.25%, with overnight index swaps pricing an 86.4% probability of a 25 bp hike in December.",
       "kaynaklar": [
-        {"ad": "The Edge Malaysia (Reuters)", "url": "https://theedgemalaysia.com/node/827819", "zaman": "2026-11-30T02:14:27Z"},
-        {"ad": "KELO (Reuters)", "url": "https://kelo.com/2026/11/29/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says/"}
-      ]
-    },
-    {
-      "konu": "Merkez bankaları",
-      "baslik": "Fed, 8-9 Aralık toplantısı öncesi sessizlik dönemine girdi",
-      "ozet": "The National'ın haberine göre Fed'in sessizlik dönemi 28 Kasım'dan 10 Aralık'a kadar sürüyor. Habere göre CME Group verileri, 8-9 Aralık toplantısında 25 baz puanlık faiz artışının yaygın olarak fiyatlandığını gösteriyor. Fed'in tercih ettiği enflasyon göstergesi ekimde yıllık yüzde 3,8, çekirdek gösterge yüzde 3,3 arttı.",
-      "baslik_en": "Fed enters its quiet period ahead of the December 8-9 meeting",
-      "ozet_en": "According to The National, the Fed's blackout period runs from 28 November to 10 December. The report says CME Group data show a 25 basis point rate increase widely expected at the December 8-9 meeting. The Fed's preferred inflation gauge rose at a 3.8% annual pace in October, with the core measure up 3.3%.",
-      "kaynaklar": [
-        {"ad": "The National", "url": "https://www.thenationalnews.com/business/economy/2026/11/29/us-fed-enters-quiet-period-as-policymakers-see-inflation-broadening/", "zaman": "2026-11-29T17:17:38Z"}
+        {
+          "ad": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/11/30/boj-chief-signals-further-rate-hikes-boosting-december-odds",
+          "zaman": "2026-11-30T06:54:20Z"
+        }
       ]
     },
     {
       "konu": "Altın ve emtia",
-      "baslik": "OPEC+'ın yedi üyesi toplantıyı 2027 üretim hedeflerini açıklamadan tamamladı",
-      "ozet": "AP'nin haberine göre Suudi Arabistan ve Rusya'nın da aralarında bulunduğu yedi OPEC+ üyesi pazar günü video konferansla toplandı; üretim hedeflerinde değişiklik duyurulmadı ve 2027 planları açıklanmadı. Açıklamada enerji altyapısına saldırılar ve deniz yollarındaki aksamalar anıldı. Brent cuma günü varil başına 90,84 dolardan kapanmıştı.",
-      "baslik_en": "Seven OPEC+ members end meeting without disclosing 2027 production targets",
-      "ozet_en": "According to AP, seven OPEC+ members including Saudi Arabia and Russia met by videoconference on Sunday; no change to output targets was announced and 2027 plans were not disclosed. Their statement cited attacks on energy infrastructure and disruption of maritime routes. Brent settled at $90.84 a barrel on Friday.",
+      "baslik": "Brent 90 doların üzerinde; Irak OPEC üyeliğini askıya alma niyetini yalanladı",
+      "ozet": "Reuters'ın Profit'te yayımlanan haberine göre Brent vadelisi Salı sabahı 22 sent artışla varil başına 90,66 dolara, WTI 82,52 dolara çıktı; iki gösterge de kasımı kayıpla kapattı. Habere göre ANZ, Hürmüz Boğazı'ndaki gemi saldırılarına dikkat çekti; Irak ise Pazartesi günü OPEC üyeliğini askıya alma niyeti olmadığını açıkladı.",
+      "baslik_en": "Brent holds above $90; Iraq denies plan to suspend OPEC membership",
+      "ozet_en": "According to a Reuters report carried by Profit, Brent futures rose 22 cents to $90.66 a barrel on Tuesday morning and WTI reached $82.52; both benchmarks posted monthly losses in November. The report says ANZ pointed to attacks on vessels in the Strait of Hormuz, while Iraq denied on Monday any intention to suspend its OPEC membership.",
       "kaynaklar": [
-        {"ad": "Business Standard (AP)", "url": "https://www.business-standard.com/world-news/major-opec-members-end-meeting-without-disclosing-2027-production-targets-126113000028_1.html", "zaman": "2026-11-30T02:29:00Z"}
+        {
+          "ad": "Profit (Reuters)",
+          "url": "https://profit.pakistantoday.com.pk/2026/12/01/oil-edges-higher-as-middle-east-disruptions-counter-supply-glut-concern",
+          "zaman": "2026-12-01T01:56:55Z"
+        },
+        {
+          "ad": "APA",
+          "url": "https://en.apa.az/energy-and-industry/oil-prices-rise-on-global-markets-539443",
+          "zaman": "2026-12-01T04:41:00Z"
+        }
       ]
     },
     {
       "konu": "Altın ve emtia",
-      "baslik": "COMEX'te altın ons başına 3.663,20 dolar, gümüş 43,67 dolar seviyesinde",
-      "ozet": "Upstox'un piyasa takibine göre COMEX altın vadelisi önceki kapanışa göre yüzde 0,65 artışla ons başına 3.663,20 dolardan işlem gördü; son beş seansta artış yüzde 4'ü aştı. Aynı kaynağa göre COMEX gümüş yüzde 1,18 artışla 43,67 dolara çıktı ve beş seansta yüzde 6,3 yükseldi.",
-      "baslik_en": "COMEX gold at $3,663.20 an ounce, silver at $43.67",
-      "ozet_en": "According to Upstox's market tracker, COMEX gold futures traded at $3,663.20 an ounce, up 0.65% from the previous close, with gains of more than 4% over five sessions. The same source put COMEX silver at $43.67, up 1.18%, and up 6.3% over five sessions.",
+      "baslik": "Spot altın ons başına 3.600 dolar civarına geriledi",
+      "ozet": "Goodreturns'ün canlı yayınına göre spot altın 1 Aralık sabahı yaklaşık %1 düşüşle ons başına 3.603 dolar dolayında işlem gördü, spot gümüş 43 dolar civarındaydı. Haber, düşüşü güçlenen dolara ve Fed'in aralıkta 25 baz puan faiz artırabileceği beklentisine bağladı.",
+      "baslik_en": "Spot gold slips to around $3,600 an ounce",
+      "ozet_en": "According to Goodreturns' live coverage, spot gold traded around $3,603 an ounce on the morning of 1 December, down about 1%, with spot silver near $43. The report attributed the decline to a stronger US dollar and expectations of a 25 bp Fed rate increase in December.",
       "kaynaklar": [
-        {"ad": "Upstox", "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-30-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullions-silver-prices-today-gold-city-prices/liveblog-204132/", "zaman": "2026-11-30T06:05:00Z"}
+        {
+          "ad": "Goodreturns",
+          "url": "https://www.goodreturns.in/news/gold-silver-rates-today-1-12-2026-live-updates-spot-gold-mcx-gold-silver-price-24k-22k-18k-gold-rate-1550625.html",
+          "zaman": "2026-12-01T06:21:00Z"
+        }
       ]
     },
     {
       "konu": "Asya",
-      "baslik": "Çin'de resmî imalat PMI kasımda 49,4'e çıktı, ikinci ay 50'nin altında kaldı",
-      "ozet": "Çin Ulusal İstatistik Bürosu (NBS) verilerini aktaran ActionForex'e göre imalat PMI ekimdeki 49,3'ten 49,4'e yükseldi, imalat dışı PMI 49,7'de sabit kaldı. Bileşik PMI 49,7'den 50,0'a çıktı; üretim alt endeksi 50,5'e yükselirken yeni siparişler 49,4'te kaldı.",
-      "baslik_en": "China's official manufacturing PMI rises to 49.4 in November, below 50 for a second month",
-      "ozet_en": "According to ActionForex, citing National Bureau of Statistics data, the manufacturing PMI rose to 49.4 from 49.3 in October, while the non-manufacturing PMI held at 49.7. The composite PMI rose to 50.0 from 49.7; the production sub-index climbed to 50.5 while new orders stayed at 49.4.",
+      "baslik": "Çin'de RatingDog imalat PMI kasımda 51,6'ya geriledi",
+      "ozet": "EconoTimes'ın haberine göre RatingDog Çin Genel İmalat PMI kasımda 51,6 oldu; endeks ekimde 52,0, eylülde 52,1 seviyesindeydi. Endeks 50 eşiğinin üzerinde kalarak büyüme bölgesindeki konumunu korudu.",
+      "baslik_en": "China's RatingDog manufacturing PMI eases to 51.6 in November",
+      "ozet_en": "According to EconoTimes, the RatingDog China General Manufacturing PMI came in at 51.6 in November, compared with 52.0 in October and 52.1 in September. The index stayed above the 50 threshold that separates expansion from contraction.",
       "kaynaklar": [
-        {"ad": "ActionForex", "url": "https://www.actionforex.com/live-comments/662461-china-pmi-manufacturing-edges-up-to-49-4-production-recovers-but-demand-lags/", "zaman": "2026-11-30T03:57:00Z"}
+        {
+          "ad": "EconoTimes",
+          "url": "https://econotimes.com/RatingDog-s-China-General-Manufacturing-PMI-Eases-to-51-6-in-November-2026-1781997",
+          "zaman": "2026-12-01T05:43:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Dünya ekonomisi",
+      "baslik": "ABD borsaları kasımın son işlem gününü yükselişle kapattı; Nasdaq %1,45 arttı",
+      "ozet": "Fox Business'ın FactSet verilerine dayanan haberine göre 30 Kasım'da S&P 500 %0,65 artışla 7.344,73'te, Nasdaq %1,45 artışla 24.479,21'de, Dow Jones %0,10 artışla 50.823,73'te kapandı. Habere göre S&P 500 kasımı yaklaşık %2,51 kayıpla tamamladı; ay sonundaki toparlanma Nvidia yönetiminin Jensen Huang'ı yeniden CEO yapmasına bağlandı.",
+      "baslik_en": "US stocks end November's final session higher; Nasdaq up 1.45%",
+      "ozet_en": "According to Fox Business, citing FactSet data, on 30 November the S&P 500 closed up 0.65% at 7,344.73, the Nasdaq rose 1.45% to 24,479.21 and the Dow added 0.10% to 50,823.73. The report says the S&P 500 ended November down about 2.51%, linking the late-month rebound to Nvidia's board reinstating Jensen Huang as CEO.",
+      "kaynaklar": [
+        {
+          "ad": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026",
+          "zaman": "2026-11-30T21:20:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Latin Amerika",
+      "baslik": "Brezilya Focus anketi: 2027 enflasyon ve Selic beklentileri yükseldi",
+      "ozet": "Rio Times'ın Brezilya Merkez Bankası Focus anketine dayanan haberine göre 2027 IPCA enflasyon medyan beklentisi bir ayda %4,76'dan %5,19'a, 2027 sonu Selic beklentisi %12,50'den %13,00'e çıktı. Aynı habere göre 2026 büyüme beklentisi %1,70'e indi; Ibovespa 30 Kasım'da %1,01 yükseldi ve Luiz Carlos Trabuco 2027'den itibaren maliye bakanı olarak teyit edildi.",
+      "baslik_en": "Brazil Focus survey: 2027 inflation and Selic expectations rise",
+      "ozet_en": "According to Rio Times, citing the central bank's Focus survey, the median 2027 IPCA inflation forecast rose from 4.76% to 5.19% over a month and the end-2027 Selic forecast from 12.50% to 13.00%. The reports say the 2026 growth forecast eased to 1.70%, the Ibovespa rose 1.01% on 30 November, and Luiz Carlos Trabuco was confirmed as finance minister from 2027.",
+      "kaynaklar": [
+        {
+          "ad": "Rio Times",
+          "url": "https://www.riotimesonline.com/brazil-economists-lift-inflation-forecasts-focus-30-nov-2026",
+          "zaman": "2026-11-30T18:15:47Z"
+        },
+        {
+          "ad": "Rio Times",
+          "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-monday-november-30-2026/"
+        }
       ]
     },
     {
       "konu": "Kripto",
-      "baslik": "ABD spot Bitcoin ETF'lerinden kasımda 5,78 milyar dolar çıkış; Bitcoin bir ayda yüzde 26,3 düştü",
-      "ozet": "crypto.news'in Farside Investors verilerine dayanan haberine göre ABD spot Bitcoin ETF'lerinden kasımda net 5,78 milyar dolar çıktı; bu, haziranın 4,51 milyar dolarlık rekorunu geçti. Habere göre Bitcoin 28 Ekim–27 Kasım arasında yüzde 26,3 düşerek 59.857 dolardan kapandı.",
-      "baslik_en": "US spot Bitcoin ETFs see $5.78 billion of November outflows; Bitcoin down 26.3% in a month",
-      "ozet_en": "According to crypto.news, citing Farside Investors data, US spot Bitcoin ETFs recorded net outflows of $5.78 billion in November, surpassing June's $4.51 billion record. The report says Bitcoin fell 26.3% between 28 October and 27 November, closing at $59,857.",
+      "baslik": "Bitcoin 60 bin doların üzerinde; toplam kripto piyasa değeri 2,07 trilyon dolar",
+      "ozet": "CoinCodex'in 06:00 UTC itibarıyla yayımladığı günlük rapora göre Bitcoin son 24 saatte %0,60 artışla 60.465 dolardan, Ether %1,40 artışla 1.696,04 dolardan işlem gördü. Rapora göre toplam kripto piyasa değeri %1,28 artışla 2,07 trilyon dolara çıktı ve Bitcoin'in piyasa payı %58,91 oldu.",
+      "baslik_en": "Bitcoin above $60,000; total crypto market value at $2.07 trillion",
+      "ozet_en": "According to CoinCodex's daily report as of 06:00 UTC, Bitcoin traded at $60,465, up 0.60% over 24 hours, and Ether at $1,696.04, up 1.40%. The report says total crypto market capitalisation rose 1.28% to $2.07 trillion, with Bitcoin's dominance at 58.91%.",
       "kaynaklar": [
-        {"ad": "crypto.news", "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/", "zaman": "2026-11-28T07:09:48Z"}
-      ]
-    },
-    {
-      "konu": "Şirketler",
-      "baslik": "Aksa Enerji: Dört yenilenebilir santral 2027'de YEKDEM kapsamında dolar bazlı fiyatla elektrik satacak",
-      "ozet": "KAP açıklamalarını derleyen Borsa Gündem'e göre Aksa Enerji (AKSEN), depolamalı dört GES/RES santralinden 2027'de YEKDEM kapsamında ABD doları bazlı sabit fiyat garantisiyle elektrik satışı yapacağını bildirdi. Şirketin beklentisine göre ortalama satış fiyatı depolamalı GES'lerde megavatsaat başına 75 dolar, RES'lerde 61 dolar olacak.",
-      "baslik_en": "Aksa Enerji: four renewable plants to supply power under YEKDEM in 2027 at a dollar-based price",
-      "ozet_en": "According to Borsa Gündem, which compiles KAP disclosures, Aksa Enerji (AKSEN) said four storage-equipped solar and wind plants will supply electricity in 2027 under YEKDEM with a US dollar-based fixed price guarantee. The company expects average prices of $75 per megawatt-hour for the storage-equipped solar plants and $61 for wind.",
-      "kaynaklar": [
-        {"ad": "Borsa Gündem", "url": "https://www.borsagundem.com.tr/borsa-istanbul-sirket-haberleri-30-kasim", "zaman": "2026-11-30T06:15:00Z"}
+        {
+          "ad": "CoinCodex",
+          "url": "https://coincodex.com/article/96234/daily-market-update-for-december-01-2026",
+          "zaman": "2026-12-01T06:00:03Z"
+        }
       ]
     }
   ]

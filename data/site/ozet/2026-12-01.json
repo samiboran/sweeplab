@@ -1,0 +1,119 @@
+{
+  "schema": "phd.ozet/1",
+  "schema_version": 1,
+  "source": "Piyasa Hava Durumu",
+  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
+  "generated_at": "2026-12-01T06:55:15Z",
+  "date": "2026-12-01",
+  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
+  "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
+  "items": [
+    {
+      "konu": "Merkez bankaları",
+      "baslik": "BoJ Başkanı Ueda: Gevşek finansal koşullar altında politika faizini artırmaya devam etmeliyiz",
+      "ozet": "Seoul Economic Daily'nin Nikkei'ye dayandırdığı habere göre Kazuo Ueda 30 Kasım'da Nagoya'da yaptığı konuşmada %2 enflasyonun kalıcı biçimde sağlanması gerektiğini ve faiz artışlarının sürmesi gerektiğini söyledi. Habere göre politika faizi %1,25; gecelik endeksli swaplar aralıkta 25 baz puanlık artışa %86,4 olasılık veriyordu.",
+      "baslik_en": "BoJ Governor Ueda: policy rate should keep rising given accommodative financial conditions",
+      "ozet_en": "According to Seoul Economic Daily, citing Nikkei, Kazuo Ueda said in Nagoya on 30 November that 2% inflation must be achieved on a sustained basis and that rate increases should continue. The report puts the policy rate at 1.25%, with overnight index swaps pricing an 86.4% probability of a 25 bp hike in December.",
+      "kaynaklar": [
+        {
+          "ad": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/world/2026/11/30/boj-chief-signals-further-rate-hikes-boosting-december-odds",
+          "zaman": "2026-11-30T06:54:20Z"
+        }
+      ]
+    },
+    {
+      "konu": "Altın ve emtia",
+      "baslik": "Brent 90 doların üzerinde; Irak OPEC üyeliğini askıya alma niyetini yalanladı",
+      "ozet": "Reuters'ın Profit'te yayımlanan haberine göre Brent vadelisi Salı sabahı 22 sent artışla varil başına 90,66 dolara, WTI 82,52 dolara çıktı; iki gösterge de kasımı kayıpla kapattı. Habere göre ANZ, Hürmüz Boğazı'ndaki gemi saldırılarına dikkat çekti; Irak ise Pazartesi günü OPEC üyeliğini askıya alma niyeti olmadığını açıkladı.",
+      "baslik_en": "Brent holds above $90; Iraq denies plan to suspend OPEC membership",
+      "ozet_en": "According to a Reuters report carried by Profit, Brent futures rose 22 cents to $90.66 a barrel on Tuesday morning and WTI reached $82.52; both benchmarks posted monthly losses in November. The report says ANZ pointed to attacks on vessels in the Strait of Hormuz, while Iraq denied on Monday any intention to suspend its OPEC membership.",
+      "kaynaklar": [
+        {
+          "ad": "Profit (Reuters)",
+          "url": "https://profit.pakistantoday.com.pk/2026/12/01/oil-edges-higher-as-middle-east-disruptions-counter-supply-glut-concern",
+          "zaman": "2026-12-01T01:56:55Z"
+        },
+        {
+          "ad": "APA",
+          "url": "https://en.apa.az/energy-and-industry/oil-prices-rise-on-global-markets-539443",
+          "zaman": "2026-12-01T04:41:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Altın ve emtia",
+      "baslik": "Spot altın ons başına 3.600 dolar civarına geriledi",
+      "ozet": "Goodreturns'ün canlı yayınına göre spot altın 1 Aralık sabahı yaklaşık %1 düşüşle ons başına 3.603 dolar dolayında işlem gördü, spot gümüş 43 dolar civarındaydı. Haber, düşüşü güçlenen dolara ve Fed'in aralıkta 25 baz puan faiz artırabileceği beklentisine bağladı.",
+      "baslik_en": "Spot gold slips to around $3,600 an ounce",
+      "ozet_en": "According to Goodreturns' live coverage, spot gold traded around $3,603 an ounce on the morning of 1 December, down about 1%, with spot silver near $43. The report attributed the decline to a stronger US dollar and expectations of a 25 bp Fed rate increase in December.",
+      "kaynaklar": [
+        {
+          "ad": "Goodreturns",
+          "url": "https://www.goodreturns.in/news/gold-silver-rates-today-1-12-2026-live-updates-spot-gold-mcx-gold-silver-price-24k-22k-18k-gold-rate-1550625.html",
+          "zaman": "2026-12-01T06:21:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Asya",
+      "baslik": "Çin'de RatingDog imalat PMI kasımda 51,6'ya geriledi",
+      "ozet": "EconoTimes'ın haberine göre RatingDog Çin Genel İmalat PMI kasımda 51,6 oldu; endeks ekimde 52,0, eylülde 52,1 seviyesindeydi. Endeks 50 eşiğinin üzerinde kalarak büyüme bölgesindeki konumunu korudu.",
+      "baslik_en": "China's RatingDog manufacturing PMI eases to 51.6 in November",
+      "ozet_en": "According to EconoTimes, the RatingDog China General Manufacturing PMI came in at 51.6 in November, compared with 52.0 in October and 52.1 in September. The index stayed above the 50 threshold that separates expansion from contraction.",
+      "kaynaklar": [
+        {
+          "ad": "EconoTimes",
+          "url": "https://econotimes.com/RatingDog-s-China-General-Manufacturing-PMI-Eases-to-51-6-in-November-2026-1781997",
+          "zaman": "2026-12-01T05:43:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Dünya ekonomisi",
+      "baslik": "ABD borsaları kasımın son işlem gününü yükselişle kapattı; Nasdaq %1,45 arttı",
+      "ozet": "Fox Business'ın FactSet verilerine dayanan haberine göre 30 Kasım'da S&P 500 %0,65 artışla 7.344,73'te, Nasdaq %1,45 artışla 24.479,21'de, Dow Jones %0,10 artışla 50.823,73'te kapandı. Habere göre S&P 500 kasımı yaklaşık %2,51 kayıpla tamamladı; ay sonundaki toparlanma Nvidia yönetiminin Jensen Huang'ı yeniden CEO yapmasına bağlandı.",
+      "baslik_en": "US stocks end November's final session higher; Nasdaq up 1.45%",
+      "ozet_en": "According to Fox Business, citing FactSet data, on 30 November the S&P 500 closed up 0.65% at 7,344.73, the Nasdaq rose 1.45% to 24,479.21 and the Dow added 0.10% to 50,823.73. The report says the S&P 500 ended November down about 2.51%, linking the late-month rebound to Nvidia's board reinstating Jensen Huang as CEO.",
+      "kaynaklar": [
+        {
+          "ad": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026",
+          "zaman": "2026-11-30T21:20:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Latin Amerika",
+      "baslik": "Brezilya Focus anketi: 2027 enflasyon ve Selic beklentileri yükseldi",
+      "ozet": "Rio Times'ın Brezilya Merkez Bankası Focus anketine dayanan haberine göre 2027 IPCA enflasyon medyan beklentisi bir ayda %4,76'dan %5,19'a, 2027 sonu Selic beklentisi %12,50'den %13,00'e çıktı. Aynı habere göre 2026 büyüme beklentisi %1,70'e indi; Ibovespa 30 Kasım'da %1,01 yükseldi ve Luiz Carlos Trabuco 2027'den itibaren maliye bakanı olarak teyit edildi.",
+      "baslik_en": "Brazil Focus survey: 2027 inflation and Selic expectations rise",
+      "ozet_en": "According to Rio Times, citing the central bank's Focus survey, the median 2027 IPCA inflation forecast rose from 4.76% to 5.19% over a month and the end-2027 Selic forecast from 12.50% to 13.00%. The reports say the 2026 growth forecast eased to 1.70%, the Ibovespa rose 1.01% on 30 November, and Luiz Carlos Trabuco was confirmed as finance minister from 2027.",
+      "kaynaklar": [
+        {
+          "ad": "Rio Times",
+          "url": "https://www.riotimesonline.com/brazil-economists-lift-inflation-forecasts-focus-30-nov-2026",
+          "zaman": "2026-11-30T18:15:47Z"
+        },
+        {
+          "ad": "Rio Times",
+          "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-monday-november-30-2026/"
+        }
+      ]
+    },
+    {
+      "konu": "Kripto",
+      "baslik": "Bitcoin 60 bin doların üzerinde; toplam kripto piyasa değeri 2,07 trilyon dolar",
+      "ozet": "CoinCodex'in 06:00 UTC itibarıyla yayımladığı günlük rapora göre Bitcoin son 24 saatte %0,60 artışla 60.465 dolardan, Ether %1,40 artışla 1.696,04 dolardan işlem gördü. Rapora göre toplam kripto piyasa değeri %1,28 artışla 2,07 trilyon dolara çıktı ve Bitcoin'in piyasa payı %58,91 oldu.",
+      "baslik_en": "Bitcoin above $60,000; total crypto market value at $2.07 trillion",
+      "ozet_en": "According to CoinCodex's daily report as of 06:00 UTC, Bitcoin traded at $60,465, up 0.60% over 24 hours, and Ether at $1,696.04, up 1.40%. The report says total crypto market capitalisation rose 1.28% to $2.07 trillion, with Bitcoin's dominance at 58.91%.",
+      "kaynaklar": [
+        {
+          "ad": "CoinCodex",
+          "url": "https://coincodex.com/article/96234/daily-market-update-for-december-01-2026",
+          "zaman": "2026-12-01T06:00:03Z"
+        }
+      ]
+    }
+  ]
+}
