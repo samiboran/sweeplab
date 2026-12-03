@@ -1,139 +1,138 @@
 {
-  "schema": "phd.ozet/1",
-  "schema_version": 1,
-  "source": "Piyasa Hava Durumu",
-  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
-  "generated_at": "2026-12-02T06:54:00Z",
-  "date": "2026-12-02",
-  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
-  "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
-  "items": [
+ "schema": "phd.ozet/1",
+ "schema_version": 1,
+ "source": "Piyasa Hava Durumu",
+ "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
+ "generated_at": "2026-12-03T07:03:55Z",
+ "date": "2026-12-03",
+ "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
+ "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
+ "items": [
+  {
+   "konu": "Türkiye",
+   "baslik": "TÜİK: Kasımda TÜFE aylık %1,11 arttı, yıllık enflasyon %30,08 oldu",
+   "ozet": "TÜİK'in açıkladığı verilere göre tüketici fiyatları kasımda aylık %1,11 yükseldi; yıllık enflasyon %30,08 oldu. Ekim ayında aylık artış %2,58, yıllık oran %29,77 olarak açıklanmıştı. Veri 3 Aralık sabahı İstanbul saatiyle 10:00'da yayımlandı.",
+   "baslik_en": "TurkStat: Consumer prices rose 1.11% in November, annual inflation at 30.08%",
+   "ozet_en": "According to TurkStat, consumer prices rose 1.11% month on month in November, putting annual inflation at 30.08%. In October the monthly increase was 2.58% and the annual rate 29.77%. The data was released on the morning of 3 December at 10:00 Istanbul time.",
+   "kaynaklar": [
     {
-      "konu": "Türkiye",
-      "baslik": "TÜİK: Türkiye ekonomisi üçüncü çeyrekte yıllık %3 büyüdü",
-      "ozet": "TÜİK verilerini aktaran Forbes Türkiye'ye göre GSYH 2026'nın üçüncü çeyreğinde yıllık %3, mevsim ve takvim etkisinden arındırılmış olarak çeyreklik %0,6 arttı. Cari fiyatlarla GSYH 23,3 trilyon lira oldu. CNBC-e'ye göre BIST 100 aynı gün %1,79 artışla 11.140,63 puandan kapandı.",
-      "baslik_en": "TurkStat: Turkish economy grew 3% year on year in the third quarter",
-      "ozet_en": "According to Forbes Türkiye, citing TurkStat, GDP rose 3% year on year in the third quarter of 2026 and 0.6% quarter on quarter on a seasonally and calendar adjusted basis. Current-price GDP was 23.3 trillion lira. According to CNBC-e, the BIST 100 closed the same day up 1.79% at 11,140.63 points.",
-      "kaynaklar": [
-        {
-          "ad": "Forbes Türkiye",
-          "url": "https://www.forbes.com.tr/ekonomi/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu",
-          "zaman": "2026-12-01T07:08:00Z"
-        },
-        {
-          "ad": "CNBC-e",
-          "url": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-1-aralik-2026-h42990",
-          "zaman": "2026-12-01T15:14:00Z"
-        }
-      ]
+     "ad": "GZT",
+     "url": "https://www.gzt.com/ekonomi/tuik-kasim-2026-enflasyon-verileri-aylik-ve-yillik-tufe-oranlari-aciklandi-4285540",
+     "zaman": "2026-12-03T07:02:00Z"
     },
     {
-      "konu": "Türkiye",
-      "baslik": "İSO Türkiye İmalat PMI kasımda 46,8'e geriledi",
-      "ozet": "İstanbul Sanayi Odası'nın açıklamasına göre imalat PMI ekimdeki 47,3'ten kasımda 46,8'e indi ve zayıflama 32. aya uzandı. Rapora göre üretim yedi ayın en hızlı düşüşünü kaydetti ve izlenen 10 sektörün tamamında azaldı; yeni siparişlerdeki gerileme temmuzdan bu yana en belirgin düzeyde oldu.",
-      "baslik_en": "ISO Türkiye Manufacturing PMI fell to 46.8 in November",
-      "ozet_en": "According to the Istanbul Chamber of Industry, the manufacturing PMI eased to 46.8 in November from 47.3 in October, extending the weakening to a 32nd month. The report says output fell at the fastest pace in seven months and declined in all 10 tracked sectors, while the drop in new orders was the sharpest since July.",
-      "kaynaklar": [
-        {
-          "ad": "İstanbul Sanayi Odası",
-          "url": "https://www.iso.org.tr/haberler/diger-haberler/iso-turkiye-imalat-pmi-kasim-2026-raporu-ile-turkiye-sektorel-pmi-raporu-aciklandi"
-        }
-      ]
-    },
-    {
-      "konu": "Dünya ekonomisi",
-      "baslik": "ABD'de ISM imalat PMI 55,4; JOLTS iş ilanları 7,74 milyona çıktı",
-      "ozet": "ISM'in raporuna göre imalat PMI kasımda 55,4 oldu (ekim: 55,5); yeni siparişler 56,9'a yükseldi, fiyatlar endeksi 75,2'den 70,2'ye indi. BLS verilerini aktaran Verified Investing'e göre ekimde açık iş sayısı 214 bin artışla 7,739 milyona çıktı, işten ayrılmalar 3,3 milyona geriledi.",
-      "baslik_en": "US ISM manufacturing PMI at 55.4; JOLTS job openings rise to 7.74 million",
-      "ozet_en": "According to ISM, the manufacturing PMI was 55.4 in November (October: 55.5); new orders rose to 56.9 and the prices index fell to 70.2 from 75.2. According to Verified Investing, citing BLS data, job openings rose by 214,000 to 7.739 million in October, while quits declined to 3.3 million.",
-      "kaynaklar": [
-        {
-          "ad": "Textile World (ISM raporu)",
-          "url": "https://www.textileworld.com/textile-world/2026/12/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report/"
-        },
-        {
-          "ad": "Verified Investing (BLS)",
-          "url": "https://verifiedinvesting.com/blogs/us-economic-metrics/jolts-october-2026"
-        }
-      ]
-    },
-    {
-      "konu": "Dünya ekonomisi",
-      "baslik": "Euro bölgesinde yıllık enflasyon kasımda %3,7'ye geriledi",
-      "ozet": "Eurostat'ın öncü tahminine göre euro bölgesinde yıllık enflasyon ekimdeki %4,0'tan kasımda %3,7'ye indi. Enerji enflasyonu %21,0'dan %18,1'e, hizmetler %3,3'ten %3,1'e geriledi; enerji, gıda, alkol ve tütün hariç çekirdek oran %2,4 oldu. Kesin veriler 17 Aralık'ta yayımlanacak.",
-      "baslik_en": "Euro area annual inflation eased to 3.7% in November",
-      "ozet_en": "According to Eurostat's flash estimate, euro area annual inflation fell to 3.7% in November from 4.0% in October. Energy inflation slowed to 18.1% from 21.0% and services to 3.1% from 3.3%; the core rate excluding energy, food, alcohol and tobacco was 2.4%. Final figures are due on 17 December.",
-      "kaynaklar": [
-        {
-          "ad": "Eurostat",
-          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-          "zaman": "2026-12-01T10:00:00Z"
-        },
-        {
-          "ad": "Edge Consultancy",
-          "url": "https://edgeconsultancykw.com/euro-area-flash-inflation-november-2026/"
-        }
-      ]
-    },
-    {
-      "konu": "Altın ve emtia",
-      "baslik": "Brent 95 doların üzerinde; Hürmüz'deki tanker saldırıları gündemde",
-      "ozet": "Angel One'ın haberine göre Brent vadelisi Çarşamba sabahı %0,3 artışla varil başına 95,04 dolara, WTI 86,65 dolara çıktı; iki gösterge Salı günü %4,8'in üzerinde yükselmişti. Habere göre İran Devrim Muhafızları üç tankerin Hürmüz Boğazı'ndan çıkarken mayına çarptığını öne sürdü; iddia bağımsız olarak doğrulanmadı.",
-      "baslik_en": "Brent above $95 as Hormuz tanker attacks stay in focus",
-      "ozet_en": "According to Angel One, Brent futures rose 0.3% to $95.04 a barrel on Wednesday morning and WTI reached $86.65, after both benchmarks gained more than 4.8% on Tuesday. The report says Iran's Revolutionary Guards claimed three tankers hit mines while leaving the Strait of Hormuz; the claim was not independently verified.",
-      "kaynaklar": [
-        {
-          "ad": "Angel One",
-          "url": "https://www.angelone.in/news/commodities/crude-oil-prices-steady-after-5-rally-as-tanker-attacks-raise-gulf-supply-concerns-december-2-2026",
-          "zaman": "2026-12-02T02:46:00Z"
-        },
-        {
-          "ad": "Grafa",
-          "url": "https://grafa.com/en/news/united-states/oil-prices-rise-hormuz-shipping-attacks-december-2026"
-        }
-      ]
-    },
-    {
-      "konu": "Altın ve emtia",
-      "baslik": "Altın 3.650 dolar civarında, gümüş 44 dolara yaklaştı",
-      "ozet": "Kitco'nun 1 Aralık sabah raporuna göre spot altın %0,78 artışla ons başına 3.654 dolar, spot gümüş %2,7 artışla 44,01 dolar dolayında işlem gördü. Rapor yükselişi doların 20 ayın zirvesinden gerilemesine ve Hürmüz'deki gelişmelere bağladı; vadeli piyasaların Fed'in 8-9 Aralık toplantısında 25 baz puanlık artışı neredeyse kesin fiyatladığını belirtti.",
-      "baslik_en": "Gold near $3,650, silver approaches $44",
-      "ozet_en": "According to Kitco's 1 December morning report, spot gold rose 0.78% to about $3,654 an ounce and spot silver gained 2.7% to around $44.01. The report linked the move to the dollar easing from 20-month highs and to developments around Hormuz, and noted that futures markets price a near-certain 25 bp Fed hike at the 8-9 December meeting.",
-      "kaynaklar": [
-        {
-          "ad": "Kitco",
-          "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am",
-          "zaman": "2026-12-01T13:36:00Z"
-        }
-      ]
-    },
-    {
-      "konu": "Asya",
-      "baslik": "Güney Kore'nin kasım ihracatı çip satışlarıyla 121,6 milyar dolarla rekor kırdı",
-      "ozet": "Korea Times'ın Yonhap'a dayandırdığı habere göre Ticaret, Sanayi ve Kaynaklar Bakanlığı kasım ihracatını 121,6 milyar dolar olarak açıkladı; bu, bir yıl önceki 61,04 milyar doların yaklaşık iki katı. Yarı iletken ihracatı yıllık %259 artışla 62,98 milyar dolara çıktı, dış ticaret fazlası 48,61 milyar dolar oldu.",
-      "baslik_en": "South Korea's November exports hit a record $121.6 billion on chip sales",
-      "ozet_en": "According to the Korea Times, citing Yonhap, the Ministry of Trade, Industry and Resources reported November exports of $121.6 billion, nearly double the $61.04 billion a year earlier. Semiconductor exports rose 259% year on year to $62.98 billion, and the trade surplus was $48.61 billion.",
-      "kaynaklar": [
-        {
-          "ad": "The Korea Times",
-          "url": "https://www.koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales",
-          "zaman": "2026-12-01T00:21:00Z"
-        }
-      ]
-    },
-    {
-      "konu": "Latin Amerika",
-      "baslik": "Şili'de ekonomik aktivite endeksi Imacec ekimde yıllık %1,7 daraldı",
-      "ozet": "Şili Merkez Bankası verilerini aktaran Rio Times'a göre Imacec ekimde yıllık %1,7, mevsimsellikten arındırılmış olarak aylık %0,1 geriledi. Habere göre madencilik üretimi yıllık %7,2 düştü; banka bunu bakır madenlerinde düşük tenörlü cevher işlenmesine bağladı. Eylül verisi %0,2'den -%0,1'e revize edildi.",
-      "baslik_en": "Chile's Imacec activity index contracted 1.7% year on year in October",
-      "ozet_en": "According to the Rio Times, citing the Central Bank of Chile, the Imacec fell 1.7% year on year in October and 0.1% month on month on a seasonally adjusted basis. The report says mining output dropped 7.2%, which the bank attributed to copper mines processing lower-grade ore. September was revised to -0.1% from +0.2%.",
-      "kaynaklar": [
-        {
-          "ad": "The Rio Times",
-          "url": "https://www.riotimesonline.com/chile-economy-shrinks-1-7-percent-october-2026",
-          "zaman": "2026-12-01T13:59:00Z"
-        }
-      ]
+     "ad": "Paratic",
+     "url": "https://paratic.com/milyonlari-ilgilendiren-enflasyon-verisi-belli-oldu-iste-kasim-ayi-rakamlari/",
+     "zaman": "2026-12-03T07:01:00Z"
     }
-  ]
+   ]
+  },
+  {
+   "konu": "Dünya ekonomisi",
+   "baslik": "ABD'de ADP: Özel sektör kasımda 76 bin kişilik istihdam ekledi",
+   "ozet": "ADP raporuna göre ABD'de özel sektör kasımda 76 bin kişilik istihdam ekledi; ekim rakamı 67 bine revize edildi. Kitco'nun aktardığına göre piyasa beklentisi 80 bin civarındaydı. Aynı gün ABD 10 yıllık tahvil faizi %5,06 seviyesindeydi; Fed'in bir sonraki faiz kararı 9 Aralık'ta açıklanacak.",
+   "baslik_en": "US ADP: Private employers added 76,000 jobs in November",
+   "ozet_en": "According to the ADP report, US private employers added 76,000 jobs in November, and the October figure was revised to 67,000. Kitco reported that market expectations were around 80,000. The US 10-year Treasury yield stood at 5.06% on the day; the Fed's next rate decision is due on 9 December.",
+   "kaynaklar": [
+    {
+     "ad": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/",
+     "zaman": "2026-12-02T17:20:00Z"
+    },
+    {
+     "ad": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed",
+     "zaman": "2026-12-02T22:54:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Altın ve emtia",
+   "baslik": "Altın onsu 54 dolar artışla 3.659 dolara, gümüş %3,16 yükselişle 44,40 dolara çıktı",
+   "ozet": "Kitco'nun verilerine göre spot altın 2 Aralık'ta 54,10 dolar (%1,50) artışla ons başına yaklaşık 3.659,70 dolara, gümüş 1,36 dolar (%3,16) artışla 44,40 dolara yükseldi. Kitco, hareketi kasımdaki kayıpların ardından gelen toparlanma, ADP verisi ve Hürmüz Boğazı'ndaki gerilimle ilişkilendirdi.",
+   "baslik_en": "Gold up $54 to about $3,659 an ounce, silver up 3.16% to $44.40",
+   "ozet_en": "According to Kitco, spot gold rose $54.10 (1.50%) to about $3,659.70 an ounce on 2 December, while silver gained $1.36 (3.16%) to $44.40. Kitco linked the move to a rebound after November's losses, the ADP jobs data and tensions in the Strait of Hormuz.",
+   "kaynaklar": [
+    {
+     "ad": "Kitco",
+     "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed",
+     "zaman": "2026-12-02T22:54:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Altın ve emtia",
+   "baslik": "Brent petrol 95 doların üzerinde; Hürmüz'deki tanker saldırıları gündemde",
+   "ozet": "Reuters'ın haberine göre Brent petrol 2 Aralık sabahı 90 sent artışla varil başına 95,69 dolara, WTI 1,04 dolar artışla 87,45 dolara çıktı. Petrol bir önceki işlem gününde 4 dolardan fazla yükselmişti. İran Devrim Muhafızları donanmasına göre Hürmüz Boğazı'nda iki tanker deniz mayınına çarparak infilak etti.",
+   "baslik_en": "Brent above $95 as tanker attacks in the Strait of Hormuz stay in focus",
+   "ozet_en": "Reuters reported that Brent rose 90 cents to $95.69 a barrel on the morning of 2 December, while WTI gained $1.04 to $87.45. Oil had risen by more than $4 in the previous session. According to Iran's Revolutionary Guards navy, two tankers exploded after hitting sea mines in the Strait of Hormuz.",
+   "kaynaklar": [
+    {
+     "ad": "Reuters / Yahoo Finance",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html",
+     "zaman": "2026-12-02T08:05:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Kripto",
+   "baslik": "Bitcoin 60 bin doların altında; ABD spot Bitcoin ETF'lerinden çıkış 10. güne uzadı",
+   "ozet": "CoinMarketCap'e göre Bitcoin 2 Aralık'ta 24 saatte %1,5 düşüşle 59.484 dolara, Ether %0,8 düşüşle 1.669 dolara geriledi; Korku ve Açgözlülük Endeksi 11'de. SoSoValue verilerine göre ABD spot Bitcoin ETF'lerinden salı günü yaklaşık 314,4 milyon dolar net çıkış oldu; bu, üst üste 10. çıkış günü.",
+   "baslik_en": "Bitcoin below $60,000; US spot Bitcoin ETF outflows extend to 10th day",
+   "ozet_en": "According to CoinMarketCap, Bitcoin fell 1.5% in 24 hours to $59,484 on 2 December and Ether slipped 0.8% to $1,669, with the Fear & Greed Index at 11. SoSoValue data showed about $314.4 million of net outflows from US spot Bitcoin ETFs on Tuesday, the 10th straight session of outflows.",
+   "kaynaklar": [
+    {
+     "ad": "CoinMarketCap",
+     "url": "https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026"
+    }
+   ]
+  },
+  {
+   "konu": "Şirketler",
+   "baslik": "MongoDB'nin üçüncü çeyrek geliri %24 arttı, yıllık beklenti yükseltildi; hisse sert düştü",
+   "ozet": "MongoDB'nin açıklamasına göre şirketin 2027 mali yılı üçüncü çeyrek geliri yıllık %24 artışla 781,7 milyon dolar oldu; Atlas geliri %29 büyüdü. Şirket yıllık gelir beklentisini 3,055–3,060 milyar dolara yükseltti. The Motley Fool'a göre hisse, beklentileri aşan sonuçlara karşın 2 Aralık'ta sert düştü.",
+   "baslik_en": "MongoDB third-quarter revenue up 24%, full-year outlook raised; shares fall sharply",
+   "ozet_en": "According to MongoDB, revenue for the third quarter of fiscal 2027 rose 24% year on year to $781.7 million, with Atlas revenue up 29%. The company raised its full-year revenue guidance to $3.055–3.060 billion. The Motley Fool reported that the shares fell sharply on 2 December despite results that beat expectations.",
+   "kaynaklar": [
+    {
+     "ad": "MongoDB Investor Relations",
+     "url": "https://investors.mongodb.com/news-releases/news-release-details/mongodb-inc-announces-third-quarter-fiscal-2027-financial",
+     "zaman": "2026-12-01T21:05:00Z"
+    },
+    {
+     "ad": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/",
+     "zaman": "2026-12-02T17:20:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Asya",
+   "baslik": "Avustralya ekonomisi üçüncü çeyrekte %0,3 büyüdü",
+   "ozet": "Avustralya İstatistik Bürosu'na (ABS) göre GDP eylül çeyreğinde %0,3, yıllık bazda %1,9 büyüdü. ABS, özel iş yatırımlarının veri merkezi ve enerji altyapısı öncülüğünde %6,6 arttığını, ancak ithalattaki %3,6'lık artış nedeniyle net ticaretin büyümeden 0,9 puan düşürdüğünü bildirdi.",
+   "baslik_en": "Australian economy grew 0.3% in the September quarter",
+   "ozet_en": "According to the Australian Bureau of Statistics, GDP grew 0.3% in the September quarter and 1.9% year on year. The ABS said private business investment rose 6.6%, led by data centres and energy infrastructure, while a 3.6% rise in imports meant net trade subtracted 0.9 percentage points from growth.",
+   "kaynaklar": [
+    {
+     "ad": "Australian Bureau of Statistics",
+     "url": "https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter",
+     "zaman": "2026-12-02T00:30:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Latin Amerika",
+   "baslik": "Brezilya ekonomisi üçüncü çeyrekte %0,4 daraldı",
+   "ozet": "The Rio Times'ın aktardığı IBGE verilerine göre Brezilya GSYH'si üçüncü çeyrekte mevsimsellikten arındırılmış olarak çeyreklik %0,4 daraldı, yıllık bazda %1,1 büyüdü. İkinci çeyrek büyümesi %0,5'ten %0,3'e revize edildi; hizmetler %0,4 geriledi, sanayi %1,0 arttı.",
+   "baslik_en": "Brazil's economy contracted 0.4% in the third quarter",
+   "ozet_en": "According to IBGE data reported by The Rio Times, Brazil's GDP shrank 0.4% quarter on quarter in the third quarter on a seasonally adjusted basis and grew 1.1% year on year. Second-quarter growth was revised to 0.3% from 0.5%; services fell 0.4% while industry rose 1.0%.",
+   "kaynaklar": [
+    {
+     "ad": "The Rio Times",
+     "url": "https://www.riotimesonline.com/brazil-gdp-growth-rate-december-2026/",
+     "zaman": "2026-12-02T12:32:00Z"
+    }
+   ]
+  }
+ ]
 }
