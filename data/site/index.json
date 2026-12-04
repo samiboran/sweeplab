@@ -4,7 +4,7 @@
  "source": "Piyasa Hava Durumu",
  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
  "docs": "https://samiboran.github.io/sweeplab/piyasa/veri.html",
- "generated_at": "2026-12-03T21:37:57Z",
+ "generated_at": "2026-12-04T06:25:04Z",
  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — türetilmiş veri, CC BY 4.0",
  "license": "karışık (alan düzeyinde; veri.html)",
  "base_url_now": "https://raw.githubusercontent.com/samiboran/sweeplab/data-feed/data/site/",
@@ -39,8 +39,8 @@
    "description": "Geçmiş bir günün yayımlandığı haliyle kaydı; yeniden yazılmaz (belgelenmiş düzeltme hariç).",
    "exists": true,
    "first": "2026-08-30",
-   "last": "2026-12-01",
-   "count": 94
+   "last": "2026-12-02",
+   "count": 95
   },
   {
    "path": "sicil.json",
@@ -105,8 +105,8 @@
    "description": "Geçmiş haftalık baskılar.",
    "exists": true,
    "first": "2026-11-21",
-   "last": "2026-11-30",
-   "count": 4
+   "last": "2026-12-04",
+   "count": 5
   },
   {
    "path": "og.png",
