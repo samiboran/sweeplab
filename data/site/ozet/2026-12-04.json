@@ -1,0 +1,139 @@
+{
+ "schema": "phd.ozet/1",
+ "schema_version": 1,
+ "source": "Piyasa Hava Durumu",
+ "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
+ "generated_at": "2026-12-04T06:51:56Z",
+ "date": "2026-12-04",
+ "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
+ "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
+ "items": [
+  {
+   "konu": "Türkiye",
+   "baslik": "BIST 100 %1,98 düşüşle 10.888,20 puandan kapandı; Tüpraş %7,3 geriledi",
+   "ozet": "Anadolu Ajansı'nın aktardığına göre BIST 100 endeksi 3 Aralık'ta 219,38 puan kaybederek 10.888,20 puana indi; BIST 30 %2,11 düştü ve endeksteki 100 hisseden 84'ü geriledi. İşçi Haber'in haberine göre Tüpraş payları günü %7,3 düşüşle tamamladı. Kaynaklar Tüpraş'a özgü bir neden belirtmedi.",
+   "baslik_en": "BIST 100 closes down 1.98% at 10,888.20; Tüpraş falls 7.3%",
+   "ozet_en": "According to Anadolu Agency, the BIST 100 index lost 219.38 points on 3 December to close at 10,888.20; the BIST 30 fell 2.11% and 84 of the index's 100 stocks declined. Işçi Haber reported that Tüpraş shares ended the day 7.3% lower. The sources did not give a company-specific reason for the Tüpraş move.",
+   "kaynaklar": [
+    {
+     "ad": "Anadolu Ajansı (En Son Dakika)",
+     "url": "https://www.ensondakika.com.tr/piyasalarda-gun-sonu-3-aralik-2026/754308/",
+     "zaman": "2026-12-03T15:32:00Z"
+    },
+    {
+     "ad": "İşçi Haber",
+     "url": "https://www.iscihaber.net/ekonomi/bist-100-endeksinde-11-bin-puan-savasi-tuprs-sert-dustu/287520",
+     "zaman": "2026-12-03T15:26:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Şirketler",
+   "baslik": "TOGG'un %23'lük payının Türkiye Varlık Fonu ve Turkcell'e devri tamamlandı",
+   "ozet": "Anadolu Grubu Holding'in KAP açıklamasına göre şirket, TOGG sermayesinin %23'ünü temsil eden payların devrini tamamladı. Payların %12'si Türkiye Varlık Fonu'na, %11'i Turkcell'e geçti; toplam bedel 184 milyon euro olarak nakden ödendi. Anlaşma ilk olarak 3 Kasım'da duyurulmuştu.",
+   "baslik_en": "Transfer of 23% TOGG stake to Türkiye Wealth Fund and Turkcell completed",
+   "ozet_en": "According to Anadolu Group Holding's disclosure on Türkiye's Public Disclosure Platform (KAP), the company completed the transfer of shares representing 23% of TOGG's capital. Türkiye Wealth Fund received 12% and Turkcell 11%, for a total of 184 million euros paid in cash. The deal was first announced on 3 November.",
+   "kaynaklar": [
+    {
+     "ad": "hisse.net",
+     "url": "https://www.hisse.net/haber/togg-un-yuzde-23-u-devredildi-alicilar-turkiye-varlik-fonu-ve-turkcell-110158",
+     "zaman": "2026-12-03T16:49:00Z"
+    },
+    {
+     "ad": "Türkiye Gazetesi (AA)",
+     "url": "https://www.turkiyegazetesi.com.tr/ekonomi/toggda-ortaklik-yapisi-degisiyor-turkiye-varlik-fonu-ve-turkcellden-368-milyon-avrolu-1826810",
+     "zaman": "2026-11-03T06:20:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Dünya ekonomisi",
+   "baslik": "ABD'de ISM hizmet endeksi kasımda 55,8'e çıktı; işsizlik başvuruları 181 bine indi",
+   "ozet": "Kitco'nun aktardığına göre ISM hizmet sektörü PMI'ı kasımda 54,5'ten 55,8'e yükseldi, alt endekslerden istihdam ise 48,9 ile daralma bölgesine döndü. Haftalık ilk işsizlik başvuruları 10 bin azalarak 181 bine geriledi. Kasım tarım dışı istihdam raporu 4 Aralık'ta yayımlanacak.",
+   "baslik_en": "US ISM services index rises to 55.8 in November; jobless claims fall to 181,000",
+   "ozet_en": "According to Kitco, the ISM services PMI rose to 55.8 in November from 54.5, while its employment component fell back into contraction at 48.9. Weekly initial jobless claims dropped by 10,000 to 181,000. The November nonfarm payrolls report is due on 4 December.",
+   "kaynaklar": [
+    {
+     "ad": "Kitco News",
+     "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth",
+     "zaman": "2026-12-03T22:18:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Altın ve emtia",
+   "baslik": "Altın onsu %1,99 artışla 3.732,70 dolara çıktı; petrol fiyatları geriledi",
+   "ozet": "Kitco'ya göre altın onsu 3 Aralık'ı 73 dolar artışla yaklaşık 3.732,70 dolarda, gümüş %3,18 artışla 45,81 dolarda tamamladı. Aynı kaynağa göre WTI ocak vadeli kontratı yaklaşık %3 düşüşle 84,36 dolardan, Brent 92,94 dolardan işlem gördü. EIA verilerine göre ABD ticari ham petrol stokları 3,3 milyon varil arttı.",
+   "baslik_en": "Gold rises 1.99% to $3,732.70 an ounce; oil prices decline",
+   "ozet_en": "According to Kitco, gold ended 3 December up $73 at about $3,732.70 an ounce and silver rose 3.18% to $45.81. The same source said January WTI settled about 3% lower at $84.36 a barrel and Brent traded at $92.94. EIA data showed US commercial crude inventories rose by 3.3 million barrels.",
+   "kaynaklar": [
+    {
+     "ad": "Kitco News",
+     "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth",
+     "zaman": "2026-12-03T22:18:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Kripto",
+   "baslik": "Bitcoin gün içinde %10'dan fazla düşerek 53.469 dolara geriledi",
+   "ozet": "Kitco'nun 3 Aralık tarihli haberine göre Bitcoin gün içinde %10'u aşan kayıpla 53.469 dolardan işlem gördü. Haber, düşüşü NSA'nın kuantum sonrası şifrelemeye hızla geçilmesi çağrısı yapan uyarısıyla ilişkilendiren bir analiste yer verdi. NSA, ONCD ve CISA'nın ortak açıklamasına göre yapay zekâdaki gelişmeler mevcut şifreleme için henüz acil ve yaygın bir tehdit oluşturmuyor.",
+   "baslik_en": "Bitcoin falls more than 10% intraday to $53,469",
+   "ozet_en": "According to Kitco on 3 December, Bitcoin traded at $53,469, down more than 10% on the day. The report quoted an analyst linking the drop to an NSA advisory urging a fast move to post-quantum cryptography. A joint NSA, ONCD and CISA statement said recent AI advances do not yet pose an immediate, widespread threat to existing encryption.",
+   "kaynaklar": [
+    {
+     "ad": "Kitco News",
+     "url": "https://www.kitco.com/news/article/2026-12-03/gold-pushes-above-3750-bitcoin-drops-11-cybersecurity-threats",
+     "zaman": "2026-12-03T15:28:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Şirketler",
+   "baslik": "NSA'nın kuantum sonrası şifreleme uyarısının ardından siber güvenlik hisseleri yükseldi",
+   "ozet": "Yahoo Finance'in haberine göre NSA'nın 2 Aralık'ta kamu kurumları ve altyapı işletmecilerine kuantum sonrası şifrelemeye geçişi hızlandırma çağrısının ardından CrowdStrike ve Palo Alto Networks hisseleri yaklaşık %16 yükseldi. IonQ hisseleri %18 arttı; haber IonQ için Hindistan'daki C-DAC ile imzalanan mutabakat zaptını da ayrı bir gelişme olarak aktardı.",
+   "baslik_en": "Cybersecurity shares rise after NSA post-quantum encryption advisory",
+   "ozet_en": "According to Yahoo Finance, CrowdStrike and Palo Alto Networks shares rose about 16% after the NSA on 2 December urged agencies and infrastructure operators to speed up adoption of post-quantum cryptography. IonQ shares gained 18%; the report also cited IonQ's memorandum of understanding with India's C-DAC as a separate development.",
+   "kaynaklar": [
+    {
+     "ad": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-warning-over-174900540.html",
+     "zaman": "2026-12-03T17:49:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Asya",
+   "baslik": "Japonya Maliye Bakanı Katayama ile ABD Hazine Bakanı Bessent kur gelişmelerini görüştü",
+   "ozet": "Reuters'ın haberine göre Katayama ve Bessent 3 Aralık akşamı 25 dakikalık çevrim içi görüşme yaptı ve döviz piyasalarında yakın koordinasyonu sürdürme konusunda uzlaştı. Katayama, Tokyo'nun kararlı adım atmaktan çekinmeyeceğini söyledi. Dolar/yen bir gün önce 161,47 ile dört ayın en yükseğini görmüş, görüşme haberinin ardından 161'in altına inmişti.",
+   "baslik_en": "Japan's Finance Minister Katayama and US Treasury Secretary Bessent discuss currency moves",
+   "ozet_en": "According to Reuters, Katayama and Bessent held a 25-minute online meeting on the evening of 3 December and agreed to maintain close coordination on foreign exchange. Katayama said Tokyo would not hesitate to take decisive action. The dollar had hit a four-month high of 161.47 yen the previous day before slipping below 161 on news of the talks.",
+   "kaynaklar": [
+    {
+     "ad": "Reuters (Lufkin Daily News)",
+     "url": "https://lufkindailynews.com/news_reuters/business/japan-us-finance-chiefs-reaffirm-fx-cooperation-as-yen-slumps/article_719de6d7-8a02-5a00-9cc8-8b8aae53deee.html",
+     "zaman": "2026-12-03T15:31:50Z"
+    },
+    {
+     "ad": "Nippon.com (Jiji Press)",
+     "url": "https://www.nippon.com/en/articles/-/58326",
+     "zaman": "2026-12-03T00:30:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Latin Amerika",
+   "baslik": "Brezilya'da sanayi üretimi ekimde %0,2 düştü; Ibovespa %1,11 geriledi",
+   "ozet": "The Rio Times'ın aktardığı IBGE verisine göre Brezilya'da sanayi üretimi ekimde bir önceki aya göre %0,2, bir önceki yılın aynı ayına göre %2,8 azaldı. Aynı kaynağa göre Ibovespa 3 Aralık'ı %1,11 düşüşle 170.703 puandan kapattı, dolar ise %1,21 artışla 5,6605 reale yükseldi.",
+   "baslik_en": "Brazil's industrial output falls 0.2% in October; Ibovespa drops 1.11%",
+   "ozet_en": "According to IBGE data reported by The Rio Times, Brazil's industrial production fell 0.2% in October from September and 2.8% from a year earlier. The same source said the Ibovespa closed 3 December down 1.11% at 170,703 points, while the dollar rose 1.21% to 5.6605 reais.",
+   "kaynaklar": [
+    {
+     "ad": "The Rio Times",
+     "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-thursday-december-3-2026/",
+     "zaman": "2026-12-04T00:56:00Z"
+    }
+   ]
+  }
+ ]
+}
