@@ -1,0 +1,114 @@
+{
+  "schema": "phd.ozet/1",
+  "schema_version": 1,
+  "source": "Piyasa Hava Durumu",
+  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
+  "generated_at": "2026-12-06T06:51:24Z",
+  "date": "2026-12-06",
+  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
+  "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
+  "items": [
+    {
+      "konu": "Kripto",
+      "baslik": "Bitcoin cumartesi 40.833 dolara inerek Ocak 2024'ten bu yana en düşük seviyeyi gördü",
+      "ozet": "Cryptonews'un Yahoo Finance'te yayımlanan haberine göre Bitcoin 5 Aralık'ta Binance'te 13:09 UTC'de 40.833 dolara geriledi, 21:08 UTC'de 43.289 dolara toparlandı. Glassnode cuma günü 5 milyar dolarlık rekor gerçekleşmiş zarar bildirdi. Farside verilerine göre ABD spot Bitcoin ETF'lerinden 4 Aralık'a kadarki 13 işlem gününde 5,24 milyar dolar net çıkış oldu.",
+      "baslik_en": "Bitcoin fell to $40,833 on Saturday, its lowest level since January 2024",
+      "ozet_en": "According to a Cryptonews report published on Yahoo Finance, bitcoin dropped to $40,833 on Binance at 13:09 UTC on December 5 and recovered to $43,289 by 21:08 UTC. Glassnode reported a record $5 billion in realized losses on Friday. Farside data show US spot bitcoin ETFs had $5.24 billion of net outflows over the 13 trading days to December 4.",
+      "kaynaklar": [
+        {
+          "ad": "Yahoo Finance / Cryptonews",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-40-833-lowest-213530317.html",
+          "zaman": "2026-12-05T21:35:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Şirketler",
+      "baslik": "Anthropic ve OpenAI kuantum sonrası şifrelemeye geçişi 2027'nin ilk yarısına çekti",
+      "ozet": "Fortune'un haberine göre Anthropic ve OpenAI cumartesi yaptıkları ortak açıklamada, kendi sistemlerinin kuantum sonrası kriptografiye (PQC) geçişini birkaç yıl sonrasından 2027'nin ilk yarısına aldıklarını duyurdu. Şirketler, yayımlanmamış modellerin testlerinde yaygın şifrelemede zayıflıklar bulduklarını, bunun kamu için acil tehdit oluşturmadığını ve bulguları ABD hükümetiyle paylaştıklarını belirtti.",
+      "baslik_en": "Anthropic and OpenAI move their post-quantum cryptography migration up to the first half of 2027",
+      "ozet_en": "According to Fortune, Anthropic and OpenAI said in a joint statement on Saturday that they are moving their own migration to post-quantum cryptography (PQC) from several years out to the first half of 2027. The companies said tests of unreleased models found weaknesses in widely used cryptography that do not pose an immediate public threat, and that they shared the findings with the US government.",
+      "kaynaklar": [
+        {
+          "ad": "Fortune",
+          "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+          "zaman": "2026-12-05T23:16:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Türkiye",
+      "baslik": "Şimşek: Savaş olmasaydı enflasyon en az 7 puan daha düşük olurdu",
+      "ozet": "ANKA'nın haberine göre Hazine ve Maliye Bakanı Mehmet Şimşek, Erzurum'daki 2. Palandöken Ekonomi Forumu'nda savaşın Türkiye'yi ağır etkilediğini ve aksi halde enflasyonun en az 7 puan daha düşük olacağını söyledi. Şimşek, bütçe açığının GSYH'nin %3'ü, kamu borcunun %22'si düzeyinde olduğunu; programın üçüncü aşamasının geciktiğini ama vazgeçilmediğini belirtti.",
+      "baslik_en": "Şimşek: inflation would be at least 7 points lower without the war",
+      "ozet_en": "According to ANKA, Treasury and Finance Minister Mehmet Şimşek told the 2nd Palandöken Economic Forum in Erzurum that the war hit Turkey hard and inflation would otherwise be at least 7 points lower. He said the budget deficit stands at 3% of GDP and public debt at 22%, and that the third phase of the programme is delayed but not abandoned.",
+      "kaynaklar": [
+        {
+          "ad": "ANKA Haber Ajansı",
+          "url": "https://ankahaber.net/haber/bakan-mehmet-simsek-savas-olmasaydi-enflasyon-en-az-7-puan-daha-dusuk-olacakti-c64ffb48",
+          "zaman": "2026-12-05T16:02:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Merkez bankaları",
+      "baslik": "Görevden ayrılacak ECB Başkanı Lagarde, Dünya Ekonomik Forumu başkanlığına seçildi",
+      "ozet": "AFP ve Reuters'a dayanan haberlere göre Dünya Ekonomik Forumu yönetim kurulu Christine Lagarde'ı oy birliğiyle başkan seçti; Lagarde teklifi kabul etmeyi planladığını söyledi. Lagarde'ın Şubat 2027'de ECB başkanlığından ayrılması bekleniyor; atamanın ECB Etik Komitesi ve Yönetim Konseyi onayından geçmesi gerekiyor.",
+      "baslik_en": "Outgoing ECB President Lagarde chosen to chair the World Economic Forum",
+      "ozet_en": "According to reports citing AFP and Reuters, the World Economic Forum board unanimously chose Christine Lagarde as its next chair, and she said she plans to accept. Lagarde is set to step down as ECB president in February 2027; the appointment must first be approved by the ECB's Ethics Committee and Governing Council.",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum",
+          "zaman": "2026-12-04T20:19:52Z"
+        }
+      ]
+    },
+    {
+      "konu": "Latin Amerika",
+      "baslik": "Arjantin Merkez Bankası anketi: 2026 büyüme beklentisi %0,6'ya indi",
+      "ozet": "Arjantin Merkez Bankası'nın (BCRA) 4 Aralık'ta yayımlanan Kasım Piyasa Beklentileri Anketi'ne (REM) göre katılımcıların medyan 2026 reel büyüme beklentisi 0,1 puan düşüşle %0,6 oldu. Kasım aylık enflasyon beklentisi %1,8'e çıktı; Aralık ortalaması için dolar kuru beklentisi 1.616 peso oldu. Anket 26–30 Kasım'da 45 katılımcıyla yapıldı.",
+      "baslik_en": "Argentina central bank survey: 2026 growth expectation cut to 0.6%",
+      "ozet_en": "According to the Central Bank of Argentina's (BCRA) November Market Expectations Survey (REM), published on December 4, the median 2026 real growth forecast fell 0.1 point to 0.6%. Expected November monthly inflation rose to 1.8%, and the exchange-rate forecast for the December average was 1,616 pesos per dollar. The survey was conducted on November 26–30 with 45 participants.",
+      "kaynaklar": [
+        {
+          "ad": "BCRA",
+          "url": "https://www.bcra.gob.ar/relevamiento-expectativas-mercado-rem/",
+          "zaman": "2026-12-04T00:00:00Z"
+        },
+        {
+          "ad": "BCRA (REM Kasım 2026, PDF)",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-2026-11.pdf"
+        }
+      ]
+    },
+    {
+      "konu": "Altın ve emtia",
+      "baslik": "ABD'de petrol ve gaz sondaj kulesi sayısı ikinci hafta 607'de sabit kaldı",
+      "ozet": "Baker Hughes verilerine dayanan habere göre ABD'de faal petrol ve doğalgaz sondaj kulesi sayısı 4 Aralık'ta biten haftada değişmeyerek 607 oldu. Petrol kulesi sayısı 470, gaz kulesi sayısı 127'de sabit kaldı. Toplam sayı bir yıl öncesine göre 58 kule (%11) yüksek.",
+      "baslik_en": "US oil and gas rig count unchanged at 607 for a second week",
+      "ozet_en": "According to a report based on Baker Hughes data, the number of active US oil and gas rigs was unchanged at 607 in the week to December 4. Oil rigs held at 470 and gas rigs at 127. The total was 58 rigs, or 11%, higher than a year earlier.",
+      "kaynaklar": [
+        {
+          "ad": "BOE Report (Reuters)",
+          "url": "https://boereport.com/2026/12/04/us-energy-firms-leave-total-rig-count-unchanged-for-second-week-says-baker-hughes/",
+          "zaman": "2026-12-04T18:42:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Asya",
+      "baslik": "Filipinler'de yıllık enflasyon kasımda %7,4'e geriledi",
+      "ozet": "GMA News'in haberine göre Filipinler'de yıllık enflasyon kasımda ekimdeki %7,8'den %7,4'e indi; yıl başından bu yana ortalama %5,8 oldu. Ulaştırma enflasyonu %20,1'den %16,1'e, benzin enflasyonu %51,1'den %32,1'e geriledi. Planlama Bakanı Arsenio Balisacan verileri bazı fiyat baskılarının azalmaya başladığına işaret olarak değerlendirdi.",
+      "baslik_en": "Philippine annual inflation eased to 7.4% in November",
+      "ozet_en": "According to GMA News, Philippine annual inflation eased to 7.4% in November from 7.8% in October, bringing the year-to-date average to 5.8%. Transport inflation slowed to 16.1% from 20.1% and gasoline inflation to 32.1% from 51.1%. Economic planning secretary Arsenio Balisacan described the figures as a sign that some price pressures are beginning to ease.",
+      "kaynaklar": [
+        {
+          "ad": "GMA News",
+          "url": "https://www.gmanetwork.com/news/money/economy/1011639/inflation-eases-to-7-4-in-november-2026/story/",
+          "zaman": "2026-12-04T01:15:00Z"
+        }
+      ]
+    }
+  ]
+}

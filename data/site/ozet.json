@@ -1,133 +1,114 @@
 {
- "schema": "phd.ozet/1",
- "schema_version": 1,
- "source": "Piyasa Hava Durumu",
- "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
- "generated_at": "2026-12-05T06:50:46Z",
- "date": "2026-12-05",
- "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
- "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
- "items": [
-  {
-   "konu": "Dünya ekonomisi",
-   "baslik": "ABD'de tarım dışı istihdam kasımda 6 bin kişi azaldı; işsizlik oranı %4,0'a indi",
-   "ozet": "ABD Çalışma İstatistikleri Bürosu'nun (BLS) verisine göre tarım dışı istihdam kasımda 6 bin kişi geriledi, işsizlik oranı %4,0 oldu. Ortalama saatlik kazanç aylık %0,2, yıllık %3,0 arttı. Eylül ve ekim verileri toplam 78 bin kişi aşağı yönlü revize edildi.",
-   "baslik_en": "US nonfarm payrolls fell by 6,000 in November; unemployment rate eased to 4.0%",
-   "ozet_en": "According to the US Bureau of Labor Statistics, nonfarm payrolls declined by 6,000 in November and the unemployment rate stood at 4.0%. Average hourly earnings rose 0.2% on the month and 3.0% over the year. September and October figures were revised down by a combined 78,000.",
-   "kaynaklar": [
+  "schema": "phd.ozet/1",
+  "schema_version": 1,
+  "source": "Piyasa Hava Durumu",
+  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
+  "generated_at": "2026-12-06T06:51:24Z",
+  "date": "2026-12-06",
+  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
+  "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
+  "items": [
     {
-     "ad": "U.S. Bureau of Labor Statistics",
-     "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-     "zaman": "2026-12-04T13:30:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Altın ve emtia",
-   "baslik": "Altın onsu %1,63 artışla 3.793,40 dolara çıktı; Brent petrol 91,63 dolardan kapandı",
-   "ozet": "Kitco'nun haberine göre spot altın, istihdam verisinin ardından günü 60,70 dolar artışla 3.793,40 dolarda tamamladı; gümüş %0,95 yükselişle 46,24 dolara çıktı. Aynı habere göre ocak vadeli WTI 83,15 dolardan, Brent 91,63 dolardan yaklaşık %1,4 düşüşle kapandı. Fed'in kararı 9 Aralık'ta açıklanacak.",
-   "baslik_en": "Gold rose 1.63% to $3,793.40 an ounce; Brent crude settled at $91.63",
-   "ozet_en": "According to Kitco, spot gold ended the day up $60.70 at $3,793.40 after the US jobs data, while silver rose 0.95% to $46.24. The same report said January WTI settled at $83.15 and Brent at $91.63, both down about 1.4%. The Federal Reserve's decision is due on December 9.",
-   "kaynaklar": [
-    {
-     "ad": "Kitco News",
-     "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
-     "zaman": "2026-12-04T22:24:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Şirketler",
-   "baslik": "Nvidia %7,81 düştü; Nasdaq %2,37, S&P 500 %1,49 geriledi",
-   "ozet": "Motley Fool'un haberine göre Nvidia hissesi cuma günü %7,81, AMD %8,01, Broadcom %7,82 düştü; Nasdaq %2,37, S&P 500 %1,49 geriledi. Habere göre düşüşte, Wall Street Journal'ın OpenAI'ın gelirinin iç hedefinin gerisinde kaldığına ilişkin haberi ve Nvidia'nın çeyreklik SEC bildirimini geciktirebileceğine dair raporlar etkili oldu.",
-   "baslik_en": "Nvidia fell 7.81%; Nasdaq lost 2.37% and the S&P 500 1.49%",
-   "ozet_en": "According to The Motley Fool, Nvidia shares fell 7.81% on Friday, AMD 8.01% and Broadcom 7.82%, while the Nasdaq declined 2.37% and the S&P 500 1.49%. The report linked the decline to a Wall Street Journal story that OpenAI's revenue was running below its internal target and to reports that Nvidia could delay its quarterly SEC filing.",
-   "kaynaklar": [
-    {
-     "ad": "The Motley Fool",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/",
-     "zaman": "2026-12-04T21:51:00Z"
+      "konu": "Kripto",
+      "baslik": "Bitcoin cumartesi 40.833 dolara inerek Ocak 2024'ten bu yana en düşük seviyeyi gördü",
+      "ozet": "Cryptonews'un Yahoo Finance'te yayımlanan haberine göre Bitcoin 5 Aralık'ta Binance'te 13:09 UTC'de 40.833 dolara geriledi, 21:08 UTC'de 43.289 dolara toparlandı. Glassnode cuma günü 5 milyar dolarlık rekor gerçekleşmiş zarar bildirdi. Farside verilerine göre ABD spot Bitcoin ETF'lerinden 4 Aralık'a kadarki 13 işlem gününde 5,24 milyar dolar net çıkış oldu.",
+      "baslik_en": "Bitcoin fell to $40,833 on Saturday, its lowest level since January 2024",
+      "ozet_en": "According to a Cryptonews report published on Yahoo Finance, bitcoin dropped to $40,833 on Binance at 13:09 UTC on December 5 and recovered to $43,289 by 21:08 UTC. Glassnode reported a record $5 billion in realized losses on Friday. Farside data show US spot bitcoin ETFs had $5.24 billion of net outflows over the 13 trading days to December 4.",
+      "kaynaklar": [
+        {
+          "ad": "Yahoo Finance / Cryptonews",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-40-833-lowest-213530317.html",
+          "zaman": "2026-12-05T21:35:00Z"
+        }
+      ]
     },
     {
-     "ad": "Yahoo Finance (TIKR)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html",
-     "zaman": "2026-12-04T16:24:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Kripto",
-   "baslik": "Bitcoin Şubat 2024'ten bu yana ilk kez 50 bin doların altına indi",
-   "ozet": "TheStreet'in Yahoo Finance'te yayımlanan haberine göre Bitcoin, perşembe günü yaklaşık %14 düşüşün ardından cuma günü %6 daha gerileyerek 49.795 dolara indi. Habere göre düşüş, ABD kurumlarının kuantuma dayanıklı şifrelemeye geçişin hızlandırılması çağrısının ardından başladı. CoinGlass verisine göre son 24 saatte kriptoda yaklaşık 952 milyon dolarlık pozisyon tasfiye edildi.",
-   "baslik_en": "Bitcoin dropped below $50,000 for the first time since February 2024",
-   "ozet_en": "According to TheStreet, republished on Yahoo Finance, Bitcoin fell another 6% on Friday to $49,795 after a drop of nearly 14% on Thursday. The report said the decline began after US agencies called for faster adoption of quantum-resistant encryption. CoinGlass data cited in the article showed about $952 million of crypto positions liquidated over 24 hours.",
-   "kaynaklar": [
-    {
-     "ad": "Yahoo Finance (TheStreet)",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50k-first-213205600.html",
-     "zaman": "2026-12-04T21:32:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Türkiye",
-   "baslik": "BIST 100 %0,31 artışla 10.922,46 puandan kapandı; bankacılık endeksi %2,07 düştü",
-   "ozet": "Borsa İstanbul'da BIST 100 endeksi cuma günü 34,26 puan artışla 10.922,46 puandan kapandı. BIST Bankacılık endeksi %2,07 düşüşle 14.356,78 puana geriledi; BloombergHT'ye göre BIST 30'da en belirgin düşüşler YKBNK (%3,3) ve AKBNK'da (%2,11) görüldü. Dolar/TL 50,99 seviyesindeydi.",
-   "baslik_en": "BIST 100 closed up 0.31% at 10,922.46; the banking index fell 2.07%",
-   "ozet_en": "Borsa Istanbul's BIST 100 index closed Friday up 34.26 points at 10,922.46. The BIST Banks index fell 2.07% to 14,356.78; according to BloombergHT, the largest declines in the BIST 30 were in YKBNK (3.3%) and AKBNK (2.11%). The US dollar traded at 50.99 lira.",
-   "kaynaklar": [
-    {
-     "ad": "CNBC-e",
-     "url": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-tamamladi-4-aralik-2026-h43286",
-     "zaman": "2026-12-04T15:20:00Z"
+      "konu": "Şirketler",
+      "baslik": "Anthropic ve OpenAI kuantum sonrası şifrelemeye geçişi 2027'nin ilk yarısına çekti",
+      "ozet": "Fortune'un haberine göre Anthropic ve OpenAI cumartesi yaptıkları ortak açıklamada, kendi sistemlerinin kuantum sonrası kriptografiye (PQC) geçişini birkaç yıl sonrasından 2027'nin ilk yarısına aldıklarını duyurdu. Şirketler, yayımlanmamış modellerin testlerinde yaygın şifrelemede zayıflıklar bulduklarını, bunun kamu için acil tehdit oluşturmadığını ve bulguları ABD hükümetiyle paylaştıklarını belirtti.",
+      "baslik_en": "Anthropic and OpenAI move their post-quantum cryptography migration up to the first half of 2027",
+      "ozet_en": "According to Fortune, Anthropic and OpenAI said in a joint statement on Saturday that they are moving their own migration to post-quantum cryptography (PQC) from several years out to the first half of 2027. The companies said tests of unreleased models found weaknesses in widely used cryptography that do not pose an immediate public threat, and that they shared the findings with the US government.",
+      "kaynaklar": [
+        {
+          "ad": "Fortune",
+          "url": "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/",
+          "zaman": "2026-12-05T23:16:00Z"
+        }
+      ]
     },
     {
-     "ad": "BloombergHT",
-     "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-4-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3796673",
-     "zaman": "2026-12-04T15:30:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Merkez bankaları",
-   "baslik": "TCMB'nin brüt rezervleri 136,7 milyar dolara indi",
-   "ozet": "BloombergHT'nin TCMB verilerine dayanan haberine göre brüt rezervler 27 Kasım haftasında 5,3 milyar dolar azalarak 136,7 milyar dolara geriledi; bu, Mayıs 2024'ten bu yana en düşük seviye. Aynı habere göre swap hariç net rezervler 11,8 milyar dolar azalarak yaklaşık eksi 112 milyon dolar oldu.",
-   "baslik_en": "CBRT gross reserves fell to $136.7 billion",
-   "ozet_en": "According to BloombergHT, citing central bank data, Türkiye's gross reserves fell by $5.3 billion in the week of November 27 to $136.7 billion, the lowest since May 2024. The same report said net reserves excluding swaps fell by $11.8 billion to about minus $112 million.",
-   "kaynaklar": [
+      "konu": "Türkiye",
+      "baslik": "Şimşek: Savaş olmasaydı enflasyon en az 7 puan daha düşük olurdu",
+      "ozet": "ANKA'nın haberine göre Hazine ve Maliye Bakanı Mehmet Şimşek, Erzurum'daki 2. Palandöken Ekonomi Forumu'nda savaşın Türkiye'yi ağır etkilediğini ve aksi halde enflasyonun en az 7 puan daha düşük olacağını söyledi. Şimşek, bütçe açığının GSYH'nin %3'ü, kamu borcunun %22'si düzeyinde olduğunu; programın üçüncü aşamasının geciktiğini ama vazgeçilmediğini belirtti.",
+      "baslik_en": "Şimşek: inflation would be at least 7 points lower without the war",
+      "ozet_en": "According to ANKA, Treasury and Finance Minister Mehmet Şimşek told the 2nd Palandöken Economic Forum in Erzurum that the war hit Turkey hard and inflation would otherwise be at least 7 points lower. He said the budget deficit stands at 3% of GDP and public debt at 22%, and that the third phase of the programme is delayed but not abandoned.",
+      "kaynaklar": [
+        {
+          "ad": "ANKA Haber Ajansı",
+          "url": "https://ankahaber.net/haber/bakan-mehmet-simsek-savas-olmasaydi-enflasyon-en-az-7-puan-daha-dusuk-olacakti-c64ffb48",
+          "zaman": "2026-12-05T16:02:00Z"
+        }
+      ]
+    },
     {
-     "ad": "BloombergHT",
-     "url": "https://www.bloomberght.com/tcmb-rezervleri-2-5-yilin-en-dusuk-seviyesinde-3796443",
-     "zaman": "2026-12-03T11:52:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Asya",
-   "baslik": "Hindistan Merkez Bankası politika faizini 50 baz puan artırarak %6'ya yükseltti",
-   "ozet": "Business Standard'ın haberine göre Hindistan Merkez Bankası (RBI) para politikası kurulu repo faizini oy birliğiyle %5,5'ten %6'ya çıkardı. Habere göre Başkan Sanjay Malhotra, perakende enflasyonun %6'lık tolerans bandının üst sınırını aştığını belirtti. RBI, 2026-27 mali yılı için büyüme tahminini %7,5, enflasyon tahminini %5,3 olarak açıkladı.",
-   "baslik_en": "Reserve Bank of India raised its policy rate by 50 basis points to 6%",
-   "ozet_en": "According to Business Standard, the Reserve Bank of India's monetary policy committee unanimously raised the repo rate from 5.5% to 6%. Governor Sanjay Malhotra said retail inflation had crossed the upper limit of the 6% tolerance band, the report said. The RBI projected growth of 7.5% and inflation of 5.3% for fiscal 2026-27.",
-   "kaynaklar": [
+      "konu": "Merkez bankaları",
+      "baslik": "Görevden ayrılacak ECB Başkanı Lagarde, Dünya Ekonomik Forumu başkanlığına seçildi",
+      "ozet": "AFP ve Reuters'a dayanan haberlere göre Dünya Ekonomik Forumu yönetim kurulu Christine Lagarde'ı oy birliğiyle başkan seçti; Lagarde teklifi kabul etmeyi planladığını söyledi. Lagarde'ın Şubat 2027'de ECB başkanlığından ayrılması bekleniyor; atamanın ECB Etik Komitesi ve Yönetim Konseyi onayından geçmesi gerekiyor.",
+      "baslik_en": "Outgoing ECB President Lagarde chosen to chair the World Economic Forum",
+      "ozet_en": "According to reports citing AFP and Reuters, the World Economic Forum board unanimously chose Christine Lagarde as its next chair, and she said she plans to accept. Lagarde is set to step down as ECB president in February 2027; the appointment must first be approved by the ECB's Ethics Committee and Governing Council.",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum",
+          "zaman": "2026-12-04T20:19:52Z"
+        }
+      ]
+    },
     {
-     "ad": "Business Standard",
-     "url": "https://www.business-standard.com/amp/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
-     "zaman": "2026-12-04T04:34:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Latin Amerika",
-   "baslik": "Brezilya'nın kasım dış ticaret fazlası 7,664 milyar dolar oldu; Ibovespa %0,25 geriledi",
-   "ozet": "The Rio Times'ın haberine göre Brezilya kasımda 7,664 milyar dolar dış ticaret fazlası verdi; ekimde fazla 9,135 milyar dolardı. Ibovespa endeksi %0,25 düşüşle 170.284 puandan kapandı. Dolar/real kuru %0,70 artışla 5,7004 oldu.",
-   "baslik_en": "Brazil posted a $7.664 billion trade surplus in November; Ibovespa slipped 0.25%",
-   "ozet_en": "According to The Rio Times, Brazil recorded a trade surplus of $7.664 billion in November, compared with $9.135 billion in October. The Ibovespa index closed down 0.25% at 170,284 points. The US dollar rose 0.70% to 5.7004 reais.",
-   "kaynaklar": [
+      "konu": "Latin Amerika",
+      "baslik": "Arjantin Merkez Bankası anketi: 2026 büyüme beklentisi %0,6'ya indi",
+      "ozet": "Arjantin Merkez Bankası'nın (BCRA) 4 Aralık'ta yayımlanan Kasım Piyasa Beklentileri Anketi'ne (REM) göre katılımcıların medyan 2026 reel büyüme beklentisi 0,1 puan düşüşle %0,6 oldu. Kasım aylık enflasyon beklentisi %1,8'e çıktı; Aralık ortalaması için dolar kuru beklentisi 1.616 peso oldu. Anket 26–30 Kasım'da 45 katılımcıyla yapıldı.",
+      "baslik_en": "Argentina central bank survey: 2026 growth expectation cut to 0.6%",
+      "ozet_en": "According to the Central Bank of Argentina's (BCRA) November Market Expectations Survey (REM), published on December 4, the median 2026 real growth forecast fell 0.1 point to 0.6%. Expected November monthly inflation rose to 1.8%, and the exchange-rate forecast for the December average was 1,616 pesos per dollar. The survey was conducted on November 26–30 with 45 participants.",
+      "kaynaklar": [
+        {
+          "ad": "BCRA",
+          "url": "https://www.bcra.gob.ar/relevamiento-expectativas-mercado-rem/",
+          "zaman": "2026-12-04T00:00:00Z"
+        },
+        {
+          "ad": "BCRA (REM Kasım 2026, PDF)",
+          "url": "https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/relevamiento-expectativas-mercado-2026-11.pdf"
+        }
+      ]
+    },
     {
-     "ad": "The Rio Times",
-     "url": "https://www.riotimesonline.com/brazil-markets-ibovespa-real-friday-december-4-2026/"
+      "konu": "Altın ve emtia",
+      "baslik": "ABD'de petrol ve gaz sondaj kulesi sayısı ikinci hafta 607'de sabit kaldı",
+      "ozet": "Baker Hughes verilerine dayanan habere göre ABD'de faal petrol ve doğalgaz sondaj kulesi sayısı 4 Aralık'ta biten haftada değişmeyerek 607 oldu. Petrol kulesi sayısı 470, gaz kulesi sayısı 127'de sabit kaldı. Toplam sayı bir yıl öncesine göre 58 kule (%11) yüksek.",
+      "baslik_en": "US oil and gas rig count unchanged at 607 for a second week",
+      "ozet_en": "According to a report based on Baker Hughes data, the number of active US oil and gas rigs was unchanged at 607 in the week to December 4. Oil rigs held at 470 and gas rigs at 127. The total was 58 rigs, or 11%, higher than a year earlier.",
+      "kaynaklar": [
+        {
+          "ad": "BOE Report (Reuters)",
+          "url": "https://boereport.com/2026/12/04/us-energy-firms-leave-total-rig-count-unchanged-for-second-week-says-baker-hughes/",
+          "zaman": "2026-12-04T18:42:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Asya",
+      "baslik": "Filipinler'de yıllık enflasyon kasımda %7,4'e geriledi",
+      "ozet": "GMA News'in haberine göre Filipinler'de yıllık enflasyon kasımda ekimdeki %7,8'den %7,4'e indi; yıl başından bu yana ortalama %5,8 oldu. Ulaştırma enflasyonu %20,1'den %16,1'e, benzin enflasyonu %51,1'den %32,1'e geriledi. Planlama Bakanı Arsenio Balisacan verileri bazı fiyat baskılarının azalmaya başladığına işaret olarak değerlendirdi.",
+      "baslik_en": "Philippine annual inflation eased to 7.4% in November",
+      "ozet_en": "According to GMA News, Philippine annual inflation eased to 7.4% in November from 7.8% in October, bringing the year-to-date average to 5.8%. Transport inflation slowed to 16.1% from 20.1% and gasoline inflation to 32.1% from 51.1%. Economic planning secretary Arsenio Balisacan described the figures as a sign that some price pressures are beginning to ease.",
+      "kaynaklar": [
+        {
+          "ad": "GMA News",
+          "url": "https://www.gmanetwork.com/news/money/economy/1011639/inflation-eases-to-7-4-in-november-2026/story/",
+          "zaman": "2026-12-04T01:15:00Z"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
