@@ -1,0 +1,153 @@
+{
+ "schema": "phd.ozet/1",
+ "schema_version": 1,
+ "source": "Piyasa Hava Durumu",
+ "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
+ "generated_at": "2026-12-07T06:52:55Z",
+ "date": "2026-12-07",
+ "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
+ "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
+ "items": [
+  {
+   "konu": "Merkez bankaları",
+   "baslik": "Fed'in 9 Aralık'taki faiz kararı öncesinde piyasalar 25 baz puanlık artışı bekliyor",
+   "ozet": "AP'nin haberine göre Fed'in bu hafta enflasyonla mücadele için politika faizini artırması geniş ölçüde bekleniyor; Japonya Merkez Bankası'nın iki günlük toplantısı ise gelecek hafta. Yirmidört'ün piyasa özetine göre piyasalar 25 baz puanlık artışı kesin gözüyle görüyor ve kararın ardından Fed Başkanı Kevin Warsh açıklama yapacak. ABD'de tarım dışı istihdam kasımda 6 bin kişi azalmıştı.",
+   "baslik_en": "Markets expect a 25 basis point hike ahead of the Fed's December 9 decision",
+   "ozet_en": "According to AP, the Fed is widely expected to raise its policy rate this week to fight high inflation, while the Bank of Japan holds its two-day meeting next week. A Yirmidört market report said markets see a 25 basis point hike as a certainty, with Fed Chair Kevin Warsh to speak after the decision. US nonfarm payrolls fell by 6,000 in November.",
+   "kaynaklar": [
+    {
+     "ad": "AP (KSAT)",
+     "url": "https://www.ksat.com/business/2026/12/07/asian-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/",
+     "zaman": "2026-12-07T05:02:00Z"
+    },
+    {
+     "ad": "Yirmidört TV",
+     "url": "https://www.yirmidort.tv/ekonomi/kuresel-piyasalar-7-aralik-pazartesi-haftasina-satis-baskisiyla-basladi-302718",
+     "zaman": "2026-12-07T06:38:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Türkiye",
+   "baslik": "TCMB yılın son faiz kararını 10 Aralık'ta açıklayacak; ankette tüm ekonomistler %36'da sabit bekliyor",
+   "ozet": "TCMB Para Politikası Kurulu kararını 10 Aralık Perşembe 14.00'te açıklayacak; politika faizi Ekim'deki 100 baz puanlık indirimin ardından %36. Matriks Haber'in 32 ekonomistin katıldığı anketine göre katılımcıların tamamı faizin sabit kalmasını bekliyor. Yirmidört'ün haberine göre dolar/TL pazartesi güne 51,02'den başladı.",
+   "baslik_en": "CBRT to announce its last rate decision of the year on December 10; all economists in a survey expect a hold at 36%",
+   "ozet_en": "The Central Bank of the Republic of Türkiye will announce its Monetary Policy Committee decision on Thursday, December 10 at 14:00; the policy rate stands at 36% after a 100 basis point cut in October. According to a Matriks Haber survey of 32 economists, all participants expect the rate to be held. Yirmidört reported that USD/TRY opened Monday at 51.02.",
+   "kaynaklar": [
+    {
+     "ad": "Borsa Gündem / Matriks Haber",
+     "url": "https://www.borsagundem.com.tr/tcmb-yilin-son-faiz-kararini-10-aralikta-aciklayacak",
+     "zaman": "2026-12-04T12:45:00Z"
+    },
+    {
+     "ad": "Yirmidört TV",
+     "url": "https://www.yirmidort.tv/ekonomi/kuresel-piyasalar-7-aralik-pazartesi-haftasina-satis-baskisiyla-basladi-302718",
+     "zaman": "2026-12-07T06:38:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Altın ve emtia",
+   "baslik": "Altın onsu Fed kararı öncesinde %0,8 düşüşle 3.759,57 dolara geriledi",
+   "ozet": "Business Recorder'da yayımlanan Reuters haberine göre spot altın pazartesi 01.50 GMT itibarıyla, 18 Kasım'dan bu yana en yüksek seviyeyi gördükten sonra %0,8 düşüşle ons başına 3.759,57 dolara indi. Şubat vadeli ABD altın kontratı 3.784,50 dolarda yatay seyretti. Spot gümüş %0,4 düşüşle 46,04 dolar, platin %0,9 artışla 1.389,53 dolar oldu.",
+   "baslik_en": "Gold eases 0.8% to $3,759.57 an ounce ahead of the Fed decision",
+   "ozet_en": "According to a Reuters report published by Business Recorder, spot gold fell 0.8% to $3,759.57 an ounce by 0150 GMT on Monday after touching its highest level since November 18. US gold futures for February delivery were steady at $3,784.50. Spot silver fell 0.4% to $46.04 and platinum rose 0.9% to $1,389.53.",
+   "kaynaklar": [
+    {
+     "ad": "Business Recorder / Reuters",
+     "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus",
+     "zaman": "2026-12-07T02:41:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Altın ve emtia",
+   "baslik": "Saudi Aramco, Asya'ya Arab Light ocak fiyatını üst üste üçüncü ay 1 dolar düşürdü",
+   "ozet": "House of Saud'un haberine göre Saudi Aramco, Asya'ya satılan Arab Light ham petrolünün ocak resmî satış fiyatını Oman/Dubai ortalamasına göre varil başına 1 dolar indirerek 8 dolar iskontoya çekti. Asya'ya giden diğer tüm türler de 1 dolar düşürüldü; Kuzeybatı Avrupa fiyatları 1 dolar indirilirken Kuzey Amerika fiyatları değişmedi. AP'ye göre Brent pazartesi sabah %1,4 artışla 92,87 dolara çıktı.",
+   "baslik_en": "Saudi Aramco cuts January Arab Light price to Asia by $1 for a third straight month",
+   "ozet_en": "According to House of Saud, Saudi Aramco cut its January official selling price for Arab Light crude to Asia by $1 a barrel to a discount of $8 against the Oman/Dubai average. All other grades to Asia were also cut by $1; Northwest Europe prices were lowered by $1 while North America prices were unchanged. AP reported Brent rose 1.4% to $92.87 on Monday morning.",
+   "kaynaklar": [
+    {
+     "ad": "House of Saud",
+     "url": "https://houseofsaud.com/aramco-january-2027-osp-asia-cut/",
+     "zaman": "2026-12-06T14:27:46Z"
+    },
+    {
+     "ad": "24 News HD",
+     "url": "https://www.24newshd.tv/07-Dec-2026/saudi-arabia-cuts-asia-oil-prices-third-month",
+     "zaman": "2026-12-07T04:16:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Asya",
+   "baslik": "Asya borsaları pazartesi karışık seyretti; Nikkei %0,4, Şanghay %0,9 düştü",
+   "ozet": "AP'nin haberine göre pazartesi öğleden sonra Japonya'da Nikkei 225 %0,4 düşüşle 59.729,82'ye, Güney Kore'de Kospi %0,7 düşüşle 5.203,28'e geriledi. Hong Kong'da Hang Seng %0,5 yükselirken Şanghay Bileşik %0,9 düştü. AP, yatırımcıların yapay zekâ hisselerindeki son dalgalanma nedeniyle temkinli olduğunu aktardı; dolar 160,77 yene çıktı.",
+   "baslik_en": "Asian shares mixed on Monday; Nikkei down 0.4%, Shanghai down 0.9%",
+   "ozet_en": "According to AP, in Monday afternoon trading Japan's Nikkei 225 fell 0.4% to 59,729.82 and South Korea's Kospi fell 0.7% to 5,203.28. Hong Kong's Hang Seng rose 0.5% while the Shanghai Composite fell 0.9%. AP said investors were cautious after recent turmoil in AI-related shares; the dollar rose to 160.77 yen.",
+   "kaynaklar": [
+    {
+     "ad": "AP (KSAT)",
+     "url": "https://www.ksat.com/business/2026/12/07/asian-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/",
+     "zaman": "2026-12-07T05:02:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Kripto",
+   "baslik": "Bitcoin pazar günü toparlanarak 46.529 dolara çıktı; pazartesi 47 bin doların üzerinde",
+   "ozet": "The Motley Fool'un haberine göre Bitcoin pazar günü 46.529,09 dolara, Ethereum 1.443,64 dolara yükseldi. Habere göre toparlanma, OpenAI ve Anthropic'in şifreleme açıklarından kaynaklanan acil tehdidi küçümseyen ortak açıklamasının ardından geldi. Yirmidört'ün haberine göre Bitcoin pazartesi sabahı 47 bin doların üzerinde seyretti.",
+   "baslik_en": "Bitcoin rebounds to $46,529 on Sunday and holds above $47,000 on Monday",
+   "ozet_en": "According to The Motley Fool, bitcoin rose to $46,529.09 and ether to $1,443.64 on Sunday. The report said the rebound followed a joint statement from OpenAI and Anthropic that downplayed the immediate threat from identified cryptographic vulnerabilities. Yirmidört reported bitcoin was holding above $47,000 on Monday morning.",
+   "kaynaklar": [
+    {
+     "ad": "The Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/",
+     "zaman": "2026-12-06T22:37:00Z"
+    },
+    {
+     "ad": "Yirmidört TV",
+     "url": "https://www.yirmidort.tv/ekonomi/kuresel-piyasalar-7-aralik-pazartesi-haftasina-satis-baskisiyla-basladi-302718",
+     "zaman": "2026-12-07T06:38:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Şirketler",
+   "baslik": "Nasdaq ve NYSE Arca'da haftanın beş günü 23 saat işlem dönemi başladı",
+   "ozet": "Nasdaq'ın bilgilendirme sayfasına göre 23/5 işlem düzenine geçiş 6 Aralık pazar günü gerçekleşti; günlük işlemlere ABD saatiyle 20.00–21.00 arasında bir saatlik bakım arası veriliyor. Yahoo Finance'in haberine göre işlemler pazar 21.00'den cuma 20.00'ye kadar sürüyor ve yeni gece seansı NYSE Arca'da da açıldı.",
+   "baslik_en": "Nasdaq and NYSE Arca begin 23-hour trading five days a week",
+   "ozet_en": "According to Nasdaq's information page, the transition to 23/5 trading took place on Sunday, December 6, with a one-hour industry-wide pause from 8 p.m. to 9 p.m. ET each day. Yahoo Finance reported that trading now runs from 9 p.m. Sunday to 8 p.m. Friday ET and that the new overnight session also opened on NYSE Arca.",
+   "kaynaklar": [
+    {
+     "ad": "Nasdaq",
+     "url": "https://www.nasdaq.com/23-5-trading"
+    },
+    {
+     "ad": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html",
+     "zaman": "2026-12-07T02:53:00Z"
+    }
+   ]
+  },
+  {
+   "konu": "Latin Amerika",
+   "baslik": "Brezilya'da Lula hükümetinin harcama frenini içeren anayasa değişikliği teklifi bugün sunulacak",
+   "ozet": "Rio Times'ın Metrópoles'e dayanan haberine göre Lula hükümetinin harcama artışını sınırlayan anayasa değişikliği teklifi 7 Aralık'ta sunulacak; resmî metin henüz yayımlanmadı. Brezilya Merkez Bankası'na göre brüt kamu borcu ekimde GSYH'nin %83,70'i oldu. Para Politikası Komitesi (Copom) 9 Aralık'ta kararını açıklayacak; Selic %13,75 düzeyinde.",
+   "baslik_en": "Brazil's Lula government to present constitutional amendment with spending brake today",
+   "ozet_en": "According to the Rio Times, citing Metrópoles, the Lula government's constitutional amendment capping spending growth is due to be presented on December 7; no official text has been published yet. Brazil's central bank put gross government debt at 83.70% of GDP in October. The Copom announces its rate decision on December 9, with the Selic at 13.75%.",
+   "kaynaklar": [
+    {
+     "ad": "The Rio Times",
+     "url": "https://www.riotimesonline.com/lula-spending-brake-brazil-debt-fiscal-package/",
+     "zaman": "2026-12-07T04:07:00Z"
+    },
+    {
+     "ad": "The Rio Times (Morning Call)",
+     "url": "https://www.riotimesonline.com/brazils-financial-morning-call-for-monday-december-7-2026/",
+     "zaman": "2026-12-07T01:51:00Z"
+    }
+   ]
+  }
+ ]
+}
