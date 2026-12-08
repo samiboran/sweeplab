@@ -1,153 +1,147 @@
 {
- "schema": "phd.ozet/1",
- "schema_version": 1,
- "source": "Piyasa Hava Durumu",
- "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
- "generated_at": "2026-12-07T06:52:55Z",
- "date": "2026-12-07",
- "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
- "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
- "items": [
-  {
-   "konu": "Merkez bankaları",
-   "baslik": "Fed'in 9 Aralık'taki faiz kararı öncesinde piyasalar 25 baz puanlık artışı bekliyor",
-   "ozet": "AP'nin haberine göre Fed'in bu hafta enflasyonla mücadele için politika faizini artırması geniş ölçüde bekleniyor; Japonya Merkez Bankası'nın iki günlük toplantısı ise gelecek hafta. Yirmidört'ün piyasa özetine göre piyasalar 25 baz puanlık artışı kesin gözüyle görüyor ve kararın ardından Fed Başkanı Kevin Warsh açıklama yapacak. ABD'de tarım dışı istihdam kasımda 6 bin kişi azalmıştı.",
-   "baslik_en": "Markets expect a 25 basis point hike ahead of the Fed's December 9 decision",
-   "ozet_en": "According to AP, the Fed is widely expected to raise its policy rate this week to fight high inflation, while the Bank of Japan holds its two-day meeting next week. A Yirmidört market report said markets see a 25 basis point hike as a certainty, with Fed Chair Kevin Warsh to speak after the decision. US nonfarm payrolls fell by 6,000 in November.",
-   "kaynaklar": [
+  "schema": "phd.ozet/1",
+  "schema_version": 1,
+  "source": "Piyasa Hava Durumu",
+  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
+  "generated_at": "2026-12-08T06:56:28Z",
+  "date": "2026-12-08",
+  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
+  "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
+  "items": [
     {
-     "ad": "AP (KSAT)",
-     "url": "https://www.ksat.com/business/2026/12/07/asian-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/",
-     "zaman": "2026-12-07T05:02:00Z"
+      "konu": "Türkiye",
+      "baslik": "BIST 100 pazartesi %2,11 düşüşle 10.692,37 puandan kapandı; iletişim endeksi yaklaşık %5 geriledi",
+      "ozet": "BS Finans'ın gün sonu raporuna göre BIST 100, 25 Kasım'dan bu yana en düşük kapanışını yaptı; bankacılık endeksi %2,70, holding endeksi %2,54 düştü ve işlem hacmi 83 milyar TL oldu. CNBC-e'ye göre salı sabahı Aralık vadeli BIST 30 kontratı %0,17 yükselişle açıldı; TCMB'nin faiz kararı 10 Aralık Perşembe günü açıklanacak.",
+      "baslik_en": "BIST 100 closed Monday down 2.11% at 10,692.37; the communications index fell about 5%",
+      "ozet_en": "According to BS Finans' closing report, the BIST 100 posted its lowest close since 25 November; the banking index fell 2.70%, the holding index 2.54%, and turnover was 83 billion lira. CNBC-e reports that the December BIST 30 futures contract opened 0.17% higher on Tuesday morning; the central bank's rate decision is due Thursday, 10 December.",
+      "kaynaklar": [
+        {
+          "ad": "BS Finans",
+          "url": "https://bsfinans.com/borsa-istanbul-aksam-baskisi-7-aralik-2026/",
+          "zaman": "2026-12-07T16:09:51Z"
+        },
+        {
+          "ad": "CNBC-e",
+          "url": "https://www.cnbce.com/borsa/borsa-istanbul-canli-gozler-tcmb-karari-oncesi-son-virajlarinda-8-aralik-2026-h43519",
+          "zaman": "2026-12-08T06:32:00Z"
+        }
+      ]
     },
     {
-     "ad": "Yirmidört TV",
-     "url": "https://www.yirmidort.tv/ekonomi/kuresel-piyasalar-7-aralik-pazartesi-haftasina-satis-baskisiyla-basladi-302718",
-     "zaman": "2026-12-07T06:38:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Türkiye",
-   "baslik": "TCMB yılın son faiz kararını 10 Aralık'ta açıklayacak; ankette tüm ekonomistler %36'da sabit bekliyor",
-   "ozet": "TCMB Para Politikası Kurulu kararını 10 Aralık Perşembe 14.00'te açıklayacak; politika faizi Ekim'deki 100 baz puanlık indirimin ardından %36. Matriks Haber'in 32 ekonomistin katıldığı anketine göre katılımcıların tamamı faizin sabit kalmasını bekliyor. Yirmidört'ün haberine göre dolar/TL pazartesi güne 51,02'den başladı.",
-   "baslik_en": "CBRT to announce its last rate decision of the year on December 10; all economists in a survey expect a hold at 36%",
-   "ozet_en": "The Central Bank of the Republic of Türkiye will announce its Monetary Policy Committee decision on Thursday, December 10 at 14:00; the policy rate stands at 36% after a 100 basis point cut in October. According to a Matriks Haber survey of 32 economists, all participants expect the rate to be held. Yirmidört reported that USD/TRY opened Monday at 51.02.",
-   "kaynaklar": [
-    {
-     "ad": "Borsa Gündem / Matriks Haber",
-     "url": "https://www.borsagundem.com.tr/tcmb-yilin-son-faiz-kararini-10-aralikta-aciklayacak",
-     "zaman": "2026-12-04T12:45:00Z"
+      "konu": "Merkez bankaları",
+      "baslik": "Fed'in iki günlük para politikası toplantısı bugün başlıyor; karar 9 Aralık'ta açıklanacak",
+      "ozet": "Fed'in resmî takvimine göre FOMC 8-9 Aralık'ta toplanıyor; karar metni 9 Aralık'ta ABD doğu saatiyle 14.00'te (TSİ 22.00), Başkan'ın basın toplantısı 14.30'da yapılacak. Money365'in derlemesine göre politika faizi aralığı Eylül'deki artıştan bu yana %3,75-4,00 seviyesinde bulunuyor ve CME FedWatch verileri 25 baz puanlık artışı fiyatlıyordu.",
+      "baslik_en": "The Fed's two-day policy meeting starts today; the decision is due on 9 December",
+      "ozet_en": "According to the Fed's official calendar, the FOMC meets on 8-9 December, with the statement at 2:00 p.m. ET on 9 December and the press conference at 2:30 p.m. Money365 notes the target range has been 3.75-4.00% since September's increase, and CME FedWatch data were pricing a 25 basis point increase.",
+      "kaynaklar": [
+        {
+          "ad": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        },
+        {
+          "ad": "Money365",
+          "url": "https://www.money365.market/articles/fed-december-2026-meeting-preview",
+          "zaman": "2026-11-27T00:00:00Z"
+        }
+      ]
     },
     {
-     "ad": "Yirmidört TV",
-     "url": "https://www.yirmidort.tv/ekonomi/kuresel-piyasalar-7-aralik-pazartesi-haftasina-satis-baskisiyla-basladi-302718",
-     "zaman": "2026-12-07T06:38:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Altın ve emtia",
-   "baslik": "Altın onsu Fed kararı öncesinde %0,8 düşüşle 3.759,57 dolara geriledi",
-   "ozet": "Business Recorder'da yayımlanan Reuters haberine göre spot altın pazartesi 01.50 GMT itibarıyla, 18 Kasım'dan bu yana en yüksek seviyeyi gördükten sonra %0,8 düşüşle ons başına 3.759,57 dolara indi. Şubat vadeli ABD altın kontratı 3.784,50 dolarda yatay seyretti. Spot gümüş %0,4 düşüşle 46,04 dolar, platin %0,9 artışla 1.389,53 dolar oldu.",
-   "baslik_en": "Gold eases 0.8% to $3,759.57 an ounce ahead of the Fed decision",
-   "ozet_en": "According to a Reuters report published by Business Recorder, spot gold fell 0.8% to $3,759.57 an ounce by 0150 GMT on Monday after touching its highest level since November 18. US gold futures for February delivery were steady at $3,784.50. Spot silver fell 0.4% to $46.04 and platinum rose 0.9% to $1,389.53.",
-   "kaynaklar": [
-    {
-     "ad": "Business Recorder / Reuters",
-     "url": "https://www.brecorder.com/news/40452400/gold-retreats-from-over-two-week-high-fed-decision-in-focus",
-     "zaman": "2026-12-07T02:41:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Altın ve emtia",
-   "baslik": "Saudi Aramco, Asya'ya Arab Light ocak fiyatını üst üste üçüncü ay 1 dolar düşürdü",
-   "ozet": "House of Saud'un haberine göre Saudi Aramco, Asya'ya satılan Arab Light ham petrolünün ocak resmî satış fiyatını Oman/Dubai ortalamasına göre varil başına 1 dolar indirerek 8 dolar iskontoya çekti. Asya'ya giden diğer tüm türler de 1 dolar düşürüldü; Kuzeybatı Avrupa fiyatları 1 dolar indirilirken Kuzey Amerika fiyatları değişmedi. AP'ye göre Brent pazartesi sabah %1,4 artışla 92,87 dolara çıktı.",
-   "baslik_en": "Saudi Aramco cuts January Arab Light price to Asia by $1 for a third straight month",
-   "ozet_en": "According to House of Saud, Saudi Aramco cut its January official selling price for Arab Light crude to Asia by $1 a barrel to a discount of $8 against the Oman/Dubai average. All other grades to Asia were also cut by $1; Northwest Europe prices were lowered by $1 while North America prices were unchanged. AP reported Brent rose 1.4% to $92.87 on Monday morning.",
-   "kaynaklar": [
-    {
-     "ad": "House of Saud",
-     "url": "https://houseofsaud.com/aramco-january-2027-osp-asia-cut/",
-     "zaman": "2026-12-06T14:27:46Z"
+      "konu": "Dünya ekonomisi",
+      "baslik": "Wall Street pazartesi düştü: S&P 500 %1,0, Nasdaq %1,5 geriledi; Nvidia ve Tesla öne çıktı",
+      "ozet": "AP'nin verilerine göre S&P 500 74,53 puan düşüşle 7.222,54'ten, Nasdaq 23.826,04'ten, Dow Jones %0,7 kayıpla 50.420,61'den kapandı. AP, S&P 500'deki en büyük yükün çeyrek raporunu geciktiren Nvidia'dan geldiğini yazdı; Nvidia cuma günü SEC'e geç bildirim (NT 10-Q) formu sunmuş ve gerekçe olarak yönetim kurulunun başlattığı bağımsız soruşturmayı göstermişti.",
+      "baslik_en": "Wall Street fell Monday: S&P 500 down 1.0%, Nasdaq down 1.5%, with Nvidia and Tesla in focus",
+      "ozet_en": "According to AP data, the S&P 500 fell 74.53 points to 7,222.54, the Nasdaq closed at 23,826.04 and the Dow lost 0.7% to 50,420.61. AP said Nvidia, which delayed its quarterly report, was the heaviest drag on the S&P 500; on Friday Nvidia filed a late-filing notice (NT 10-Q), citing an independent investigation launched by its board.",
+      "kaynaklar": [
+        {
+          "ad": "AP (KRMG)",
+          "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/",
+          "zaman": "2026-12-07T21:26:00Z"
+        },
+        {
+          "ad": "Investing.com (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html",
+          "zaman": "2026-12-04T22:27:00Z"
+        }
+      ]
     },
     {
-     "ad": "24 News HD",
-     "url": "https://www.24newshd.tv/07-Dec-2026/saudi-arabia-cuts-asia-oil-prices-third-month",
-     "zaman": "2026-12-07T04:16:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Asya",
-   "baslik": "Asya borsaları pazartesi karışık seyretti; Nikkei %0,4, Şanghay %0,9 düştü",
-   "ozet": "AP'nin haberine göre pazartesi öğleden sonra Japonya'da Nikkei 225 %0,4 düşüşle 59.729,82'ye, Güney Kore'de Kospi %0,7 düşüşle 5.203,28'e geriledi. Hong Kong'da Hang Seng %0,5 yükselirken Şanghay Bileşik %0,9 düştü. AP, yatırımcıların yapay zekâ hisselerindeki son dalgalanma nedeniyle temkinli olduğunu aktardı; dolar 160,77 yene çıktı.",
-   "baslik_en": "Asian shares mixed on Monday; Nikkei down 0.4%, Shanghai down 0.9%",
-   "ozet_en": "According to AP, in Monday afternoon trading Japan's Nikkei 225 fell 0.4% to 59,729.82 and South Korea's Kospi fell 0.7% to 5,203.28. Hong Kong's Hang Seng rose 0.5% while the Shanghai Composite fell 0.9%. AP said investors were cautious after recent turmoil in AI-related shares; the dollar rose to 160.77 yen.",
-   "kaynaklar": [
-    {
-     "ad": "AP (KSAT)",
-     "url": "https://www.ksat.com/business/2026/12/07/asian-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/",
-     "zaman": "2026-12-07T05:02:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Kripto",
-   "baslik": "Bitcoin pazar günü toparlanarak 46.529 dolara çıktı; pazartesi 47 bin doların üzerinde",
-   "ozet": "The Motley Fool'un haberine göre Bitcoin pazar günü 46.529,09 dolara, Ethereum 1.443,64 dolara yükseldi. Habere göre toparlanma, OpenAI ve Anthropic'in şifreleme açıklarından kaynaklanan acil tehdidi küçümseyen ortak açıklamasının ardından geldi. Yirmidört'ün haberine göre Bitcoin pazartesi sabahı 47 bin doların üzerinde seyretti.",
-   "baslik_en": "Bitcoin rebounds to $46,529 on Sunday and holds above $47,000 on Monday",
-   "ozet_en": "According to The Motley Fool, bitcoin rose to $46,529.09 and ether to $1,443.64 on Sunday. The report said the rebound followed a joint statement from OpenAI and Anthropic that downplayed the immediate threat from identified cryptographic vulnerabilities. Yirmidört reported bitcoin was holding above $47,000 on Monday morning.",
-   "kaynaklar": [
-    {
-     "ad": "The Motley Fool",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/",
-     "zaman": "2026-12-06T22:37:00Z"
+      "konu": "Şirketler",
+      "baslik": "Tesla ile SpaceX birleşme görüşmelerini sonlandırdı",
+      "ozet": "TechCrunch'ın aktardığına göre Tesla, pazartesi sunduğu resmî bildirimde iki şirketin özel komitelerinin değerleme dahil şartlarda anlaşamadığını ve görüşmelerin sona erdiğini açıkladı. Tesla, ekimde kurduğu özel komiteyi feshediyor ve danışmanlarıyla çalışmayı bitiriyor. Habere göre Tesla hisseleri açılış öncesinde yaklaşık %9 düşüşteydi.",
+      "baslik_en": "Tesla and SpaceX have ended merger talks",
+      "ozet_en": "As reported by TechCrunch, Tesla said in a regulatory filing on Monday that the two companies' special committees could not agree on terms, including valuation, and that discussions had ended. Tesla is dissolving the special committee it formed in October and ending its advisers' engagements. According to the report, Tesla shares were down about 9% in pre-market trading.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "zaman": "2026-12-07T14:09:00Z"
+        }
+      ]
     },
     {
-     "ad": "Yirmidört TV",
-     "url": "https://www.yirmidort.tv/ekonomi/kuresel-piyasalar-7-aralik-pazartesi-haftasina-satis-baskisiyla-basladi-302718",
-     "zaman": "2026-12-07T06:38:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Şirketler",
-   "baslik": "Nasdaq ve NYSE Arca'da haftanın beş günü 23 saat işlem dönemi başladı",
-   "ozet": "Nasdaq'ın bilgilendirme sayfasına göre 23/5 işlem düzenine geçiş 6 Aralık pazar günü gerçekleşti; günlük işlemlere ABD saatiyle 20.00–21.00 arasında bir saatlik bakım arası veriliyor. Yahoo Finance'in haberine göre işlemler pazar 21.00'den cuma 20.00'ye kadar sürüyor ve yeni gece seansı NYSE Arca'da da açıldı.",
-   "baslik_en": "Nasdaq and NYSE Arca begin 23-hour trading five days a week",
-   "ozet_en": "According to Nasdaq's information page, the transition to 23/5 trading took place on Sunday, December 6, with a one-hour industry-wide pause from 8 p.m. to 9 p.m. ET each day. Yahoo Finance reported that trading now runs from 9 p.m. Sunday to 8 p.m. Friday ET and that the new overnight session also opened on NYSE Arca.",
-   "kaynaklar": [
-    {
-     "ad": "Nasdaq",
-     "url": "https://www.nasdaq.com/23-5-trading"
+      "konu": "Asya",
+      "baslik": "Çin'in kasım ihracatı yıllık %30,2, ithalatı %41,8 arttı; dış ticaret fazlası 117,5 milyar dolar",
+      "ozet": "AP'nin aktardığı Çin gümrük idaresi verilerine göre kasım ayı dış ticaret fazlası 117,5 milyar dolar oldu; ekimde ihracat artışı %35,2 idi. Ocak-kasım döneminde toplam fazla yaklaşık 1,16 trilyon dolara ulaştı; geçen yılın yıllık rekoru 1,2 trilyon dolara yakındı.",
+      "baslik_en": "China's November exports rose 30.2% and imports 41.8% year on year; trade surplus at $117.5 billion",
+      "ozet_en": "According to Chinese customs data reported by AP, the November trade surplus was $117.5 billion; export growth in October was 35.2%. The January-November surplus reached about $1.16 trillion, compared with last year's full-year record of nearly $1.2 trillion.",
+      "kaynaklar": [
+        {
+          "ad": "AP (ABC News)",
+          "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743614",
+          "zaman": "2026-12-08T03:15:00Z"
+        }
+      ]
     },
     {
-     "ad": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html",
-     "zaman": "2026-12-07T02:53:00Z"
-    }
-   ]
-  },
-  {
-   "konu": "Latin Amerika",
-   "baslik": "Brezilya'da Lula hükümetinin harcama frenini içeren anayasa değişikliği teklifi bugün sunulacak",
-   "ozet": "Rio Times'ın Metrópoles'e dayanan haberine göre Lula hükümetinin harcama artışını sınırlayan anayasa değişikliği teklifi 7 Aralık'ta sunulacak; resmî metin henüz yayımlanmadı. Brezilya Merkez Bankası'na göre brüt kamu borcu ekimde GSYH'nin %83,70'i oldu. Para Politikası Komitesi (Copom) 9 Aralık'ta kararını açıklayacak; Selic %13,75 düzeyinde.",
-   "baslik_en": "Brazil's Lula government to present constitutional amendment with spending brake today",
-   "ozet_en": "According to the Rio Times, citing Metrópoles, the Lula government's constitutional amendment capping spending growth is due to be presented on December 7; no official text has been published yet. Brazil's central bank put gross government debt at 83.70% of GDP in October. The Copom announces its rate decision on December 9, with the Selic at 13.75%.",
-   "kaynaklar": [
-    {
-     "ad": "The Rio Times",
-     "url": "https://www.riotimesonline.com/lula-spending-brake-brazil-debt-fiscal-package/",
-     "zaman": "2026-12-07T04:07:00Z"
+      "konu": "Altın ve emtia",
+      "baslik": "Altın onsu %0,5 düşüşle 3.762 dolar civarında; Brent petrol 89,63 dolara geriledi",
+      "ozet": "Markets.com'a göre spot altın 8 Aralık'ta %0,5 düşüşle 3.762,36 dolara indi ve pazartesi 3.800 doların üzerine çıkan hareketini geri verdi; habere göre piyasa çarşamba günkü Fed kararını ve perşembe açıklanacak ABD enflasyon verisini bekliyor. APA'nın verilerine göre şubat vadeli Brent %0,29 düşüşle 89,63 dolar, ocak vadeli WTI %0,44 düşüşle 81,23 dolar oldu.",
+      "baslik_en": "Gold down 0.5% at around $3,762 an ounce; Brent crude eases to $89.63",
+      "ozet_en": "According to Markets.com, spot gold fell 0.5% to $3,762.36 on 8 December, giving back Monday's move above $3,800; the report says markets are awaiting Wednesday's Fed decision and Thursday's US inflation data. APA data show February Brent down 0.29% at $89.63 and January WTI down 0.44% at $81.23.",
+      "kaynaklar": [
+        {
+          "ad": "Markets.com",
+          "url": "https://www.markets.com/news/gold-price-today-december-8-2026"
+        },
+        {
+          "ad": "APA",
+          "url": "https://en.apa.az/bourse/oil-prices-decline-on-global-markets-540818",
+          "zaman": "2026-12-08T05:10:00Z"
+        }
+      ]
     },
     {
-     "ad": "The Rio Times (Morning Call)",
-     "url": "https://www.riotimesonline.com/brazils-financial-morning-call-for-monday-december-7-2026/",
-     "zaman": "2026-12-07T01:51:00Z"
+      "konu": "Kripto",
+      "baslik": "ABD spot bitcoin ETF'lerinden haftalık 1,8 milyar dolar çıkış; altı haftada toplam yaklaşık 7,8 milyar dolar",
+      "ozet": "Farside Investors verilerini derleyen StockAnalysis'e göre 4 Aralık'ta biten haftada spot bitcoin ETF'lerinden net 1,799 milyar dolar çıktı; bu, üst üste altıncı haftalık çıkış oldu. Çıkışın 1,54 milyar doları BlackRock'ın IBIT fonundan geldi; spot ether ETF'lerinden de 364,6 milyon dolar çıktı. Habere göre bitcoin pazartesi sabahı 47.922 dolardaydı.",
+      "baslik_en": "US spot bitcoin ETFs saw $1.8 billion of weekly outflows, about $7.8 billion over six weeks",
+      "ozet_en": "According to StockAnalysis, which tallies Farside Investors data, spot bitcoin ETFs had net outflows of $1.799 billion in the week ended 4 December, the sixth straight weekly outflow. BlackRock's IBIT accounted for $1.54 billion; spot ether ETFs lost $364.6 million. The report put bitcoin at $47,922 on Monday morning.",
+      "kaynaklar": [
+        {
+          "ad": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/",
+          "zaman": "2026-12-07T09:56:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Latin Amerika",
+      "baslik": "Brezilya hükümeti harcama artışını borç seyrine bağlayan mali paketi açıkladı; bankalara CSLL %25'e çıkıyor",
+      "ozet": "N Globe'un aktardığına göre Brezilya hükümeti pazartesi Brasilia'da, reel harcama artışını kamu borcunun seyrine bağlayan bir anayasa değişikliği teklifini ve bankaların CSLL vergisinin %20'den %25'e çıkarılmasını açıkladı. Pakette milletvekili bütçe ek ödenekleri, idari giderler ve seçim fonlarında %30 kesinti de yer alıyor.",
+      "baslik_en": "Brazil unveils fiscal package tying spending growth to debt path; bank CSLL tax to rise to 25%",
+      "ozet_en": "According to N Globe, Brazil's government presented in Brasília on Monday a constitutional amendment linking real spending growth to the public debt path and a proposal to raise banks' CSLL tax to 25% from 20%. The package also includes 30% cuts to lawmakers' budget amendments, administrative costs and campaign funding.",
+      "kaynaklar": [
+        {
+          "ad": "N Globe",
+          "url": "https://nglobenews.com/en/article/brazil-fiscal-package-spending-cap-bank-tax-2026-12-07",
+          "zaman": "2026-12-07T20:00:00Z"
+        },
+        {
+          "ad": "News Minimalist",
+          "url": "https://www.newsminimalist.com/articles/brazil-unveils-rdollar100-billion-fiscal-package-to-curb-debt-and-cut-spending-89d1dd5e",
+          "zaman": "2026-12-07T20:01:00Z"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

@@ -1,0 +1,147 @@
+{
+  "schema": "phd.ozet/1",
+  "schema_version": 1,
+  "source": "Piyasa Hava Durumu",
+  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
+  "generated_at": "2026-12-08T06:56:28Z",
+  "date": "2026-12-08",
+  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
+  "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
+  "items": [
+    {
+      "konu": "Türkiye",
+      "baslik": "BIST 100 pazartesi %2,11 düşüşle 10.692,37 puandan kapandı; iletişim endeksi yaklaşık %5 geriledi",
+      "ozet": "BS Finans'ın gün sonu raporuna göre BIST 100, 25 Kasım'dan bu yana en düşük kapanışını yaptı; bankacılık endeksi %2,70, holding endeksi %2,54 düştü ve işlem hacmi 83 milyar TL oldu. CNBC-e'ye göre salı sabahı Aralık vadeli BIST 30 kontratı %0,17 yükselişle açıldı; TCMB'nin faiz kararı 10 Aralık Perşembe günü açıklanacak.",
+      "baslik_en": "BIST 100 closed Monday down 2.11% at 10,692.37; the communications index fell about 5%",
+      "ozet_en": "According to BS Finans' closing report, the BIST 100 posted its lowest close since 25 November; the banking index fell 2.70%, the holding index 2.54%, and turnover was 83 billion lira. CNBC-e reports that the December BIST 30 futures contract opened 0.17% higher on Tuesday morning; the central bank's rate decision is due Thursday, 10 December.",
+      "kaynaklar": [
+        {
+          "ad": "BS Finans",
+          "url": "https://bsfinans.com/borsa-istanbul-aksam-baskisi-7-aralik-2026/",
+          "zaman": "2026-12-07T16:09:51Z"
+        },
+        {
+          "ad": "CNBC-e",
+          "url": "https://www.cnbce.com/borsa/borsa-istanbul-canli-gozler-tcmb-karari-oncesi-son-virajlarinda-8-aralik-2026-h43519",
+          "zaman": "2026-12-08T06:32:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Merkez bankaları",
+      "baslik": "Fed'in iki günlük para politikası toplantısı bugün başlıyor; karar 9 Aralık'ta açıklanacak",
+      "ozet": "Fed'in resmî takvimine göre FOMC 8-9 Aralık'ta toplanıyor; karar metni 9 Aralık'ta ABD doğu saatiyle 14.00'te (TSİ 22.00), Başkan'ın basın toplantısı 14.30'da yapılacak. Money365'in derlemesine göre politika faizi aralığı Eylül'deki artıştan bu yana %3,75-4,00 seviyesinde bulunuyor ve CME FedWatch verileri 25 baz puanlık artışı fiyatlıyordu.",
+      "baslik_en": "The Fed's two-day policy meeting starts today; the decision is due on 9 December",
+      "ozet_en": "According to the Fed's official calendar, the FOMC meets on 8-9 December, with the statement at 2:00 p.m. ET on 9 December and the press conference at 2:30 p.m. Money365 notes the target range has been 3.75-4.00% since September's increase, and CME FedWatch data were pricing a 25 basis point increase.",
+      "kaynaklar": [
+        {
+          "ad": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+        },
+        {
+          "ad": "Money365",
+          "url": "https://www.money365.market/articles/fed-december-2026-meeting-preview",
+          "zaman": "2026-11-27T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Dünya ekonomisi",
+      "baslik": "Wall Street pazartesi düştü: S&P 500 %1,0, Nasdaq %1,5 geriledi; Nvidia ve Tesla öne çıktı",
+      "ozet": "AP'nin verilerine göre S&P 500 74,53 puan düşüşle 7.222,54'ten, Nasdaq 23.826,04'ten, Dow Jones %0,7 kayıpla 50.420,61'den kapandı. AP, S&P 500'deki en büyük yükün çeyrek raporunu geciktiren Nvidia'dan geldiğini yazdı; Nvidia cuma günü SEC'e geç bildirim (NT 10-Q) formu sunmuş ve gerekçe olarak yönetim kurulunun başlattığı bağımsız soruşturmayı göstermişti.",
+      "baslik_en": "Wall Street fell Monday: S&P 500 down 1.0%, Nasdaq down 1.5%, with Nvidia and Tesla in focus",
+      "ozet_en": "According to AP data, the S&P 500 fell 74.53 points to 7,222.54, the Nasdaq closed at 23,826.04 and the Dow lost 0.7% to 50,420.61. AP said Nvidia, which delayed its quarterly report, was the heaviest drag on the S&P 500; on Friday Nvidia filed a late-filing notice (NT 10-Q), citing an independent investigation launched by its board.",
+      "kaynaklar": [
+        {
+          "ad": "AP (KRMG)",
+          "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/",
+          "zaman": "2026-12-07T21:26:00Z"
+        },
+        {
+          "ad": "Investing.com (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html",
+          "zaman": "2026-12-04T22:27:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Şirketler",
+      "baslik": "Tesla ile SpaceX birleşme görüşmelerini sonlandırdı",
+      "ozet": "TechCrunch'ın aktardığına göre Tesla, pazartesi sunduğu resmî bildirimde iki şirketin özel komitelerinin değerleme dahil şartlarda anlaşamadığını ve görüşmelerin sona erdiğini açıkladı. Tesla, ekimde kurduğu özel komiteyi feshediyor ve danışmanlarıyla çalışmayı bitiriyor. Habere göre Tesla hisseleri açılış öncesinde yaklaşık %9 düşüşteydi.",
+      "baslik_en": "Tesla and SpaceX have ended merger talks",
+      "ozet_en": "As reported by TechCrunch, Tesla said in a regulatory filing on Monday that the two companies' special committees could not agree on terms, including valuation, and that discussions had ended. Tesla is dissolving the special committee it formed in October and ending its advisers' engagements. According to the report, Tesla shares were down about 9% in pre-market trading.",
+      "kaynaklar": [
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "zaman": "2026-12-07T14:09:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Asya",
+      "baslik": "Çin'in kasım ihracatı yıllık %30,2, ithalatı %41,8 arttı; dış ticaret fazlası 117,5 milyar dolar",
+      "ozet": "AP'nin aktardığı Çin gümrük idaresi verilerine göre kasım ayı dış ticaret fazlası 117,5 milyar dolar oldu; ekimde ihracat artışı %35,2 idi. Ocak-kasım döneminde toplam fazla yaklaşık 1,16 trilyon dolara ulaştı; geçen yılın yıllık rekoru 1,2 trilyon dolara yakındı.",
+      "baslik_en": "China's November exports rose 30.2% and imports 41.8% year on year; trade surplus at $117.5 billion",
+      "ozet_en": "According to Chinese customs data reported by AP, the November trade surplus was $117.5 billion; export growth in October was 35.2%. The January-November surplus reached about $1.16 trillion, compared with last year's full-year record of nearly $1.2 trillion.",
+      "kaynaklar": [
+        {
+          "ad": "AP (ABC News)",
+          "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743614",
+          "zaman": "2026-12-08T03:15:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Altın ve emtia",
+      "baslik": "Altın onsu %0,5 düşüşle 3.762 dolar civarında; Brent petrol 89,63 dolara geriledi",
+      "ozet": "Markets.com'a göre spot altın 8 Aralık'ta %0,5 düşüşle 3.762,36 dolara indi ve pazartesi 3.800 doların üzerine çıkan hareketini geri verdi; habere göre piyasa çarşamba günkü Fed kararını ve perşembe açıklanacak ABD enflasyon verisini bekliyor. APA'nın verilerine göre şubat vadeli Brent %0,29 düşüşle 89,63 dolar, ocak vadeli WTI %0,44 düşüşle 81,23 dolar oldu.",
+      "baslik_en": "Gold down 0.5% at around $3,762 an ounce; Brent crude eases to $89.63",
+      "ozet_en": "According to Markets.com, spot gold fell 0.5% to $3,762.36 on 8 December, giving back Monday's move above $3,800; the report says markets are awaiting Wednesday's Fed decision and Thursday's US inflation data. APA data show February Brent down 0.29% at $89.63 and January WTI down 0.44% at $81.23.",
+      "kaynaklar": [
+        {
+          "ad": "Markets.com",
+          "url": "https://www.markets.com/news/gold-price-today-december-8-2026"
+        },
+        {
+          "ad": "APA",
+          "url": "https://en.apa.az/bourse/oil-prices-decline-on-global-markets-540818",
+          "zaman": "2026-12-08T05:10:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Kripto",
+      "baslik": "ABD spot bitcoin ETF'lerinden haftalık 1,8 milyar dolar çıkış; altı haftada toplam yaklaşık 7,8 milyar dolar",
+      "ozet": "Farside Investors verilerini derleyen StockAnalysis'e göre 4 Aralık'ta biten haftada spot bitcoin ETF'lerinden net 1,799 milyar dolar çıktı; bu, üst üste altıncı haftalık çıkış oldu. Çıkışın 1,54 milyar doları BlackRock'ın IBIT fonundan geldi; spot ether ETF'lerinden de 364,6 milyon dolar çıktı. Habere göre bitcoin pazartesi sabahı 47.922 dolardaydı.",
+      "baslik_en": "US spot bitcoin ETFs saw $1.8 billion of weekly outflows, about $7.8 billion over six weeks",
+      "ozet_en": "According to StockAnalysis, which tallies Farside Investors data, spot bitcoin ETFs had net outflows of $1.799 billion in the week ended 4 December, the sixth straight weekly outflow. BlackRock's IBIT accounted for $1.54 billion; spot ether ETFs lost $364.6 million. The report put bitcoin at $47,922 on Monday morning.",
+      "kaynaklar": [
+        {
+          "ad": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/",
+          "zaman": "2026-12-07T09:56:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Latin Amerika",
+      "baslik": "Brezilya hükümeti harcama artışını borç seyrine bağlayan mali paketi açıkladı; bankalara CSLL %25'e çıkıyor",
+      "ozet": "N Globe'un aktardığına göre Brezilya hükümeti pazartesi Brasilia'da, reel harcama artışını kamu borcunun seyrine bağlayan bir anayasa değişikliği teklifini ve bankaların CSLL vergisinin %20'den %25'e çıkarılmasını açıkladı. Pakette milletvekili bütçe ek ödenekleri, idari giderler ve seçim fonlarında %30 kesinti de yer alıyor.",
+      "baslik_en": "Brazil unveils fiscal package tying spending growth to debt path; bank CSLL tax to rise to 25%",
+      "ozet_en": "According to N Globe, Brazil's government presented in Brasília on Monday a constitutional amendment linking real spending growth to the public debt path and a proposal to raise banks' CSLL tax to 25% from 20%. The package also includes 30% cuts to lawmakers' budget amendments, administrative costs and campaign funding.",
+      "kaynaklar": [
+        {
+          "ad": "N Globe",
+          "url": "https://nglobenews.com/en/article/brazil-fiscal-package-spending-cap-bank-tax-2026-12-07",
+          "zaman": "2026-12-07T20:00:00Z"
+        },
+        {
+          "ad": "News Minimalist",
+          "url": "https://www.newsminimalist.com/articles/brazil-unveils-rdollar100-billion-fiscal-package-to-curb-debt-and-cut-spending-89d1dd5e",
+          "zaman": "2026-12-07T20:01:00Z"
+        }
+      ]
+    }
+  ]
+}
