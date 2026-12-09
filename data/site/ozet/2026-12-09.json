@@ -1,0 +1,139 @@
+{
+  "schema": "phd.ozet/1",
+  "schema_version": 1,
+  "source": "Piyasa Hava Durumu",
+  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
+  "generated_at": "2026-12-09T06:56:13Z",
+  "date": "2026-12-09",
+  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
+  "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
+  "items": [
+    {
+      "konu": "Türkiye",
+      "baslik": "BIST 100 salıyı %0,25 düşüşle 10.665,30 puandan kapattı",
+      "ozet": "Anadolu Ajansı'na göre BIST 100 endeksi 8 Aralık'ta 27,07 puan gerileyerek 10.665,30 puana indi; toplam işlem hacmi 84 milyar lira oldu. Bankacılık endeksi %0,31, holding endeksi %0,78 düştü. Sektörler arasında en çok bilişim (%1,84) yükseldi, en çok gayrimenkul yatırım ortaklıkları (%1,35) geriledi.",
+      "baslik_en": "BIST 100 closes Tuesday down 0.25% at 10,665.30",
+      "ozet_en": "According to Anadolu Agency, the BIST 100 index fell 27.07 points to 10,665.30 on 8 December, with turnover of 84 billion lira. The banking index lost 0.31% and the holding index 0.78%. Information technology was the best-performing sector at +1.84%, while real estate investment trusts fell the most at -1.35%.",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4152134"
+        }
+      ]
+    },
+    {
+      "konu": "Türkiye",
+      "baslik": "TCMB yılın son faiz kararını 10 Aralık'ta açıklayacak; ankette politika faizinin %36'da kalması bekleniyor",
+      "ozet": "TCMB'nin 2026'daki son Para Politikası Kurulu kararı 10 Aralık Perşembe saat 14.00'te açıklanacak; politika faizi Ekim'deki 100 baz puanlık indirimin ardından %36'da bulunuyor. Borsagündem'in aktardığı Matriks anketinde tahmin veren 32 ekonomistin tamamı faizin değişmemesini bekliyor.",
+      "baslik_en": "CBRT to announce its final rate decision of the year on 10 December; survey points to a hold at 36%",
+      "ozet_en": "The Central Bank of the Republic of Türkiye will announce its last policy decision of 2026 on Thursday, 10 December, at 14:00 local time; the policy rate stands at 36% after a 100 basis point cut in October. In a Matriks survey reported by Borsagündem, all 32 economists who gave a forecast expect no change.",
+      "kaynaklar": [
+        {
+          "ad": "Borsagündem",
+          "url": "https://www.borsagundem.com.tr/tcmb-yilin-son-faiz-kararini-10-aralikta-aciklayacak",
+          "zaman": "2026-12-04T12:45:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Merkez bankaları",
+      "baslik": "Fed kararı bugün 19.00 GMT'de açıklanıyor; CME FedWatch 25 baz puanlık artışa %95 olasılık veriyor",
+      "ozet": "Fed'in iki günlük toplantısının ardından faiz kararı 9 Aralık'ta 19.00 GMT'de (22.00 TSİ) açıklanacak; federal fon oranı hedef aralığı şu an %3,75–4,00. Business Recorder'ın aktardığına göre CME FedWatch 25 baz puanlık artışa %95 olasılık fiyatlıyor. Raisin'in aktardığı Reuters anketinde 93 ekonomistin tamamı çeyrek puanlık artış bekliyor.",
+      "baslik_en": "Fed decision due today at 19:00 GMT; CME FedWatch puts 95% odds on a 25 bp hike",
+      "ozet_en": "The Federal Reserve will announce its rate decision at 19:00 GMT on 9 December after a two-day meeting; the federal funds target range is currently 3.75%–4.00%. According to Business Recorder, CME FedWatch prices a 95% probability of a 25 basis point hike. A Reuters poll cited by Raisin shows all 93 economists expecting a quarter-point increase.",
+      "kaynaklar": [
+        {
+          "ad": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms",
+          "zaman": "2026-12-09T02:36:00Z"
+        },
+        {
+          "ad": "Raisin",
+          "url": "https://www.raisin.com/en-us/news/fed-december-2026-rate-hike-outlook-savings-cd-rates/"
+        }
+      ]
+    },
+    {
+      "konu": "Dünya ekonomisi",
+      "baslik": "Wall Street salıyı yükselişle kapattı: S&P 500 %0,48, Nasdaq %0,84 arttı; Microsoft yaklaşık %4 yükseldi",
+      "ozet": "Xinhua'ya göre 8 Aralık'ta Dow Jones %0,63 artışla 50.738,80'e, S&P 500 %0,48 artışla 7.257,08'e, Nasdaq %0,84 artışla 24.026,11'e çıktı. Teknoloji sektörü %1,39 yükselirken kamu hizmetleri %1,05 geriledi. Charter Communications %11,48 artışla S&P 500'ün en çok yükseleni oldu; Microsoft yaklaşık %4 değer kazandı.",
+      "baslik_en": "Wall Street ends Tuesday higher: S&P 500 up 0.48%, Nasdaq up 0.84%; Microsoft gains about 4%",
+      "ozet_en": "According to Xinhua, on 8 December the Dow rose 0.63% to 50,738.80, the S&P 500 gained 0.48% to 7,257.08 and the Nasdaq added 0.84% to 24,026.11. Technology rose 1.39% while utilities fell 1.05%. Charter Communications was the top S&P 500 gainer at 11.48%, and Microsoft rose nearly 4%.",
+      "kaynaklar": [
+        {
+          "ad": "Xinhua",
+          "url": "https://english.news.cn/20261209/644ae0dfbd1b4bfca9d64672ea42c93d/c.html",
+          "zaman": "2026-12-08T23:24:30Z"
+        },
+        {
+          "ad": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
+        }
+      ]
+    },
+    {
+      "konu": "Asya",
+      "baslik": "Çin'de kasım TÜFE'si yıllık %0,6, ÜFE'si yıllık %5,3 arttı; iki gösterge de ekime göre yavaşladı",
+      "ozet": "Çin Ulusal İstatistik Bürosu verilerine göre kasımda tüketici fiyatları yıllık %0,6 artarken aylık %0,2 düştü; çekirdek enflasyon %0,8'de kaldı. Üretici fiyatları yıllık %5,3 yükseldi, aylık bazda %0,3 geriledi. Büro yetkilisi Dong Lijuan, aylık düşüşte gıda, benzin, demir dışı metal ve ham petrol fiyatlarındaki gerilemeye işaret etti.",
+      "baslik_en": "China's November CPI rises 0.6% y/y and PPI 5.3% y/y, both slower than in October",
+      "ozet_en": "According to China's National Bureau of Statistics, consumer prices rose 0.6% year on year in November and fell 0.2% month on month, with core inflation at 0.8%. Producer prices were up 5.3% year on year and down 0.3% on the month. NBS statistician Dong Lijuan pointed to lower food, gasoline, nonferrous metal and crude oil prices behind the monthly declines.",
+      "kaynaklar": [
+        {
+          "ad": "Xinhua",
+          "url": "https://english.news.cn/20261209/c610f2e2819b4384b104d26f91a52747/c.html",
+          "zaman": "2026-12-09T01:37:45Z"
+        },
+        {
+          "ad": "SMM (Shanghai Metals Market)",
+          "url": "https://news.metal.com/newscontent/RBKUETTKJRHNKO4DPFFZP2OJBHGZ4VZ53KMIHRY-nbs-november-cpi-up-06-yoy-ppi-up-53-yoy",
+          "zaman": "2026-12-09T01:50:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Altın ve emtia",
+      "baslik": "Altın onsu Fed kararı öncesi 3.755 dolar civarında yatay; gümüş %1,1 geriledi",
+      "ozet": "Business Recorder'ın aktardığı Reuters haberine göre spot altın 9 Aralık sabahı 3.755,69 dolarda yatay seyrederken ABD altın vadelileri %0,5 düşerek 3.779,70 dolara indi. Spot gümüş %1,1 kayıpla 44,57 dolara geriledi. Habere göre World Gold Council verileri altına dayalı ETF'lerden kasımda 1,6 milyar dolar çıkış olduğunu gösteriyor.",
+      "baslik_en": "Gold flat near $3,755 ahead of the Fed decision; silver down 1.1%",
+      "ozet_en": "According to a Reuters report carried by Business Recorder, spot gold was little changed at $3,755.69 an ounce on the morning of 9 December, while US gold futures fell 0.5% to $3,779.70. Spot silver slipped 1.1% to $44.57. The report cites World Gold Council data showing $1.6 billion of outflows from gold-backed ETFs in November.",
+      "kaynaklar": [
+        {
+          "ad": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms",
+          "zaman": "2026-12-09T02:36:00Z"
+        }
+      ]
+    },
+    {
+      "konu": "Kripto",
+      "baslik": "SEC, aracı kurumların kripto varlık saklamasına yönelik kural değişikliklerini önerdi",
+      "ozet": "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC) 8 Aralık'ta aracı kurumların sermaye yeterliliği ve müşteri varlıklarının korunması kurallarında değişiklik önerdi; teklif tokenize menkul kıymetleri, menkul kıymet sayılmayan kripto varlıkları ve ödeme amaçlı stablecoin'leri kapsıyor. SEC'e göre teklif Federal Register'da yayımlandıktan sonra 60 gün kamuoyu görüşüne açık olacak.",
+      "baslik_en": "SEC proposes rule changes for broker-dealer custody of crypto assets",
+      "ozet_en": "The US Securities and Exchange Commission on 8 December proposed amendments to broker-dealer net capital and customer protection rules covering tokenized securities, non-security crypto assets and payment stablecoins. According to the SEC, the proposal will be open for public comment for 60 days after publication in the Federal Register.",
+      "kaynaklar": [
+        {
+          "ad": "U.S. SEC",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+        },
+        {
+          "ad": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets"
+        }
+      ]
+    },
+    {
+      "konu": "Latin Amerika",
+      "baslik": "Brezilya Merkez Bankası Copom faiz kararını bugün açıklıyor; Selic %13,75'te",
+      "ozet": "Rio Times'a göre Brezilya Merkez Bankası Para Politikası Komitesi (Copom) 8–9 Aralık toplantısının kararını 9 Aralık'ta açıklayacak. Kurul kasım başındaki toplantıda Selic'i oybirliğiyle %13,75'te sabit tutmuştu. Toplantı tutanağında faiz indirimlerine yeniden başlanması için bir takvim verilmedi.",
+      "baslik_en": "Brazil's central bank announces Copom rate decision today; Selic at 13.75%",
+      "ozet_en": "According to The Rio Times, the Central Bank of Brazil's monetary policy committee (Copom) will announce the outcome of its 8–9 December meeting on 9 December. At its early-November meeting the committee unanimously held the Selic at 13.75%. The minutes of that meeting set no timetable for resuming rate cuts.",
+      "kaynaklar": [
+        {
+          "ad": "The Rio Times",
+          "url": "https://www.riotimesonline.com/brazil-central-bank-minutes-high-rates-longer-november-2026/",
+          "zaman": "2026-11-10T11:38:00Z"
+        }
+      ]
+    }
+  ]
+}

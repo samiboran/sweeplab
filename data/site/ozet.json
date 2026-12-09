@@ -3,143 +3,135 @@
   "schema_version": 1,
   "source": "Piyasa Hava Durumu",
   "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
-  "generated_at": "2026-12-08T06:56:28Z",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T06:56:13Z",
+  "date": "2026-12-09",
   "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — özetler kendi cümlelerimizle; haberlerin hakları kaynaklarına aittir",
   "method": "Resmî kaynaklar ve herkese açık haber kaynakları tarandı; olgusal özet, yorum ve tavsiye yok.",
   "items": [
     {
       "konu": "Türkiye",
-      "baslik": "BIST 100 pazartesi %2,11 düşüşle 10.692,37 puandan kapandı; iletişim endeksi yaklaşık %5 geriledi",
-      "ozet": "BS Finans'ın gün sonu raporuna göre BIST 100, 25 Kasım'dan bu yana en düşük kapanışını yaptı; bankacılık endeksi %2,70, holding endeksi %2,54 düştü ve işlem hacmi 83 milyar TL oldu. CNBC-e'ye göre salı sabahı Aralık vadeli BIST 30 kontratı %0,17 yükselişle açıldı; TCMB'nin faiz kararı 10 Aralık Perşembe günü açıklanacak.",
-      "baslik_en": "BIST 100 closed Monday down 2.11% at 10,692.37; the communications index fell about 5%",
-      "ozet_en": "According to BS Finans' closing report, the BIST 100 posted its lowest close since 25 November; the banking index fell 2.70%, the holding index 2.54%, and turnover was 83 billion lira. CNBC-e reports that the December BIST 30 futures contract opened 0.17% higher on Tuesday morning; the central bank's rate decision is due Thursday, 10 December.",
+      "baslik": "BIST 100 salıyı %0,25 düşüşle 10.665,30 puandan kapattı",
+      "ozet": "Anadolu Ajansı'na göre BIST 100 endeksi 8 Aralık'ta 27,07 puan gerileyerek 10.665,30 puana indi; toplam işlem hacmi 84 milyar lira oldu. Bankacılık endeksi %0,31, holding endeksi %0,78 düştü. Sektörler arasında en çok bilişim (%1,84) yükseldi, en çok gayrimenkul yatırım ortaklıkları (%1,35) geriledi.",
+      "baslik_en": "BIST 100 closes Tuesday down 0.25% at 10,665.30",
+      "ozet_en": "According to Anadolu Agency, the BIST 100 index fell 27.07 points to 10,665.30 on 8 December, with turnover of 84 billion lira. The banking index lost 0.31% and the holding index 0.78%. Information technology was the best-performing sector at +1.84%, while real estate investment trusts fell the most at -1.35%.",
       "kaynaklar": [
         {
-          "ad": "BS Finans",
-          "url": "https://bsfinans.com/borsa-istanbul-aksam-baskisi-7-aralik-2026/",
-          "zaman": "2026-12-07T16:09:51Z"
-        },
+          "ad": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4152134"
+        }
+      ]
+    },
+    {
+      "konu": "Türkiye",
+      "baslik": "TCMB yılın son faiz kararını 10 Aralık'ta açıklayacak; ankette politika faizinin %36'da kalması bekleniyor",
+      "ozet": "TCMB'nin 2026'daki son Para Politikası Kurulu kararı 10 Aralık Perşembe saat 14.00'te açıklanacak; politika faizi Ekim'deki 100 baz puanlık indirimin ardından %36'da bulunuyor. Borsagündem'in aktardığı Matriks anketinde tahmin veren 32 ekonomistin tamamı faizin değişmemesini bekliyor.",
+      "baslik_en": "CBRT to announce its final rate decision of the year on 10 December; survey points to a hold at 36%",
+      "ozet_en": "The Central Bank of the Republic of Türkiye will announce its last policy decision of 2026 on Thursday, 10 December, at 14:00 local time; the policy rate stands at 36% after a 100 basis point cut in October. In a Matriks survey reported by Borsagündem, all 32 economists who gave a forecast expect no change.",
+      "kaynaklar": [
         {
-          "ad": "CNBC-e",
-          "url": "https://www.cnbce.com/borsa/borsa-istanbul-canli-gozler-tcmb-karari-oncesi-son-virajlarinda-8-aralik-2026-h43519",
-          "zaman": "2026-12-08T06:32:00Z"
+          "ad": "Borsagündem",
+          "url": "https://www.borsagundem.com.tr/tcmb-yilin-son-faiz-kararini-10-aralikta-aciklayacak",
+          "zaman": "2026-12-04T12:45:00Z"
         }
       ]
     },
     {
       "konu": "Merkez bankaları",
-      "baslik": "Fed'in iki günlük para politikası toplantısı bugün başlıyor; karar 9 Aralık'ta açıklanacak",
-      "ozet": "Fed'in resmî takvimine göre FOMC 8-9 Aralık'ta toplanıyor; karar metni 9 Aralık'ta ABD doğu saatiyle 14.00'te (TSİ 22.00), Başkan'ın basın toplantısı 14.30'da yapılacak. Money365'in derlemesine göre politika faizi aralığı Eylül'deki artıştan bu yana %3,75-4,00 seviyesinde bulunuyor ve CME FedWatch verileri 25 baz puanlık artışı fiyatlıyordu.",
-      "baslik_en": "The Fed's two-day policy meeting starts today; the decision is due on 9 December",
-      "ozet_en": "According to the Fed's official calendar, the FOMC meets on 8-9 December, with the statement at 2:00 p.m. ET on 9 December and the press conference at 2:30 p.m. Money365 notes the target range has been 3.75-4.00% since September's increase, and CME FedWatch data were pricing a 25 basis point increase.",
+      "baslik": "Fed kararı bugün 19.00 GMT'de açıklanıyor; CME FedWatch 25 baz puanlık artışa %95 olasılık veriyor",
+      "ozet": "Fed'in iki günlük toplantısının ardından faiz kararı 9 Aralık'ta 19.00 GMT'de (22.00 TSİ) açıklanacak; federal fon oranı hedef aralığı şu an %3,75–4,00. Business Recorder'ın aktardığına göre CME FedWatch 25 baz puanlık artışa %95 olasılık fiyatlıyor. Raisin'in aktardığı Reuters anketinde 93 ekonomistin tamamı çeyrek puanlık artış bekliyor.",
+      "baslik_en": "Fed decision due today at 19:00 GMT; CME FedWatch puts 95% odds on a 25 bp hike",
+      "ozet_en": "The Federal Reserve will announce its rate decision at 19:00 GMT on 9 December after a two-day meeting; the federal funds target range is currently 3.75%–4.00%. According to Business Recorder, CME FedWatch prices a 95% probability of a 25 basis point hike. A Reuters poll cited by Raisin shows all 93 economists expecting a quarter-point increase.",
       "kaynaklar": [
         {
-          "ad": "Federal Reserve",
-          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+          "ad": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms",
+          "zaman": "2026-12-09T02:36:00Z"
         },
         {
-          "ad": "Money365",
-          "url": "https://www.money365.market/articles/fed-december-2026-meeting-preview",
-          "zaman": "2026-11-27T00:00:00Z"
+          "ad": "Raisin",
+          "url": "https://www.raisin.com/en-us/news/fed-december-2026-rate-hike-outlook-savings-cd-rates/"
         }
       ]
     },
     {
       "konu": "Dünya ekonomisi",
-      "baslik": "Wall Street pazartesi düştü: S&P 500 %1,0, Nasdaq %1,5 geriledi; Nvidia ve Tesla öne çıktı",
-      "ozet": "AP'nin verilerine göre S&P 500 74,53 puan düşüşle 7.222,54'ten, Nasdaq 23.826,04'ten, Dow Jones %0,7 kayıpla 50.420,61'den kapandı. AP, S&P 500'deki en büyük yükün çeyrek raporunu geciktiren Nvidia'dan geldiğini yazdı; Nvidia cuma günü SEC'e geç bildirim (NT 10-Q) formu sunmuş ve gerekçe olarak yönetim kurulunun başlattığı bağımsız soruşturmayı göstermişti.",
-      "baslik_en": "Wall Street fell Monday: S&P 500 down 1.0%, Nasdaq down 1.5%, with Nvidia and Tesla in focus",
-      "ozet_en": "According to AP data, the S&P 500 fell 74.53 points to 7,222.54, the Nasdaq closed at 23,826.04 and the Dow lost 0.7% to 50,420.61. AP said Nvidia, which delayed its quarterly report, was the heaviest drag on the S&P 500; on Friday Nvidia filed a late-filing notice (NT 10-Q), citing an independent investigation launched by its board.",
+      "baslik": "Wall Street salıyı yükselişle kapattı: S&P 500 %0,48, Nasdaq %0,84 arttı; Microsoft yaklaşık %4 yükseldi",
+      "ozet": "Xinhua'ya göre 8 Aralık'ta Dow Jones %0,63 artışla 50.738,80'e, S&P 500 %0,48 artışla 7.257,08'e, Nasdaq %0,84 artışla 24.026,11'e çıktı. Teknoloji sektörü %1,39 yükselirken kamu hizmetleri %1,05 geriledi. Charter Communications %11,48 artışla S&P 500'ün en çok yükseleni oldu; Microsoft yaklaşık %4 değer kazandı.",
+      "baslik_en": "Wall Street ends Tuesday higher: S&P 500 up 0.48%, Nasdaq up 0.84%; Microsoft gains about 4%",
+      "ozet_en": "According to Xinhua, on 8 December the Dow rose 0.63% to 50,738.80, the S&P 500 gained 0.48% to 7,257.08 and the Nasdaq added 0.84% to 24,026.11. Technology rose 1.39% while utilities fell 1.05%. Charter Communications was the top S&P 500 gainer at 11.48%, and Microsoft rose nearly 4%.",
       "kaynaklar": [
         {
-          "ad": "AP (KRMG)",
-          "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/",
-          "zaman": "2026-12-07T21:26:00Z"
+          "ad": "Xinhua",
+          "url": "https://english.news.cn/20261209/644ae0dfbd1b4bfca9d64672ea42c93d/c.html",
+          "zaman": "2026-12-08T23:24:30Z"
         },
         {
-          "ad": "Investing.com (Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-quarterly-filing-amid-222736785.html",
-          "zaman": "2026-12-04T22:27:00Z"
-        }
-      ]
-    },
-    {
-      "konu": "Şirketler",
-      "baslik": "Tesla ile SpaceX birleşme görüşmelerini sonlandırdı",
-      "ozet": "TechCrunch'ın aktardığına göre Tesla, pazartesi sunduğu resmî bildirimde iki şirketin özel komitelerinin değerleme dahil şartlarda anlaşamadığını ve görüşmelerin sona erdiğini açıkladı. Tesla, ekimde kurduğu özel komiteyi feshediyor ve danışmanlarıyla çalışmayı bitiriyor. Habere göre Tesla hisseleri açılış öncesinde yaklaşık %9 düşüşteydi.",
-      "baslik_en": "Tesla and SpaceX have ended merger talks",
-      "ozet_en": "As reported by TechCrunch, Tesla said in a regulatory filing on Monday that the two companies' special committees could not agree on terms, including valuation, and that discussions had ended. Tesla is dissolving the special committee it formed in October and ending its advisers' engagements. According to the report, Tesla shares were down about 9% in pre-market trading.",
-      "kaynaklar": [
-        {
-          "ad": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-          "zaman": "2026-12-07T14:09:00Z"
+          "ad": "The Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/"
         }
       ]
     },
     {
       "konu": "Asya",
-      "baslik": "Çin'in kasım ihracatı yıllık %30,2, ithalatı %41,8 arttı; dış ticaret fazlası 117,5 milyar dolar",
-      "ozet": "AP'nin aktardığı Çin gümrük idaresi verilerine göre kasım ayı dış ticaret fazlası 117,5 milyar dolar oldu; ekimde ihracat artışı %35,2 idi. Ocak-kasım döneminde toplam fazla yaklaşık 1,16 trilyon dolara ulaştı; geçen yılın yıllık rekoru 1,2 trilyon dolara yakındı.",
-      "baslik_en": "China's November exports rose 30.2% and imports 41.8% year on year; trade surplus at $117.5 billion",
-      "ozet_en": "According to Chinese customs data reported by AP, the November trade surplus was $117.5 billion; export growth in October was 35.2%. The January-November surplus reached about $1.16 trillion, compared with last year's full-year record of nearly $1.2 trillion.",
+      "baslik": "Çin'de kasım TÜFE'si yıllık %0,6, ÜFE'si yıllık %5,3 arttı; iki gösterge de ekime göre yavaşladı",
+      "ozet": "Çin Ulusal İstatistik Bürosu verilerine göre kasımda tüketici fiyatları yıllık %0,6 artarken aylık %0,2 düştü; çekirdek enflasyon %0,8'de kaldı. Üretici fiyatları yıllık %5,3 yükseldi, aylık bazda %0,3 geriledi. Büro yetkilisi Dong Lijuan, aylık düşüşte gıda, benzin, demir dışı metal ve ham petrol fiyatlarındaki gerilemeye işaret etti.",
+      "baslik_en": "China's November CPI rises 0.6% y/y and PPI 5.3% y/y, both slower than in October",
+      "ozet_en": "According to China's National Bureau of Statistics, consumer prices rose 0.6% year on year in November and fell 0.2% month on month, with core inflation at 0.8%. Producer prices were up 5.3% year on year and down 0.3% on the month. NBS statistician Dong Lijuan pointed to lower food, gasoline, nonferrous metal and crude oil prices behind the monthly declines.",
       "kaynaklar": [
         {
-          "ad": "AP (ABC News)",
-          "url": "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743614",
-          "zaman": "2026-12-08T03:15:00Z"
+          "ad": "Xinhua",
+          "url": "https://english.news.cn/20261209/c610f2e2819b4384b104d26f91a52747/c.html",
+          "zaman": "2026-12-09T01:37:45Z"
+        },
+        {
+          "ad": "SMM (Shanghai Metals Market)",
+          "url": "https://news.metal.com/newscontent/RBKUETTKJRHNKO4DPFFZP2OJBHGZ4VZ53KMIHRY-nbs-november-cpi-up-06-yoy-ppi-up-53-yoy",
+          "zaman": "2026-12-09T01:50:00Z"
         }
       ]
     },
     {
       "konu": "Altın ve emtia",
-      "baslik": "Altın onsu %0,5 düşüşle 3.762 dolar civarında; Brent petrol 89,63 dolara geriledi",
-      "ozet": "Markets.com'a göre spot altın 8 Aralık'ta %0,5 düşüşle 3.762,36 dolara indi ve pazartesi 3.800 doların üzerine çıkan hareketini geri verdi; habere göre piyasa çarşamba günkü Fed kararını ve perşembe açıklanacak ABD enflasyon verisini bekliyor. APA'nın verilerine göre şubat vadeli Brent %0,29 düşüşle 89,63 dolar, ocak vadeli WTI %0,44 düşüşle 81,23 dolar oldu.",
-      "baslik_en": "Gold down 0.5% at around $3,762 an ounce; Brent crude eases to $89.63",
-      "ozet_en": "According to Markets.com, spot gold fell 0.5% to $3,762.36 on 8 December, giving back Monday's move above $3,800; the report says markets are awaiting Wednesday's Fed decision and Thursday's US inflation data. APA data show February Brent down 0.29% at $89.63 and January WTI down 0.44% at $81.23.",
+      "baslik": "Altın onsu Fed kararı öncesi 3.755 dolar civarında yatay; gümüş %1,1 geriledi",
+      "ozet": "Business Recorder'ın aktardığı Reuters haberine göre spot altın 9 Aralık sabahı 3.755,69 dolarda yatay seyrederken ABD altın vadelileri %0,5 düşerek 3.779,70 dolara indi. Spot gümüş %1,1 kayıpla 44,57 dolara geriledi. Habere göre World Gold Council verileri altına dayalı ETF'lerden kasımda 1,6 milyar dolar çıkış olduğunu gösteriyor.",
+      "baslik_en": "Gold flat near $3,755 ahead of the Fed decision; silver down 1.1%",
+      "ozet_en": "According to a Reuters report carried by Business Recorder, spot gold was little changed at $3,755.69 an ounce on the morning of 9 December, while US gold futures fell 0.5% to $3,779.70. Spot silver slipped 1.1% to $44.57. The report cites World Gold Council data showing $1.6 billion of outflows from gold-backed ETFs in November.",
       "kaynaklar": [
         {
-          "ad": "Markets.com",
-          "url": "https://www.markets.com/news/gold-price-today-december-8-2026"
-        },
-        {
-          "ad": "APA",
-          "url": "https://en.apa.az/bourse/oil-prices-decline-on-global-markets-540818",
-          "zaman": "2026-12-08T05:10:00Z"
+          "ad": "Business Recorder (Reuters)",
+          "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms",
+          "zaman": "2026-12-09T02:36:00Z"
         }
       ]
     },
     {
       "konu": "Kripto",
-      "baslik": "ABD spot bitcoin ETF'lerinden haftalık 1,8 milyar dolar çıkış; altı haftada toplam yaklaşık 7,8 milyar dolar",
-      "ozet": "Farside Investors verilerini derleyen StockAnalysis'e göre 4 Aralık'ta biten haftada spot bitcoin ETF'lerinden net 1,799 milyar dolar çıktı; bu, üst üste altıncı haftalık çıkış oldu. Çıkışın 1,54 milyar doları BlackRock'ın IBIT fonundan geldi; spot ether ETF'lerinden de 364,6 milyon dolar çıktı. Habere göre bitcoin pazartesi sabahı 47.922 dolardaydı.",
-      "baslik_en": "US spot bitcoin ETFs saw $1.8 billion of weekly outflows, about $7.8 billion over six weeks",
-      "ozet_en": "According to StockAnalysis, which tallies Farside Investors data, spot bitcoin ETFs had net outflows of $1.799 billion in the week ended 4 December, the sixth straight weekly outflow. BlackRock's IBIT accounted for $1.54 billion; spot ether ETFs lost $364.6 million. The report put bitcoin at $47,922 on Monday morning.",
+      "baslik": "SEC, aracı kurumların kripto varlık saklamasına yönelik kural değişikliklerini önerdi",
+      "ozet": "ABD Menkul Kıymetler ve Borsa Komisyonu (SEC) 8 Aralık'ta aracı kurumların sermaye yeterliliği ve müşteri varlıklarının korunması kurallarında değişiklik önerdi; teklif tokenize menkul kıymetleri, menkul kıymet sayılmayan kripto varlıkları ve ödeme amaçlı stablecoin'leri kapsıyor. SEC'e göre teklif Federal Register'da yayımlandıktan sonra 60 gün kamuoyu görüşüne açık olacak.",
+      "baslik_en": "SEC proposes rule changes for broker-dealer custody of crypto assets",
+      "ozet_en": "The US Securities and Exchange Commission on 8 December proposed amendments to broker-dealer net capital and customer protection rules covering tokenized securities, non-security crypto assets and payment stablecoins. According to the SEC, the proposal will be open for public comment for 60 days after publication in the Federal Register.",
       "kaynaklar": [
         {
-          "ad": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/",
-          "zaman": "2026-12-07T09:56:00Z"
+          "ad": "U.S. SEC",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+        },
+        {
+          "ad": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets"
         }
       ]
     },
     {
       "konu": "Latin Amerika",
-      "baslik": "Brezilya hükümeti harcama artışını borç seyrine bağlayan mali paketi açıkladı; bankalara CSLL %25'e çıkıyor",
-      "ozet": "N Globe'un aktardığına göre Brezilya hükümeti pazartesi Brasilia'da, reel harcama artışını kamu borcunun seyrine bağlayan bir anayasa değişikliği teklifini ve bankaların CSLL vergisinin %20'den %25'e çıkarılmasını açıkladı. Pakette milletvekili bütçe ek ödenekleri, idari giderler ve seçim fonlarında %30 kesinti de yer alıyor.",
-      "baslik_en": "Brazil unveils fiscal package tying spending growth to debt path; bank CSLL tax to rise to 25%",
-      "ozet_en": "According to N Globe, Brazil's government presented in Brasília on Monday a constitutional amendment linking real spending growth to the public debt path and a proposal to raise banks' CSLL tax to 25% from 20%. The package also includes 30% cuts to lawmakers' budget amendments, administrative costs and campaign funding.",
+      "baslik": "Brezilya Merkez Bankası Copom faiz kararını bugün açıklıyor; Selic %13,75'te",
+      "ozet": "Rio Times'a göre Brezilya Merkez Bankası Para Politikası Komitesi (Copom) 8–9 Aralık toplantısının kararını 9 Aralık'ta açıklayacak. Kurul kasım başındaki toplantıda Selic'i oybirliğiyle %13,75'te sabit tutmuştu. Toplantı tutanağında faiz indirimlerine yeniden başlanması için bir takvim verilmedi.",
+      "baslik_en": "Brazil's central bank announces Copom rate decision today; Selic at 13.75%",
+      "ozet_en": "According to The Rio Times, the Central Bank of Brazil's monetary policy committee (Copom) will announce the outcome of its 8–9 December meeting on 9 December. At its early-November meeting the committee unanimously held the Selic at 13.75%. The minutes of that meeting set no timetable for resuming rate cuts.",
       "kaynaklar": [
         {
-          "ad": "N Globe",
-          "url": "https://nglobenews.com/en/article/brazil-fiscal-package-spending-cap-bank-tax-2026-12-07",
-          "zaman": "2026-12-07T20:00:00Z"
-        },
-        {
-          "ad": "News Minimalist",
-          "url": "https://www.newsminimalist.com/articles/brazil-unveils-rdollar100-billion-fiscal-package-to-curb-debt-and-cut-spending-89d1dd5e",
-          "zaman": "2026-12-07T20:01:00Z"
+          "ad": "The Rio Times",
+          "url": "https://www.riotimesonline.com/brazil-central-bank-minutes-high-rates-longer-november-2026/",
+          "zaman": "2026-11-10T11:38:00Z"
         }
       ]
     }
