@@ -1,25 +1,25 @@
 {
- "built_utc": "2026-12-10T21:28:13+00:00",
+ "built_utc": "2026-12-11T22:30:19+00:00",
  "status": {
-  "WALCL": "OK 19 (2026-07-29..2026-12-02)",
-  "WTREGEN": "OK 19 (2026-07-29..2026-12-02)",
-  "RRPONTSYD": "OK 97 (2026-07-23..2026-12-10)",
-  "DFII10": "OK 96 (2026-07-23..2026-12-09)",
-  "DTWEXBGS": "OK 93 (2026-07-23..2026-12-04)",
-  "SP500": "OK 98 (2026-07-23..2026-12-09)",
-  "NASDAQCOM": "OK 98 (2026-07-23..2026-12-09)",
-  "VIXCLS": "OK 100 (2026-07-23..2026-12-09)",
-  "BAMLH0A0HYM2": "OK 100 (2026-07-23..2026-12-09)",
+  "WALCL": "OK 20 (2026-07-29..2026-12-09)",
+  "WTREGEN": "OK 20 (2026-07-29..2026-12-09)",
+  "RRPONTSYD": "OK 97 (2026-07-24..2026-12-11)",
+  "DFII10": "OK 96 (2026-07-24..2026-12-10)",
+  "DTWEXBGS": "OK 92 (2026-07-24..2026-12-04)",
+  "SP500": "OK 98 (2026-07-24..2026-12-10)",
+  "NASDAQCOM": "OK 98 (2026-07-24..2026-12-10)",
+  "VIXCLS": "OK 100 (2026-07-24..2026-12-10)",
+  "BAMLH0A0HYM2": "OK 100 (2026-07-24..2026-12-10)",
   "yahoo:DX-Y.NYB": "OK 252",
   "defillama_stables": "OK 141",
-  "cot_btc": "OK 30 (2026-05-12..2026-12-01)",
-  "cot_eth": "OK 30 (2026-05-12..2026-12-01)",
+  "cot_btc": "OK 30 (2026-05-19..2026-12-08)",
+  "cot_eth": "OK 30 (2026-05-19..2026-12-08)",
   "yahoo:GC=F": "OK 252",
   "yahoo:CL=F": "OK 252",
   "yahoo:BZ=F": "OK 252",
-  "cot_gold": "OK 30 (2026-05-12..2026-12-01)",
+  "cot_gold": "OK 30 (2026-05-19..2026-12-08)",
   "gld_tonnes": "ERR RuntimeError: no 'Tonnes' column; file starts: %PDF-1.5\r | %\u00e2\u00e3\u00cf\u00d3\r | 2 0 obj\r | <<\r | /Type /XObject\r | /Subtype /Image\r | /Width 1489\r | /Height 680\r | /ColorSpace /DeviceGray\r | /BitsPerComponent 8\r | /Interpolate false\r | /Filt",
-  "net_liquidity": "OK 19 weeks"
+  "net_liquidity": "OK 20 weeks"
  },
  "calendar": {
   "FOMC": [
@@ -133,13 +133,13 @@
    [
     "2026-12-02",
     5774197.0
+   ],
+   [
+    "2026-12-09",
+    5875307.0
    ]
   ],
   "cot_btc_lev_net": [
-   [
-    "2026-05-12",
-    -11070.0
-   ],
    [
     "2026-05-19",
     -8961.0
@@ -255,13 +255,13 @@
    [
     "2026-12-01",
     -868.0
+   ],
+   [
+    "2026-12-08",
+    -2688.0
    ]
   ],
   "cot_eth_lev_net": [
-   [
-    "2026-05-12",
-    -10404.0
-   ],
    [
     "2026-05-19",
     -8335.0
@@ -377,13 +377,13 @@
    [
     "2026-12-01",
     -1252.0
+   ],
+   [
+    "2026-12-08",
+    -836.0
    ]
   ],
   "cot_gold_mm_net": [
-   [
-    "2026-05-12",
-    98015.0
-   ],
    [
     "2026-05-19",
     93540.0
@@ -499,226 +499,14 @@
    [
     "2026-12-01",
     92294.0
+   ],
+   [
+    "2026-12-08",
+    98851.0
    ]
   ]
  },
  "rows": [
-  {
-   "date": "2026-10-11",
-   "cal": [],
-   "regime": {
-    "netliq_musd": 5864969.0,
-    "netliq_asof": "2026-10-07",
-    "netliq_wk_chg_pct": 1.420605,
-    "real10y": 2.91,
-    "real10y_asof": "2026-10-09",
-    "real10y_wk_chg_bp": -1.0,
-    "dxy": 102.209999,
-    "dxy_asof": "2026-10-09",
-    "dxy_src": "DXY (ICE)",
-    "dxy_7d_pct": 0.274697,
-    "stables_usd": 302627831858.0,
-    "stables_asof": "2026-10-11",
-    "stables_7d_pct": -0.323535,
-    "trend_btc": {
-     "state": "boga",
-     "close": 83716.0,
-     "ma50": 80927.7,
-     "ma200": 71984.63,
-     "dist200_pct": 16.3,
-     "dist50_pct": 3.45
-    },
-    "trend_eth": {
-     "state": "boga",
-     "close": 2535.64,
-     "ma50": 2555.61,
-     "ma200": 2133.95,
-     "dist200_pct": 18.82,
-     "dist50_pct": -0.78
-    }
-   },
-   "risk": {
-    "spx": 7811.54,
-    "spx_asof": "2026-10-09",
-    "spx_1d_pct": 0.594692,
-    "ndx": 27366.17,
-    "ndx_asof": "2026-10-09",
-    "ndx_1d_pct": 0.63556,
-    "vix": 14.84,
-    "vix_asof": "2026-10-09",
-    "hy_oas": 3.11,
-    "hy_asof": "2026-10-09",
-    "hy_wk_chg_bp": 1.0
-   },
-   "pos": {
-    "btc": {
-     "open": 82940.5,
-     "high": 84177.5,
-     "low": 82752.0,
-     "close": 83716.0,
-     "oi_usd": 2437525570.23676,
-     "oi_coin": 29116.4295,
-     "ls_ratio": 1.406201,
-     "taker_sell_usd": 1290029457.1066,
-     "taker_buy_usd": 1327954764.46953,
-     "funding_sum_pct": -0.002599,
-     "funding_n": 3,
-     "oi_chg_pct": -1.942571,
-     "oi_coin_chg_pct": -2.851619,
-     "chg_pct": 0.935129,
-     "flow": "short_squeeze",
-     "taker_buy_share": 0.507243
-    },
-    "eth": {
-     "open": 2504.76,
-     "high": 2554.0,
-     "low": 2496.2,
-     "close": 2535.64,
-     "oi_usd": 1462458939.180724,
-     "oi_coin": 576806.763,
-     "ls_ratio": 1.810803,
-     "taker_sell_usd": 1460961337.95848,
-     "taker_buy_usd": 1435520193.12638,
-     "funding_sum_pct": -0.006006,
-     "funding_n": 3,
-     "oi_chg_pct": -3.204626,
-     "oi_coin_chg_pct": -4.375513,
-     "chg_pct": 1.232853,
-     "flow": "short_squeeze",
-     "taker_buy_share": 0.495608
-    },
-    "sol": {
-     "open": 110.03,
-     "high": 112.72,
-     "low": 108.89,
-     "close": 111.28,
-     "oi_usd": 334383004.1136,
-     "oi_coin": 3004879.62,
-     "ls_ratio": 2.416562,
-     "taker_sell_usd": 271035250.3955,
-     "taker_buy_usd": 278359253.8265,
-     "funding_sum_pct": 0.021301,
-     "funding_n": 3,
-     "oi_chg_pct": 0.096569,
-     "oi_coin_chg_pct": -1.018813,
-     "chg_pct": 1.126863,
-     "flow": "short_squeeze",
-     "taker_buy_share": 0.506666
-    },
-    "xrp": {
-     "open": 1.4015,
-     "high": 1.4258,
-     "low": 1.3866,
-     "close": 1.4096,
-     "oi_usd": 92087972.7765,
-     "oi_coin": 65333787.0,
-     "ls_ratio": 2.816767,
-     "taker_sell_usd": 77590883.809,
-     "taker_buy_usd": 79731618.5927,
-     "funding_sum_pct": 0.010873,
-     "funding_n": 3,
-     "oi_chg_pct": -2.516569,
-     "oi_coin_chg_pct": -3.076779,
-     "chg_pct": 0.585129,
-     "flow": "short_squeeze",
-     "taker_buy_share": 0.506804
-    },
-    "doge": {
-     "open": 0.08573,
-     "high": 0.08765,
-     "low": 0.08477,
-     "close": 0.08673,
-     "oi_usd": 94740457.3878,
-     "oi_coin": 1092360860.0,
-     "ls_ratio": 3.964567,
-     "taker_sell_usd": 67772723.8928,
-     "taker_buy_usd": 69050548.709,
-     "funding_sum_pct": -0.001362,
-     "funding_n": 3,
-     "oi_chg_pct": 0.669163,
-     "oi_coin_chg_pct": -0.503163,
-     "chg_pct": 1.178255,
-     "flow": "oi_sabit",
-     "taker_buy_share": 0.50467
-    },
-    "pump": {
-     "open": 0.0055,
-     "high": 0.005884,
-     "low": 0.005356,
-     "close": 0.005628,
-     "oi_usd": 33438688.836,
-     "oi_coin": 5941487000.0,
-     "ls_ratio": 1.112041,
-     "taker_sell_usd": 62327753.284,
-     "taker_buy_usd": 64492646.872,
-     "funding_sum_pct": 0.028381,
-     "funding_n": 6,
-     "oi_chg_pct": -2.570318,
-     "oi_coin_chg_pct": -4.768891,
-     "chg_pct": 2.327273,
-     "flow": "short_squeeze",
-     "taker_buy_share": 0.508535
-    },
-    "cot_btc": {
-     "oi": 21432.0,
-     "lev_net": -6852.0,
-     "am_net": 3532.0,
-     "dealer_net": 2339.0,
-     "asof": "2026-10-06"
-    },
-    "cot_eth": {
-     "oi": 27681.0,
-     "lev_net": -7949.0,
-     "am_net": -589.0,
-     "dealer_net": 9088.0,
-     "asof": "2026-10-06"
-    }
-   },
-   "macro": {
-    "gold": 4216.299805,
-    "gold_asof": "2026-10-09",
-    "gold_src": "Alt\u0131n vadeli (COMEX, GC=F)",
-    "gold_1d_pct": 1.426505,
-    "gold_7d_pct": 1.29736,
-    "gold_high120": 4697.799805,
-    "gold_high120_date": "2026-08-24",
-    "gold_from_high_pct": -10.249479,
-    "cot_gold_mm_net": 110987.0,
-    "cot_gold_mm_long": 127101.0,
-    "cot_gold_mm_short": 16114.0,
-    "cot_gold_asof": "2026-10-06",
-    "cot_gold_mm_net_wk_chg": -9331.0,
-    "gld_tonnes": null,
-    "gld_asof": null,
-    "gld_7d_chg_t": null,
-    "wti": 91.849998,
-    "wti_asof": "2026-10-09",
-    "wti_1d_pct": 0.393486,
-    "brent": 104.720001,
-    "brent_asof": "2026-10-09",
-    "brent_1d_pct": 0.421943
-   },
-   "corr": {
-    "btc_spx": 0.551822,
-    "btc_spx_n": 21,
-    "btc_spx_7d": 0.903985,
-    "btc_ndx": 0.617709,
-    "btc_ndx_n": 21,
-    "btc_ndx_7d": 0.829367,
-    "btc_dxy": 0.006462,
-    "btc_dxy_n": 21,
-    "btc_dxy_7d": -0.125566,
-    "btc_eth": 0.914956,
-    "btc_eth_n": 31,
-    "btc_eth_7d": 0.947942,
-    "btc_gold": 0.17265,
-    "btc_gold_n": 21,
-    "btc_gold_7d": 0.574943,
-    "eth_gold": 0.181987,
-    "eth_gold_n": 21,
-    "eth_gold_7d": 0.542814
-   }
-  },
   {
    "date": "2026-10-12",
    "cal": [],
@@ -13198,18 +12986,18 @@
      "taker_buy_share": 0.500832
     },
     "cot_btc": {
-     "oi": 16424.0,
-     "lev_net": -868.0,
-     "am_net": 963.0,
-     "dealer_net": 1192.0,
-     "asof": "2026-12-01"
+     "oi": 18973.0,
+     "lev_net": -2688.0,
+     "am_net": 1937.0,
+     "dealer_net": 2536.0,
+     "asof": "2026-12-08"
     },
     "cot_eth": {
-     "oi": 21721.0,
-     "lev_net": -1252.0,
-     "am_net": -1905.0,
-     "dealer_net": 5633.0,
-     "asof": "2026-12-01"
+     "oi": 21824.0,
+     "lev_net": -836.0,
+     "am_net": -3870.0,
+     "dealer_net": 7001.0,
+     "asof": "2026-12-08"
     }
    },
    "macro": {
@@ -13221,11 +13009,11 @@
     "gold_high120": 4697.799805,
     "gold_high120_date": "2026-08-24",
     "gold_from_high_pct": -19.172799,
-    "cot_gold_mm_net": 92294.0,
-    "cot_gold_mm_long": 120824.0,
-    "cot_gold_mm_short": 28530.0,
-    "cot_gold_asof": "2026-12-01",
-    "cot_gold_mm_net_wk_chg": -9117.0,
+    "cot_gold_mm_net": 98851.0,
+    "cot_gold_mm_long": 124338.0,
+    "cot_gold_mm_short": 25487.0,
+    "cot_gold_asof": "2026-12-08",
+    "cot_gold_mm_net_wk_chg": 6557.0,
     "gld_tonnes": null,
     "gld_asof": null,
     "gld_7d_chg_t": null,
@@ -13263,9 +13051,9 @@
     "FOMC"
    ],
    "regime": {
-    "netliq_musd": 5774197.0,
-    "netliq_asof": "2026-12-02",
-    "netliq_wk_chg_pct": -0.952175,
+    "netliq_musd": 5875307.0,
+    "netliq_asof": "2026-12-09",
+    "netliq_wk_chg_pct": 1.751066,
     "real10y": 2.81,
     "real10y_asof": "2026-12-09",
     "real10y_wk_chg_bp": -10.0,
@@ -13416,18 +13204,18 @@
      "taker_buy_share": 0.520121
     },
     "cot_btc": {
-     "oi": 16424.0,
-     "lev_net": -868.0,
-     "am_net": 963.0,
-     "dealer_net": 1192.0,
-     "asof": "2026-12-01"
+     "oi": 18973.0,
+     "lev_net": -2688.0,
+     "am_net": 1937.0,
+     "dealer_net": 2536.0,
+     "asof": "2026-12-08"
     },
     "cot_eth": {
-     "oi": 21721.0,
-     "lev_net": -1252.0,
-     "am_net": -1905.0,
-     "dealer_net": 5633.0,
-     "asof": "2026-12-01"
+     "oi": 21824.0,
+     "lev_net": -836.0,
+     "am_net": -3870.0,
+     "dealer_net": 7001.0,
+     "asof": "2026-12-08"
     }
    },
    "macro": {
@@ -13439,11 +13227,11 @@
     "gold_high120": 4697.799805,
     "gold_high120_date": "2026-08-24",
     "gold_from_high_pct": -19.072753,
-    "cot_gold_mm_net": 92294.0,
-    "cot_gold_mm_long": 120824.0,
-    "cot_gold_mm_short": 28530.0,
-    "cot_gold_asof": "2026-12-01",
-    "cot_gold_mm_net_wk_chg": -9117.0,
+    "cot_gold_mm_net": 98851.0,
+    "cot_gold_mm_long": 124338.0,
+    "cot_gold_mm_short": 25487.0,
+    "cot_gold_asof": "2026-12-08",
+    "cot_gold_mm_net_wk_chg": 6557.0,
     "gld_tonnes": null,
     "gld_asof": null,
     "gld_7d_chg_t": null,
@@ -13473,6 +13261,224 @@
     "eth_gold": 0.333406,
     "eth_gold_n": 22,
     "eth_gold_7d": -0.086412
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "cal": [
+    "CPI"
+   ],
+   "regime": {
+    "netliq_musd": 5875307.0,
+    "netliq_asof": "2026-12-09",
+    "netliq_wk_chg_pct": 1.751066,
+    "real10y": 2.8,
+    "real10y_asof": "2026-12-10",
+    "real10y_wk_chg_bp": -15.0,
+    "dxy": 105.669998,
+    "dxy_asof": "2026-12-10",
+    "dxy_src": "DXY (ICE)",
+    "dxy_7d_pct": 0.599769,
+    "stables_usd": 280730670558.0,
+    "stables_asof": "2026-12-10",
+    "stables_7d_pct": 0.157605,
+    "trend_btc": {
+     "state": "ayi",
+     "close": 46900.2,
+     "ma50": 66411.37,
+     "ma200": 70156.57,
+     "dist200_pct": -33.15,
+     "dist50_pct": -29.38
+    },
+    "trend_eth": {
+     "state": "ayi",
+     "close": 1448.8,
+     "ma50": 1912.6,
+     "ma200": 2065.75,
+     "dist200_pct": -29.87,
+     "dist50_pct": -24.25
+    }
+   },
+   "risk": {
+    "spx": 7046.57,
+    "spx_asof": "2026-12-10",
+    "spx_1d_pct": -2.913998,
+    "ndx": 23334.34,
+    "ndx_asof": "2026-12-10",
+    "ndx_1d_pct": -3.029666,
+    "vix": 26.23,
+    "vix_asof": "2026-12-10",
+    "hy_oas": 3.76,
+    "hy_asof": "2026-12-10",
+    "hy_wk_chg_bp": 28.0
+   },
+   "pos": {
+    "btc": {
+     "open": 50401.8,
+     "high": 50402.6,
+     "low": 46650.3,
+     "close": 46900.2,
+     "oi_usd": 1450268237.996624,
+     "oi_coin": 30912.8746,
+     "ls_ratio": 1.862844,
+     "taker_sell_usd": 4047322177.39828,
+     "taker_buy_usd": 3875846965.40663,
+     "funding_sum_pct": 0.003404,
+     "funding_n": 3,
+     "oi_chg_pct": -10.90712,
+     "oi_coin_chg_pct": -4.22117,
+     "chg_pct": -6.947556,
+     "flow": "temizlik",
+     "taker_buy_share": 0.489179
+    },
+    "eth": {
+     "open": 1509.37,
+     "high": 1509.71,
+     "low": 1436.21,
+     "close": 1448.8,
+     "oi_usd": 919397290.000352,
+     "oi_coin": 634351.461,
+     "ls_ratio": 2.613865,
+     "taker_sell_usd": 2404287656.77324,
+     "taker_buy_usd": 2343930095.96847,
+     "funding_sum_pct": 0.004288,
+     "funding_n": 3,
+     "oi_chg_pct": -7.646004,
+     "oi_coin_chg_pct": -3.771769,
+     "chg_pct": -4.012933,
+     "flow": "temizlik",
+     "taker_buy_share": 0.493644
+    },
+    "sol": {
+     "open": 62.32,
+     "high": 62.38,
+     "low": 57.61,
+     "close": 57.94,
+     "oi_usd": 150464374.9433,
+     "oi_coin": 2595555.89,
+     "ls_ratio": 3.167904,
+     "taker_sell_usd": 325115807.6208,
+     "taker_buy_usd": 299804138.2328,
+     "funding_sum_pct": 0.011454,
+     "funding_n": 3,
+     "oi_chg_pct": -2.815399,
+     "oi_coin_chg_pct": 4.59457,
+     "chg_pct": -7.043157,
+     "flow": "yeni_short",
+     "taker_buy_share": 0.479748
+    },
+    "xrp": {
+     "open": 0.8147,
+     "high": 0.8181,
+     "low": 0.7761,
+     "close": 0.7805,
+     "oi_usd": 58134277.4486,
+     "oi_coin": 74464298.0,
+     "ls_ratio": 2.334199,
+     "taker_sell_usd": 91489079.5928,
+     "taker_buy_usd": 84733925.8218,
+     "funding_sum_pct": 0.015915,
+     "funding_n": 3,
+     "oi_chg_pct": -8.539176,
+     "oi_coin_chg_pct": -4.509136,
+     "chg_pct": -4.209622,
+     "flow": "temizlik",
+     "taker_buy_share": 0.480834
+    },
+    "doge": {
+     "open": 0.04933,
+     "high": 0.04934,
+     "low": 0.04661,
+     "close": 0.04689,
+     "oi_usd": 37421558.6914,
+     "oi_coin": 797390980.0,
+     "ls_ratio": 2.91963,
+     "taker_sell_usd": 79860187.6306,
+     "taker_buy_usd": 73081076.2343,
+     "funding_sum_pct": 0.00333,
+     "funding_n": 3,
+     "oi_chg_pct": -3.11883,
+     "oi_coin_chg_pct": 2.000822,
+     "chg_pct": -4.94628,
+     "flow": "yeni_short",
+     "taker_buy_share": 0.477838
+    },
+    "pump": {
+     "open": 0.002501,
+     "high": 0.002555,
+     "low": 0.002354,
+     "close": 0.002383,
+     "oi_usd": 11301325.074,
+     "oi_coin": 4742478000.0,
+     "ls_ratio": 1.830189,
+     "taker_sell_usd": 17642523.858,
+     "taker_buy_usd": 16865693.965,
+     "funding_sum_pct": 0.023881,
+     "funding_n": 3,
+     "oi_chg_pct": 0.722609,
+     "oi_coin_chg_pct": 5.7524,
+     "chg_pct": -4.718113,
+     "flow": "yeni_short",
+     "taker_buy_share": 0.488744
+    },
+    "cot_btc": {
+     "oi": 18973.0,
+     "lev_net": -2688.0,
+     "am_net": 1937.0,
+     "dealer_net": 2536.0,
+     "asof": "2026-12-08"
+    },
+    "cot_eth": {
+     "oi": 21824.0,
+     "lev_net": -836.0,
+     "am_net": -3870.0,
+     "dealer_net": 7001.0,
+     "asof": "2026-12-08"
+    }
+   },
+   "macro": {
+    "gold": 3745.800049,
+    "gold_asof": "2026-12-10",
+    "gold_src": "Alt\u0131n vadeli (COMEX, GC=F)",
+    "gold_1d_pct": -1.472986,
+    "gold_7d_pct": -0.66562,
+    "gold_high120": 4697.799805,
+    "gold_high120_date": "2026-08-24",
+    "gold_from_high_pct": -20.2648,
+    "cot_gold_mm_net": 98851.0,
+    "cot_gold_mm_long": 124338.0,
+    "cot_gold_mm_short": 25487.0,
+    "cot_gold_asof": "2026-12-08",
+    "cot_gold_mm_net_wk_chg": 6557.0,
+    "gld_tonnes": null,
+    "gld_asof": null,
+    "gld_7d_chg_t": null,
+    "wti": 81.910004,
+    "wti_asof": "2026-12-10",
+    "wti_1d_pct": -0.121934,
+    "brent": 90.18,
+    "brent_asof": "2026-12-10",
+    "brent_1d_pct": 0.535121
+   },
+   "corr": {
+    "btc_spx": 0.459977,
+    "btc_spx_n": 22,
+    "btc_spx_7d": 0.362856,
+    "btc_ndx": 0.464424,
+    "btc_ndx_n": 22,
+    "btc_ndx_7d": 0.398966,
+    "btc_dxy": -0.068877,
+    "btc_dxy_n": 22,
+    "btc_dxy_7d": -0.300081,
+    "btc_eth": 0.888817,
+    "btc_eth_n": 31,
+    "btc_eth_7d": 0.911244,
+    "btc_gold": 0.143204,
+    "btc_gold_n": 22,
+    "btc_gold_7d": -0.246545,
+    "eth_gold": 0.373973,
+    "eth_gold_n": 22,
+    "eth_gold_7d": 0.027636
    }
   }
  ]
