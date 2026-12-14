@@ -1,0 +1,2193 @@
+{
+"surum": 1,
+"olusturma": "2026-12-14T07:56:17.657Z",
+"toplam": 300,
+"etiketler": [
+{
+"sinyal_id": "1961fecdff34",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 4870,
+"not": ""
+},
+{
+"sinyal_id": "1325abdb684c",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 7295,
+"not": ""
+},
+{
+"sinyal_id": "d25fb940e76c",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 5681,
+"not": ""
+},
+{
+"sinyal_id": "86eb5391e793",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3806,
+"not": ""
+},
+{
+"sinyal_id": "9053dde7f544",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 15616,
+"not": ""
+},
+{
+"sinyal_id": "671ea14c433d",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 5041,
+"not": ""
+},
+{
+"sinyal_id": "46a1fcce363e",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2467,
+"not": ""
+},
+{
+"sinyal_id": "e891f3f373a1",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 6072,
+"not": ""
+},
+{
+"sinyal_id": "e2e8cdc208be",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 6063,
+"not": ""
+},
+{
+"sinyal_id": "4d0c828b3bd4",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2967,
+"not": ""
+},
+{
+"sinyal_id": "01c9cc0ea033",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 7006,
+"not": ""
+},
+{
+"sinyal_id": "84bbcf832925",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 3857,
+"not": ""
+},
+{
+"sinyal_id": "462369efc33c",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 3333,
+"not": ""
+},
+{
+"sinyal_id": "b917ffd24cf6",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3948,
+"not": ""
+},
+{
+"sinyal_id": "3f152a4cedf6",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 6733,
+"not": ""
+},
+{
+"sinyal_id": "71f21f5200fe",
+"karar": "girmezdim",
+"nedenler": [
+"iğneler dağınık"
+],
+"sure_ms": 4818,
+"not": ""
+},
+{
+"sinyal_id": "5074412854dd",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4977,
+"not": ""
+},
+{
+"sinyal_id": "dab301406981",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3266,
+"not": ""
+},
+{
+"sinyal_id": "9a5a986b20de",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 4960,
+"not": ""
+},
+{
+"sinyal_id": "4d4ef92c7f71",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 6825,
+"not": ""
+},
+{
+"sinyal_id": "fde9b72eb770",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 6270,
+"not": ""
+},
+{
+"sinyal_id": "190b460baf48",
+"karar": "girmezdim",
+"nedenler": [
+"tepki yetersiz"
+],
+"sure_ms": 6373,
+"not": ""
+},
+{
+"sinyal_id": "1cbf8f5bf186",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 2609,
+"not": ""
+},
+{
+"sinyal_id": "863d612dd4b6",
+"karar": "girmezdim",
+"nedenler": [
+"tepki yetersiz"
+],
+"sure_ms": 6675,
+"not": ""
+},
+{
+"sinyal_id": "32bd624742bd",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3644,
+"not": ""
+},
+{
+"sinyal_id": "917bcdffe734",
+"karar": "girmezdim",
+"nedenler": [
+"iğneler dağınık"
+],
+"sure_ms": 3852,
+"not": ""
+},
+{
+"sinyal_id": "309548d75d09",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2511,
+"not": ""
+},
+{
+"sinyal_id": "0e41c8066e87",
+"karar": "girmezdim",
+"nedenler": [
+"tepki yetersiz"
+],
+"sure_ms": 6884,
+"not": ""
+},
+{
+"sinyal_id": "bcdc5c3b9c3f",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 12130,
+"not": ""
+},
+{
+"sinyal_id": "fbbcf63b0a2c",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2320,
+"not": ""
+},
+{
+"sinyal_id": "87a77b602124",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 14577,
+"not": ""
+},
+{
+"sinyal_id": "55c316b7bd45",
+"karar": "girmezdim",
+"nedenler": [
+"iğneler dağınık"
+],
+"sure_ms": 11182,
+"not": ""
+},
+{
+"sinyal_id": "476763635142",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 8823,
+"not": ""
+},
+{
+"sinyal_id": "11b67067fa8b",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 7657,
+"not": ""
+},
+{
+"sinyal_id": "894f3e06be14",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2662,
+"not": ""
+},
+{
+"sinyal_id": "d114d5592092",
+"karar": "girmezdim",
+"nedenler": [
+"sıkışık/konsolidasyon"
+],
+"sure_ms": 11868,
+"not": ""
+},
+{
+"sinyal_id": "523c903ac9bc",
+"karar": "girmezdim",
+"nedenler": [
+"iğneler dağınık"
+],
+"sure_ms": 12065,
+"not": ""
+},
+{
+"sinyal_id": "5b746b15a33a",
+"karar": "girmezdim",
+"nedenler": [
+"sıkışık/konsolidasyon"
+],
+"sure_ms": 4440,
+"not": ""
+},
+{
+"sinyal_id": "3662753fbf40",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 7507,
+"not": ""
+},
+{
+"sinyal_id": "cbed23381a40",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3676,
+"not": ""
+},
+{
+"sinyal_id": "17ee74a6a81b",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 6704,
+"not": ""
+},
+{
+"sinyal_id": "8bf7a4d55693",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 6500,
+"not": ""
+},
+{
+"sinyal_id": "6226ae42d3aa",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3363,
+"not": ""
+},
+{
+"sinyal_id": "8a356cc98a95",
+"karar": "girmezdim",
+"nedenler": [
+"tepki yetersiz"
+],
+"sure_ms": 9284,
+"not": ""
+},
+{
+"sinyal_id": "f8bdd7addb81",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3014,
+"not": ""
+},
+{
+"sinyal_id": "5efdd131ccff",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2427,
+"not": ""
+},
+{
+"sinyal_id": "1c3375759969",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 13758,
+"not": ""
+},
+{
+"sinyal_id": "f5c3473ca26c",
+"karar": "girmezdim",
+"nedenler": [
+"iğneler dağınık"
+],
+"sure_ms": 7687,
+"not": ""
+},
+{
+"sinyal_id": "500bae3cff77",
+"karar": "girmezdim",
+"nedenler": [
+"tepki yetersiz"
+],
+"sure_ms": 4373,
+"not": ""
+},
+{
+"sinyal_id": "9e9d89b42cd4",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2503,
+"not": ""
+},
+{
+"sinyal_id": "03b60ca61cee",
+"karar": "girmezdim",
+"nedenler": [
+"sıkışık/konsolidasyon"
+],
+"sure_ms": 6572,
+"not": ""
+},
+{
+"sinyal_id": "ac116b6dbf8c",
+"karar": "girmezdim",
+"nedenler": [
+"iğneler dağınık"
+],
+"sure_ms": 4553,
+"not": ""
+},
+{
+"sinyal_id": "ffbad119a145",
+"karar": "girmezdim",
+"nedenler": [
+"tepki yetersiz",
+"iğneler dağınık"
+],
+"sure_ms": 17297,
+"not": ""
+},
+{
+"sinyal_id": "21d684a8b7e4",
+"karar": "girmezdim",
+"nedenler": [
+"iğneler dağınık"
+],
+"sure_ms": 7356,
+"not": ""
+},
+{
+"sinyal_id": "7a0a26a13631",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2788,
+"not": ""
+},
+{
+"sinyal_id": "aeed69141090",
+"karar": "girmezdim",
+"nedenler": [
+"iğneler dağınık"
+],
+"sure_ms": 3999,
+"not": ""
+},
+{
+"sinyal_id": "9a3977e26d5a",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 5752,
+"not": ""
+},
+{
+"sinyal_id": "1ae50c8a4a01",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4721,
+"not": ""
+},
+{
+"sinyal_id": "8e5686d7d87e",
+"karar": "girmezdim",
+"nedenler": [
+"iğneler dağınık",
+"sıkışık/konsolidasyon",
+"trend ters/yatay"
+],
+"sure_ms": 5916,
+"not": ""
+},
+{
+"sinyal_id": "84e6295e74a1",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2173,
+"not": ""
+},
+{
+"sinyal_id": "d6c4753a5438",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 18627,
+"not": ""
+},
+{
+"sinyal_id": "c8ee6e43f16c",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 26789,
+"not": ""
+},
+{
+"sinyal_id": "7c4cef69ab18",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4668,
+"not": ""
+},
+{
+"sinyal_id": "48c5c1fb420f",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2177,
+"not": ""
+},
+{
+"sinyal_id": "d26f32ab9265",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1210,
+"not": ""
+},
+{
+"sinyal_id": "5e311e857ae4",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1461,
+"not": ""
+},
+{
+"sinyal_id": "58fd071d153f",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3733,
+"not": ""
+},
+{
+"sinyal_id": "b9a0b59b7170",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3837,
+"not": ""
+},
+{
+"sinyal_id": "9548d88455d8",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3590,
+"not": ""
+},
+{
+"sinyal_id": "1b6ba51bd8fb",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 10181,
+"not": ""
+},
+{
+"sinyal_id": "74b645f43ae0",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1871,
+"not": ""
+},
+{
+"sinyal_id": "1965fc45b387",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2348,
+"not": ""
+},
+{
+"sinyal_id": "7e6b33df50df",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1147,
+"not": ""
+},
+{
+"sinyal_id": "59d921172708",
+"karar": "girmezdim",
+"nedenler": [
+"tepki yetersiz"
+],
+"sure_ms": 3327,
+"not": ""
+},
+{
+"sinyal_id": "623acb9582fc",
+"karar": "girmezdim",
+"nedenler": [
+"sıkışık/konsolidasyon"
+],
+"sure_ms": 3030,
+"not": ""
+},
+{
+"sinyal_id": "87a6277d90fa",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2322,
+"not": ""
+},
+{
+"sinyal_id": "911c1bf62de8",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1707,
+"not": ""
+},
+{
+"sinyal_id": "bd628bf1d3c2",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1218,
+"not": ""
+},
+{
+"sinyal_id": "a850e7da01a3",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1090,
+"not": ""
+},
+{
+"sinyal_id": "b06a84304759",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay",
+"iğneler dağınık",
+"sıkışık/konsolidasyon"
+],
+"sure_ms": 2999,
+"not": ""
+},
+{
+"sinyal_id": "8e4599cde9dc",
+"karar": "girmezdim",
+"nedenler": [
+"tepki yetersiz"
+],
+"sure_ms": 7585,
+"not": ""
+},
+{
+"sinyal_id": "74ec3f63adca",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1802,
+"not": ""
+},
+{
+"sinyal_id": "7afcdef01ffb",
+"karar": "girmezdim",
+"nedenler": [
+"tepki yetersiz"
+],
+"sure_ms": 3361,
+"not": ""
+},
+{
+"sinyal_id": "cf816418e266",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 12062,
+"not": ""
+},
+{
+"sinyal_id": "e1fb670788f4",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2000,
+"not": ""
+},
+{
+"sinyal_id": "70f049e72866",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay",
+"iğneler dağınık",
+"tepki yetersiz"
+],
+"sure_ms": 7271,
+"not": ""
+},
+{
+"sinyal_id": "c7463ec189c9",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 15207,
+"not": ""
+},
+{
+"sinyal_id": "40f4c927de0d",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3116,
+"not": ""
+},
+{
+"sinyal_id": "a7bc65185dbf",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1551,
+"not": ""
+},
+{
+"sinyal_id": "4643d6e2e556",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 8198,
+"not": ""
+},
+{
+"sinyal_id": "b74d05291694",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1620,
+"not": ""
+},
+{
+"sinyal_id": "92761c23bd8e",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3304,
+"not": ""
+},
+{
+"sinyal_id": "4a4602b94409",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 5433,
+"not": ""
+},
+{
+"sinyal_id": "52bbdce88153",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 3663,
+"not": ""
+},
+{
+"sinyal_id": "6fef1bb80ff1",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1919,
+"not": ""
+},
+{
+"sinyal_id": "4fa3aff780ab",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2408,
+"not": ""
+},
+{
+"sinyal_id": "e7493175075b",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2497,
+"not": ""
+},
+{
+"sinyal_id": "de00db9a4609",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1611,
+"not": ""
+},
+{
+"sinyal_id": "e2337be1f25a",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1628,
+"not": ""
+},
+{
+"sinyal_id": "a8f3dc42781d",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3816,
+"not": ""
+},
+{
+"sinyal_id": "d2fa5ab8c46e",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1337,
+"not": ""
+},
+{
+"sinyal_id": "ed91374e1ccb",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1624,
+"not": ""
+},
+{
+"sinyal_id": "dc58eb1d7a4d",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1752,
+"not": ""
+},
+{
+"sinyal_id": "b19a1016ff5a",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 149,
+"not": ""
+},
+{
+"sinyal_id": "dbaad4943c08",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3040,
+"not": ""
+},
+{
+"sinyal_id": "0afe3cf301a2",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2440,
+"not": ""
+},
+{
+"sinyal_id": "8c4de72f3f89",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1994,
+"not": ""
+},
+{
+"sinyal_id": "e186c9581997",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 157,
+"not": ""
+},
+{
+"sinyal_id": "70be175a0c86",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 5154,
+"not": ""
+},
+{
+"sinyal_id": "408e3c0a998b",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2564,
+"not": ""
+},
+{
+"sinyal_id": "af513d1e8ce9",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 8480,
+"not": ""
+},
+{
+"sinyal_id": "749fea0a932b",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4804,
+"not": ""
+},
+{
+"sinyal_id": "50f96dd36aa5",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1785,
+"not": ""
+},
+{
+"sinyal_id": "bc5cfc60d9d0",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1810,
+"not": ""
+},
+{
+"sinyal_id": "d68870976a7a",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3649,
+"not": ""
+},
+{
+"sinyal_id": "5b4839cb7463",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2424,
+"not": ""
+},
+{
+"sinyal_id": "d198e5bd8b8d",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3050,
+"not": ""
+},
+{
+"sinyal_id": "e843219af8cb",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1166,
+"not": ""
+},
+{
+"sinyal_id": "74eb35c1d777",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1649,
+"not": ""
+},
+{
+"sinyal_id": "107b567ca3cf",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1232,
+"not": ""
+},
+{
+"sinyal_id": "42c2c0c13501",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1248,
+"not": ""
+},
+{
+"sinyal_id": "1367bccf7f41",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 5421,
+"not": ""
+},
+{
+"sinyal_id": "c2d8f0a8b72a",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1833,
+"not": ""
+},
+{
+"sinyal_id": "75853692b3a4",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2051,
+"not": ""
+},
+{
+"sinyal_id": "00b9558589a3",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1456,
+"not": ""
+},
+{
+"sinyal_id": "bfc4519d9963",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3714,
+"not": ""
+},
+{
+"sinyal_id": "066ea3f05d52",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3158,
+"not": ""
+},
+{
+"sinyal_id": "acbbda9a7829",
+"karar": "girmezdim",
+"nedenler": [
+"sıkışık/konsolidasyon"
+],
+"sure_ms": 5437,
+"not": ""
+},
+{
+"sinyal_id": "c205ed9f5ada",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1233,
+"not": ""
+},
+{
+"sinyal_id": "676c38e1705e",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1570,
+"not": ""
+},
+{
+"sinyal_id": "3eb937f1d462",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4984,
+"not": ""
+},
+{
+"sinyal_id": "e5a717117498",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 7971,
+"not": ""
+},
+{
+"sinyal_id": "9e52b51aac5a",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1732,
+"not": ""
+},
+{
+"sinyal_id": "8f8a95c0d0ed",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 6631,
+"not": ""
+},
+{
+"sinyal_id": "cf6af213b9cc",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2210,
+"not": ""
+},
+{
+"sinyal_id": "0c032781d25f",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2635,
+"not": ""
+},
+{
+"sinyal_id": "e2d9d8482c65",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1534,
+"not": ""
+},
+{
+"sinyal_id": "5794f6d49e0f",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 154,
+"not": ""
+},
+{
+"sinyal_id": "6e68f684f671",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2043,
+"not": ""
+},
+{
+"sinyal_id": "9cf63ab55191",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1347,
+"not": ""
+},
+{
+"sinyal_id": "0d279edfa9ca",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1371,
+"not": ""
+},
+{
+"sinyal_id": "f5326225a0d9",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2738,
+"not": ""
+},
+{
+"sinyal_id": "a8e898833831",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1114,
+"not": ""
+},
+{
+"sinyal_id": "ef68e95a5a49",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1679,
+"not": ""
+},
+{
+"sinyal_id": "e7e69f1c8d9e",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1550,
+"not": ""
+},
+{
+"sinyal_id": "fc1dea61c012",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2542,
+"not": ""
+},
+{
+"sinyal_id": "bc7a7708efca",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2174,
+"not": ""
+},
+{
+"sinyal_id": "3ab2652819ac",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3406,
+"not": ""
+},
+{
+"sinyal_id": "292cb7a39e72",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1915,
+"not": ""
+},
+{
+"sinyal_id": "e6ed60c14521",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2704,
+"not": ""
+},
+{
+"sinyal_id": "e693d814c511",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 26840,
+"not": ""
+},
+{
+"sinyal_id": "7c23e6361f12",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2585,
+"not": ""
+},
+{
+"sinyal_id": "fd94ddb00e3f",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1650,
+"not": ""
+},
+{
+"sinyal_id": "672505b1d085",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4468,
+"not": ""
+},
+{
+"sinyal_id": "3b1ecd5dd0a8",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1912,
+"not": ""
+},
+{
+"sinyal_id": "bc69625699d4",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3118,
+"not": ""
+},
+{
+"sinyal_id": "de3f8dcf446f",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 4048,
+"not": ""
+},
+{
+"sinyal_id": "a36c53d889dd",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1441,
+"not": ""
+},
+{
+"sinyal_id": "03759b7fc0be",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 6155,
+"not": ""
+},
+{
+"sinyal_id": "0b2889ae105c",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1607,
+"not": ""
+},
+{
+"sinyal_id": "70256b318c43",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 202,
+"not": ""
+},
+{
+"sinyal_id": "9d6eb2ad3298",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2150,
+"not": ""
+},
+{
+"sinyal_id": "f2223a44e83d",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1271,
+"not": ""
+},
+{
+"sinyal_id": "1a574f06ed42",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1447,
+"not": ""
+},
+{
+"sinyal_id": "8cae34c19ecb",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1403,
+"not": ""
+},
+{
+"sinyal_id": "a1d0038ffd45",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1461,
+"not": ""
+},
+{
+"sinyal_id": "e0d0f4adcf32",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1152,
+"not": ""
+},
+{
+"sinyal_id": "5af56544f134",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3791,
+"not": ""
+},
+{
+"sinyal_id": "4ce08dd49253",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2374,
+"not": ""
+},
+{
+"sinyal_id": "d85bb7fdd240",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3953,
+"not": ""
+},
+{
+"sinyal_id": "a38f5aa99220",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3994,
+"not": ""
+},
+{
+"sinyal_id": "f231d6498ba6",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1539,
+"not": ""
+},
+{
+"sinyal_id": "d35ade6faf51",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1589,
+"not": ""
+},
+{
+"sinyal_id": "4d38ec0f5c5c",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1906,
+"not": ""
+},
+{
+"sinyal_id": "912b6868c6ce",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2888,
+"not": ""
+},
+{
+"sinyal_id": "3f57a19b2646",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 4552,
+"not": ""
+},
+{
+"sinyal_id": "702f47aeb576",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1641,
+"not": ""
+},
+{
+"sinyal_id": "741c08d822bc",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1247,
+"not": ""
+},
+{
+"sinyal_id": "217e8b85e4de",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1543,
+"not": ""
+},
+{
+"sinyal_id": "49e4dacfef4f",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 896,
+"not": ""
+},
+{
+"sinyal_id": "247dfc265478",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1808,
+"not": ""
+},
+{
+"sinyal_id": "b8558dcdcf43",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1716,
+"not": ""
+},
+{
+"sinyal_id": "55a1c06c40ea",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 4861,
+"not": ""
+},
+{
+"sinyal_id": "137bf73875b0",
+"karar": "girmezdim",
+"nedenler": [
+"trend ters/yatay"
+],
+"sure_ms": 3005,
+"not": ""
+},
+{
+"sinyal_id": "b889a2cf2f41",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2400,
+"not": ""
+},
+{
+"sinyal_id": "9b56f19ffd95",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1318,
+"not": ""
+},
+{
+"sinyal_id": "f2b38590fa86",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2064,
+"not": ""
+},
+{
+"sinyal_id": "f347ed030b14",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3741,
+"not": ""
+},
+{
+"sinyal_id": "f0d5e7b67865",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2898,
+"not": ""
+},
+{
+"sinyal_id": "49fbf1ce60be",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3243,
+"not": ""
+},
+{
+"sinyal_id": "211230a0e7ce",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1491,
+"not": ""
+},
+{
+"sinyal_id": "abca923b68b8",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1195,
+"not": ""
+},
+{
+"sinyal_id": "cc58da6f29f0",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1948,
+"not": ""
+},
+{
+"sinyal_id": "67b113c4e014",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 11354,
+"not": ""
+},
+{
+"sinyal_id": "3f36887e07e6",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1858,
+"not": ""
+},
+{
+"sinyal_id": "4328c3c77bb6",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2890,
+"not": ""
+},
+{
+"sinyal_id": "a0be09a44dcf",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3519,
+"not": ""
+},
+{
+"sinyal_id": "89d7c750242a",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3280,
+"not": ""
+},
+{
+"sinyal_id": "28c28e5ca6bb",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1180,
+"not": ""
+},
+{
+"sinyal_id": "be76c08b0404",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1073,
+"not": ""
+},
+{
+"sinyal_id": "5f82aef0cd0b",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2189,
+"not": ""
+},
+{
+"sinyal_id": "afc62af62227",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1786,
+"not": ""
+},
+{
+"sinyal_id": "738f16c38bc1",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3458,
+"not": ""
+},
+{
+"sinyal_id": "ec1fa5a0f328",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2222,
+"not": ""
+},
+{
+"sinyal_id": "6ac986afed41",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1392,
+"not": ""
+},
+{
+"sinyal_id": "28c22555ac0b",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1536,
+"not": ""
+},
+{
+"sinyal_id": "da4950913b08",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1320,
+"not": ""
+},
+{
+"sinyal_id": "89a5fe4ab00f",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4048,
+"not": ""
+},
+{
+"sinyal_id": "5797baa688b2",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 15470,
+"not": ""
+},
+{
+"sinyal_id": "cf1847710604",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1240,
+"not": ""
+},
+{
+"sinyal_id": "1e130f288c76",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1953,
+"not": ""
+},
+{
+"sinyal_id": "19ac9a7985e1",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1275,
+"not": ""
+},
+{
+"sinyal_id": "0da686cd1e9d",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1142,
+"not": ""
+},
+{
+"sinyal_id": "2f11982950a1",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1383,
+"not": ""
+},
+{
+"sinyal_id": "ce1e0a800611",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1185,
+"not": ""
+},
+{
+"sinyal_id": "f0eb96d959f9",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1431,
+"not": ""
+},
+{
+"sinyal_id": "f0e2f95cbf55",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1676,
+"not": ""
+},
+{
+"sinyal_id": "fb7c20810fa8",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3052,
+"not": ""
+},
+{
+"sinyal_id": "087b51eadd50",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 9233,
+"not": ""
+},
+{
+"sinyal_id": "71e4320a3797",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1136,
+"not": ""
+},
+{
+"sinyal_id": "59e9acbbe271",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1526,
+"not": ""
+},
+{
+"sinyal_id": "ececb582c482",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1197,
+"not": ""
+},
+{
+"sinyal_id": "bbc6ddc2adc8",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4042,
+"not": ""
+},
+{
+"sinyal_id": "b868fbadbebb",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 6428,
+"not": ""
+},
+{
+"sinyal_id": "5270e87605e3",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1828,
+"not": ""
+},
+{
+"sinyal_id": "4b5b95b69209",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1080,
+"not": ""
+},
+{
+"sinyal_id": "c920c164b154",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2412,
+"not": ""
+},
+{
+"sinyal_id": "9fa9e67ea468",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2739,
+"not": ""
+},
+{
+"sinyal_id": "a19eb1aef9b1",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1145,
+"not": ""
+},
+{
+"sinyal_id": "e3581754857e",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1498,
+"not": ""
+},
+{
+"sinyal_id": "67e550695f56",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1012,
+"not": ""
+},
+{
+"sinyal_id": "d1796b28fa3c",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2809,
+"not": ""
+},
+{
+"sinyal_id": "ac401789512f",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 5178,
+"not": ""
+},
+{
+"sinyal_id": "16032c6ede46",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1767,
+"not": ""
+},
+{
+"sinyal_id": "9078020905af",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1174,
+"not": ""
+},
+{
+"sinyal_id": "172d4a9d4a9f",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1809,
+"not": ""
+},
+{
+"sinyal_id": "a6cae8341e2d",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1711,
+"not": ""
+},
+{
+"sinyal_id": "52ab6472d619",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1155,
+"not": ""
+},
+{
+"sinyal_id": "5fb3f355831f",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 4462,
+"not": ""
+},
+{
+"sinyal_id": "558a8bcc7f09",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1307,
+"not": ""
+},
+{
+"sinyal_id": "592257ebb5b0",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1702,
+"not": ""
+},
+{
+"sinyal_id": "929345f2a225",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1581,
+"not": ""
+},
+{
+"sinyal_id": "bda0b1f5a5fd",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1128,
+"not": ""
+},
+{
+"sinyal_id": "1bfb389e3423",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1146,
+"not": ""
+},
+{
+"sinyal_id": "b27f9ac24a22",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 5008,
+"not": ""
+},
+{
+"sinyal_id": "8478c103ef3d",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1337,
+"not": ""
+},
+{
+"sinyal_id": "afcafad3930c",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 4249,
+"not": ""
+},
+{
+"sinyal_id": "2aede109c331",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1869,
+"not": ""
+},
+{
+"sinyal_id": "1faca15441a9",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1082,
+"not": ""
+},
+{
+"sinyal_id": "c786b2b692b3",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1243,
+"not": ""
+},
+{
+"sinyal_id": "6fede68f87bf",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1197,
+"not": ""
+},
+{
+"sinyal_id": "4c2a7265e34c",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 886,
+"not": ""
+},
+{
+"sinyal_id": "7217e54969c5",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1179,
+"not": ""
+},
+{
+"sinyal_id": "8ceadf440d1a",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1047,
+"not": ""
+},
+{
+"sinyal_id": "5199aa1a5d29",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2710,
+"not": ""
+},
+{
+"sinyal_id": "5d49e1c7ef2b",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1755,
+"not": ""
+},
+{
+"sinyal_id": "c05f71edcb3b",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1695,
+"not": ""
+},
+{
+"sinyal_id": "ff247ee298e4",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1081,
+"not": ""
+},
+{
+"sinyal_id": "23f1ad7a6740",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1438,
+"not": ""
+},
+{
+"sinyal_id": "799efe7641e7",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2537,
+"not": ""
+},
+{
+"sinyal_id": "e30f4007ccfa",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3487,
+"not": ""
+},
+{
+"sinyal_id": "9090f69f0899",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3881,
+"not": ""
+},
+{
+"sinyal_id": "e0c255db8e22",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 4055,
+"not": ""
+},
+{
+"sinyal_id": "4a7c4ede7d78",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1974,
+"not": ""
+},
+{
+"sinyal_id": "4bad1cd3df43",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2723,
+"not": ""
+},
+{
+"sinyal_id": "c955cd8a338d",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1118,
+"not": ""
+},
+{
+"sinyal_id": "9ac6f097663a",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2336,
+"not": ""
+},
+{
+"sinyal_id": "3df2115c5e99",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1335,
+"not": ""
+},
+{
+"sinyal_id": "d0c51a6dd016",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1958,
+"not": ""
+},
+{
+"sinyal_id": "a7239dcefdf7",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4353,
+"not": ""
+},
+{
+"sinyal_id": "bb6f5863685d",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1251,
+"not": ""
+},
+{
+"sinyal_id": "19fdd8d92cd4",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1830,
+"not": ""
+},
+{
+"sinyal_id": "70f2b1540073",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1095,
+"not": ""
+},
+{
+"sinyal_id": "6bb566f7421b",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1266,
+"not": ""
+},
+{
+"sinyal_id": "34bb0e027189",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 931,
+"not": ""
+},
+{
+"sinyal_id": "8da54fbfb2b0",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2806,
+"not": ""
+},
+{
+"sinyal_id": "aa8d834e033f",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2344,
+"not": ""
+},
+{
+"sinyal_id": "a20de66354e1",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1173,
+"not": ""
+},
+{
+"sinyal_id": "1215f1bc34a6",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1191,
+"not": ""
+},
+{
+"sinyal_id": "4bbafb859b47",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1192,
+"not": ""
+},
+{
+"sinyal_id": "2580fffd682f",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1117,
+"not": ""
+},
+{
+"sinyal_id": "edc11c0d2645",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3267,
+"not": ""
+},
+{
+"sinyal_id": "561006ef42e6",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2684,
+"not": ""
+},
+{
+"sinyal_id": "7bc293541f3a",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 3072,
+"not": ""
+},
+{
+"sinyal_id": "3357cc7f40c3",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1019,
+"not": ""
+},
+{
+"sinyal_id": "b76899b56caf",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2192,
+"not": ""
+},
+{
+"sinyal_id": "c41f463e48c5",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1964,
+"not": ""
+},
+{
+"sinyal_id": "26dd49e0c1f2",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2925,
+"not": ""
+},
+{
+"sinyal_id": "d55364f870d6",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2448,
+"not": ""
+},
+{
+"sinyal_id": "cbb9b25cd7c4",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 3540,
+"not": ""
+},
+{
+"sinyal_id": "8e2f8e250082",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4319,
+"not": ""
+},
+{
+"sinyal_id": "23cacb08d14c",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1888,
+"not": ""
+},
+{
+"sinyal_id": "149ec3b4d476",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 2286,
+"not": ""
+},
+{
+"sinyal_id": "b0214efc1f4d",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1347,
+"not": ""
+},
+{
+"sinyal_id": "100b10469195",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 4553,
+"not": ""
+},
+{
+"sinyal_id": "667996184d63",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1610,
+"not": ""
+},
+{
+"sinyal_id": "d4c50ef1867a",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 1362,
+"not": ""
+},
+{
+"sinyal_id": "4e39d19b2667",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1162,
+"not": ""
+},
+{
+"sinyal_id": "541893026b0b",
+"karar": "girerdim",
+"nedenler": [],
+"sure_ms": 1179,
+"not": ""
+},
+{
+"sinyal_id": "e3be8aa37c10",
+"karar": "girmezdim",
+"nedenler": [],
+"sure_ms": 2488,
+"not": ""
+}
+],
+"aciklama": "Kullanicinin sohbete yapistirdigi etiketler.json; ts alanlari kisaltildi (ilk 07:35:26, son 07:53:08)"
+}

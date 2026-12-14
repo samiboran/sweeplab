@@ -56,8 +56,82 @@ Kâr ayrıştırması sütunları işlem başına ortalama R katkısıdır ve to
 ## 5. Etiket analizi
 
 <!-- ETIKET_BASLA -->
-_Etiket JSON'u henüz yok. Gelince: `python3 etiket_analiz.py /yol/etiketler.json`._
+Etiket dosyası: `etiketler.json`; 300 etiket, 300 tanesi cevap anahtarıyla eşleşti. Hedef 300. Sonuç ölçüsü: S1 stop, 3R hedef, net R (%0.10).
+
+> Not: "girerdim" kararları **kör** verildi (grafik dolum mumundan önce kesik, coin/tarih/sonuç gizli). Yine de bu analizdeki her p-değeri ek bir testtir; rapor2'deki toplam test sayısına eklenmeli.
+
+### 1. Örtüşme: kodun sinyallerinin kaçına "girerdim"
+
+| grup | n | girerdim % |
+|---|---|---|
+| tümü | 300 | 46.7 |
+| trend filtreli | 77 | 45.5 |
+| filtresiz (geçmeyen) | 223 | 47.1 |
+
+Trend filtresi ile "girerdim" ilişkisi: Fisher exact p = 0.8947
+
+### 2. Girerdim vs Girmezdim (sonuç farkı)
+
+| grup | n | kazanma % (S1) | net R S1 | net R S0 / S2 |
+|---|---|---|---|---|
+| girerdim | 140 | 20.7 | -0.028 | 0.026 / -0.056 |
+| girmezdim | 160 | 20.0 | -0.011 | -0.201 / -0.088 |
+
+Fark (girerdim − girmezdim): net R -0.017 (permütasyon p = 0.9316), kazanma +0.7 puan (p = 0.8897); 10,000 karıştırma.
+- trend filtreli: n=77, girerdim 35, fark net R -0.116 (p = 0.7617)
+- filtresiz: n=223, girerdim 105, fark net R +0.021 (p = 0.9308)
+
+**İstatistiksel güç** (α=0.05 iki yönlü, güç %80, mevcut n=140/160): yakalanabilecek en küçük fark ≈ **0.53 R** net R'de (işlem başı sd 1.63R) ve **13.0 puan** kazanma oranında. Bundan küçük gerçek farklar bu örneklemle görünmez.
+
+### 3. "Girmezdim" nedenleri
+
+Her neden için o nedenin işaretlendiği işlemlerin sonucu (bir işlem birden çok nedene girebilir). Karşılaştırma: aynı nedenin işaretlenmediği TÜM işlemler.
+
+| neden | n | kazanma % | net R | diğerleri net R | fark | p (perm.) |
+|---|---|---|---|---|---|---|
+| düşüş zayıf | 0 | | | | | |
+| iğneler dağınık | 12 | 16.7 | -0.245 | -0.009 | -0.236 | 0.6348 |
+| trend ters/yatay | 17 | 17.6 | -0.071 | -0.016 | -0.055 | 0.8954 |
+| sıkışık/konsolidasyon | 7 | 57.1 | 1.674 | -0.059 | +1.733 | 0.0056 |
+| tepki fazla derin | 0 | | | | | |
+| tepki yetersiz | 10 | 20.0 | -0.221 | -0.012 | -0.209 | 0.6938 |
+| stop çok yakın | 0 | | | | | |
+| diğer | 0 | | | | | |
+
+### 4. Gözüm kuralla aynı şeyi mi görüyor? ("trend ters/yatay" ↔ trend filtresi)
+
+```
+filtre: trend short    False  True 
+göz: trend ters/yatay              
+False                    209     74
+True                      14      3
+```
+Uyum (göz "ters/yatay" ⇔ filtre geçmedi): %29.3, Cohen κ = 0.01, Fisher p = 0.5739
+
+### 5. Holdout: nedenlerden kural türetme
+
+Etiketler seed `2027` ile rastgele ikiye bölündü (A=150, B=150). Kural **yalnızca A'da** türetildi: A'da en az 5 kez işaretlenen ve ortalama net R'si A ortalamasının (0.117) altında kalan nedenler → bu nedenlerden biri varsa işlemi atla. Türetilen nedenler: **trend ters/yatay, tepki yetersiz**.
+
+| yarı | kural | n tutulan | net R tutulan | n atılan | net R atılan | fark | p (perm.) |
+|---|---|---|---|---|---|---|---|
+| A (türetme) | türetilen nedenler | 134 | 0.174 | 16 | -0.364 | +0.538 | 0.2402 |
+| A (türetme) | sadece girerdim | 63 | 0.330 | 87 | -0.037 | +0.367 | 0.1858 |
+| B (test) | türetilen nedenler | 140 | -0.190 | 10 | 0.347 | -0.537 | 0.2505 |
+| B (test) | sadece girerdim | 77 | -0.320 | 73 | 0.020 | -0.341 | 0.1872 |
+
+Geçerli sayılacak olan **B (test)** satırlarıdır; A satırları türetildiği veride ölçüldüğü için iyimserdir.
+
 <!-- ETIKET_BITIR -->
+
+### 5b. Etiket analizi: düz Türkçe özet ve notlar (etiketler 2026-12-14'te geldi)
+
+- **Gözün seçtiği işlemler, seçmediklerinden iyi değil.** "Girerdim" 140 işlem: net −0.028R, kazanma %20.7. "Girmezdim" 160 işlem: net −0.011R, kazanma %20.0. Fark −0.017R, p 0.93. Örneklem ancak ≈0.53R'lik bir farkı yakalayabilir; daha küçük bir gerçek fark görünmez.
+- **Göz ile trend filtresi aynı şeye bakmıyor.** Cohen κ 0.01. "Girerdim" oranı filtreden geçen sinyallerde %45.5, geçmeyenlerde %47.1.
+- **Nedenler.** "Sıkışık/konsolidasyon" diye elenen 7 işlem aslında iyi sonuçlandı: 4'ü hedefe ulaştı, net +1.67R, p 0.006. Ters yönde, n çok küçük ve Bonferroni eşiğinden (≈0.0001) çok uzak, bu yüzden bulgu değil. Diğer nedenlerde fark yok.
+- **Holdout.** A yarısından türetilen kural ("trend ters/yatay" ya da "tepki yetersiz" varsa atla) B yarısında tersine döndü: −0.54R, p 0.25. "Sadece girerdim" de B'de kötü: −0.34R, p 0.19. Nedenlerden kural çıkmıyor.
+- **Etiketleme süreci (betimsel, test değil).** 300 etiket yaklaşık 18 dakikada verildi; ortanca süre ilk 100'de 4.0 sn, sonra 2.0 sn ve 1.7 sn. Neden işaretleme oranı ilk 100'de %36, sonraki 200'de neredeyse %0. Bu yüzden nedenler bölümü fiilen ilk ~100 etikete dayanıyor. Hızlı (<2 sn) ve yavaş kararlar arasında anlamlı bir örüntü görmedim.
+- **Test sayısı.** Bu bölümde 14 p-değeri var: örtüşme Fisher 1, ana fark 2, filtreli/filtresiz 2, neden 4, göz–kural Fisher 1, holdout 4. Kümülatif sayaç 437 → **451**, Bonferroni p < 0.000111. Hiçbiri eşiği geçmiyor.
+- Etiket dosyası `etiket/etiketler.json` adıyla commit'lendi; `ts` alanları kısaltıldı, `sure_ms` korundu. Birleşik dosya `etiket/etiket_birlesik.csv` sonuçları içeriyor (artık kör değil).
 
 ## 6. Sonraki testler (çalıştırılmadı)
 
@@ -83,4 +157,4 @@ _Etiket JSON'u henüz yok. Gelince: `python3 etiket_analiz.py /yol/etiketler.jso
 **Hâlâ "sonraki test, yeni veri" mi? Evet.**
 - Toplam test sayısı 84 (Bonferroni p < 0.00060). Fib A'nın en iyi satırı bile (p 0.006) bu eşiğin çok uzağında.
 - Trend filtresi tabloya bir şey eklemedi.
-- Kör etiket sonuçları geldiğinde (bölüm 5) gözünün seçtikleri daha iyi mi, ona bakılacak. Kurala dönüştürülecek her şey de holdout yarısında ve sonra yeni veride test edilecek.
+- Kör etiket sonuçları geldi (bölüm 5b): gözün seçtikleri daha iyi değil (fark −0.017R, p 0.93), nedenlerden türetilen kural holdout yarısında tersine döndü. Kurala dönüştürülecek bir şey çıkmadı.
