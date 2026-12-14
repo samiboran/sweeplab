@@ -1,0 +1,48 @@
+# Zayıf coin short, Test B (pre-registration backtest/zayif-coin-onkayit.md, commit c7aa841).
+# Every day: runs the FROZEN code commit below on fresh data.binance.vision data (record only, no real trades)
+# and commits the append-only signal log + recomputed results to the branch `zayif-b-kayit`.
+# The code commit is pinned so the job cannot pick up later edits; evaluation not before 2027-03-15.
+name: zayif-b
+on:
+  schedule:
+    - cron: "23 10 * * *"   # data.binance.vision publishes a day's files ~1-2 days later; once a day is enough
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: zayif-b
+  cancel-in-progress: false
+env:
+  KOD_COMMIT: 8a0f08ecff25a9422e7344fdd514462a9c815b71
+jobs:
+  kayit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.KOD_COMMIT }}
+          path: kod
+      - uses: actions/checkout@v4
+        with:
+          ref: zayif-b-kayit
+          path: kayit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q pandas==3.0.5 numpy==2.5.3 scipy==1.18.1
+      - uses: actions/cache@v4
+        with:
+          path: veri
+          key: zayif-b-veri-${{ github.run_id }}
+          restore-keys: zayif-b-veri-
+      - name: Test B kayıt
+        run: python3 kod/backtest/zayif_b.py --veri veri --cikti kayit/zayif
+      - name: Commit
+        working-directory: kayit
+        run: |
+          git config user.name "zayif-b-bot"
+          git config user.email "zayif-b-bot@users.noreply.github.com"
+          git add zayif/
+          git commit -q -m "Test B kayıt $(date -u +%FT%TZ) (kod ${KOD_COMMIT:0:7})" || echo "değişiklik yok"
+          for i in 1 2 3; do git pull --rebase -q origin zayif-b-kayit && git push -q origin HEAD:zayif-b-kayit && break; sleep 5; done
