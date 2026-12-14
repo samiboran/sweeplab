@@ -153,13 +153,76 @@ Uyarı: K1 ve K2 rastgele anların da üçte birinde sağlanıyor. Yani bunlar E
 - `vaka/LIT_1h.png`, `vaka/BTC_1h.png`: tüm dönem, EMA20/50/200. Long ▲ yeşil, short ▼ kırmızı, ok girişten çıkışa; Oslo Bot kare ve kesik ok.
 - `vaka/islem_<no>.png`: her işlem için 15m yakın plan, girişten 48 mum önce ile çıkıştan 24 mum sonrası arası. Kırmızı/yeşil dikey çizgi son dokunuş girişi, gri kesik çizgi en erken olası giriş (pencerenin içindeyse).
 
-## Gerçek saatlerle (Görev 10 / adım 0): BEKLİYOR
+## Gerçek saatlerle (Görev 10 / adım 0)
 
-- `efe_islemler_okx.csv` (OKX kaynaklı 50 işlem, gerçek açılış/kapanış saatleri ve kaldıraç) bu oturuma ulaşmadı. Ek dosya klasörleri boş, diskte bu adla dosya yok.
-- Bu yüzden bağlam analizi gerçek açılış saatleriyle yeniden çalıştırılamadı. Yukarıdaki "son dokunuş / ilk dokunuş" sınırları geçerliliğini koruyor. Dosya gelince `gorev9.py` giriş zamanını tahmin etmek yerine dosyadan okuyacak şekilde genişletilecek. Lighter işlemleri ayrı tutulacak.
-- **BTC long (69.662, "2026-11-12'de açıldı", 23 gün, kısmi kapanış):** Fiyat verisinden şunlar hesaplanabildi (Binance BTCUSDT perp, 5m):
-  - **Tarih uyuşmuyor.** 12 Kasım'da BTC 71.082–74.192 aralığında; 69.662'ye ilk kez **13 Kasım 03:15 UTC**'de değiyor. Açılış saati muhtemelen emrin verildiği an ya da başka bir saat dilimi. Gerçek saat dosyadan doğrulanacak.
-  - **En kötü gerçekleşmemiş zarar** (13 Kas 03:15 – 5 Ara 10:33 UTC, kapanış kaydına kadar): en düşük **41.689,5** (4 Ara 23:05 UTC). Fiyat **−%40,2**; 5x kaldıraçla pozisyon marjının **−%201**'i. Marj ≈ 5.217 $, pozisyon ≈ 26.086 $; zarar ≈ **−10.475 $**, yani başlangıç sermayesi 30.000 $'ın **≈ %35**'i.
-  - **Marj tipi.** 5x **izole** marjla pozisyon −%20'de (≈ 55.730) tasfiye olurdu. Bu seviye ilk kez **21 Kasım 04:05 UTC**'de görüldü. Pozisyonun 5 Aralık'a kadar yaşaması, çapraz marj (tüm hesap teminat) kullanıldığını gösteriyor. Bu durumda gerçek risk, hesabın yaklaşık üçte biri.
-  - Kayıttaki 64.344 çıkış fiyatı, 5 Aralık'taki fiyatla (≈ 41–45k) uyuşmuyor. Kısmi kapanış daha önce (64.344'ün görüldüğü 18–23 Kasım) yapılmış olmalı. 5 Aralık, kartın son güncelleme tarihi olabilir.
-- Taslak kurallar bu görevde değişmedi (Görev 10'daki K1/K2 dondurulmuş).
+**Kaynak.**
+- Ekteki `efe_islemler_okx.csv` bu oturuma ulaşmadı (ek klasörü boş).
+- Aynı veri, herkese açık sayfanın kendi veri adresinden (`/api/efe-yolda/okx`) alındı. Okuma, `efe-b` görevinin GitHub Actions'taki ilk çalıştırmasında yapıldı (2026-12-14 14:18 UTC, tek istek). Ham yanıt `vaka/okx/efe_api_2026-12-14.json` ve `efe-kayit` dalında.
+- `history` alanında 50 kapanmış işlem var: 44 manuel + 6 bot. Her `id` = `hesap:posId:açılış ms:kapanış ms` (UTC), kaldıraç ve `partial` alanlarıyla. Tablo: `vaka/okx/efe_islemler_okx.csv`.
+- **Lighter işlemleri** (7 kayıt, sitede elle girilmiş, `source: manual`): açılış saati yok, ayrı tutuldu. Sitedeki kapanış saatleri UTC+3 varsayımıyla kaydedilmiş. Fiyat verisi ise (yukarıdaki netleştirme) bu saatlerin UTC olduğunu gösteriyordu; o tespit geçerli.
+- OKX işlemlerinin kapanış saatleri, yukarıdaki UTC+3 tespitiyle birebir aynı.
+- Kod: `gorev9_okx.py`. Çıktılar `vaka/okx/` altında (`okx_baglam.csv`, `okx_rastgele_karsilastirma.csv`, `okx_taslak_kurallar.csv`).
+
+**En önemli düzeltme: Efe kademeli giriyor (ortalama maliyet).**
+- `avgPx` pozisyonun ortalama fiyatı. Açılış anındaki piyasa fiyatıyla karşılaştırınca fark büyük:
+  - LIT short'larının 12/15'inde ortalama, açılış fiyatının %0,5'ten fazla üstünde (ortanca +%1,3; 20 Ekim short'unda +%13,6: piyasa 3,21'de açıldı, ortalama 3,64).
+  - LIT long'larının 4/6'sında ortalama altta (−%0,6 ortanca, en fazla −%3,0).
+  - BTC long'larında −%5,1 ve −%5,4.
+- Yani Efe ilk girişten sonra fiyat aleyhine gittikçe **ekliyor**.
+- Görev 9'daki "kademeli giriş yok" sonucu yanlıştı. "Son dokunuş" yöntemi tek bir giriş fiyatı varsaydığı için bunu göremiyordu.
+
+**LIT, gerçek açılış saatleriyle** (bağlam açılış anındaki piyasa fiyatıyla; MAE/MFE ortalama fiyata göre, açılıştan kapanışa 5m mumlarla):
+
+| | short (15) | long (6) |
+|---|---|---|
+| tutma süresi (ortanca) | 8,2 sa | 1,7 sa |
+| fiyat hareketi (ortanca) | %2,2 | %2,2 |
+| MAE (ortanca) | %1,8 (marjın %6'sı) | %1,4 (marjın %5'i) |
+| en kötü MAE | %9,4 (20 Eki, 3x: marjın %28'i) | %3,1 (21 Kas, 10x: marjın %30'u) |
+| alınan / MFE | 0,77 | 0,65 |
+
+**Rastgele anlara göre** (aynı 1000 rastgele an, AUC):
+
+- **Short'lar:**
+  - fiyat 1h EMA50 üstünde %93 (rastgele %36), 4h EMA50 üstünde %67 (%25);
+  - 96 mumluk aralıkta 0,72 (0,33; AUC 0,82);
+  - RSI 1h 58 (47; AUC 0,75);
+  - son 4 saat +%1,8 (AUC 0,73).
+  - Görev 9'daki tablo gerçek saatlerle de doğrulandı: **düşüş trendindeki tepkiye short**.
+- **Long'lar, öncekinden daha net:**
+  - 1h EMA50'nin 3,5 ATR altında (AUC 0,08);
+  - 24 mumluk aralığın dibinde (−0,03; AUC 0,07);
+  - RSI 15m 30 (AUC 0,07);
+  - son 4 saat −%4,2, son 24 saat −%7,9;
+  - hacim 2,0x (AUC 0,79).
+  - **Sert düşüşte, hacimli dipte long.**
+
+**Taslak kurallar (rapor9 §5), gerçek saatlerle:** taslak K1 LIT short'larının 11/15'ini, taslak K2 LIT long'larının **6/6**'sını içeriyor. BTC'de taslak K2 0/3.
+
+**Görev 10'un dondurulmuş K1/K2'si Efe'nin LIT girişlerinde** (betimsel; LIT test dışı):
+
+| kural | aynı yönde sinyal, açılıştan önceki 3 saatte | 24 saatte |
+|---|---|---|
+| K1 (short) | 1/15 | 4/15 |
+| K2 (long) | **4/6** | 5/6 |
+
+K2, Efe'nin LIT long zamanlamasını yakalıyor. K1 ise short'larının çoğunu kaçırıyor: Efe'nin short'ları çoğunlukla 24 saatte +%3 şartını sağlamayan, daha küçük tepkilerde.
+
+**BTC long (69.662, 5x, kısmi kapanış).**
+- Gerçek açılış **2026-11-12 09:12 UTC**. O anda piyasa 73.420'de. 69.662 bir ortalama: düşüşte eklenmiş.
+- Kapanış kaydı 2026-12-05 10:33 UTC, ortalama kapanış 64.344. O anda piyasa ≈ 43–44k, yani kısmi kapanışların çoğu daha önce yapılmış; 64.344 bunların ortalaması.
+- **En kötü gerçekleşmemiş zarar** (açılış–kapanış arası en düşük 41.689,5; 4 Ara 23:05 UTC): ortalamaya göre fiyat **−%40,2**; 5x ile marjın **−%201**'i.
+  - Tüm 37,45 kontrat (0,3745 BTC, ≈ 26.090 $) o anda açıksa zarar ≈ **−10.480 $**. Bu, manuel hesabın 30.000 $'lık başlangıcının **≈ %35**'i (toplam 40.000 $ başlangıcın %26'sı).
+  - Pozisyonun ne kadarının o anda açık olduğu kayıtta yok, bu yüzden bu bir üst sınır.
+- 5x izole marjla bu pozisyon −%20'de (≈ 55.730) tasfiye olurdu; o seviye ilk kez 21 Kasım 04:05 UTC'de görüldü. Pozisyonun 5 Aralık'a kadar yaşaması **çapraz marj** gösteriyor.
+- Hâlâ açık ikinci bir BTC long var: ortalama 55.460, 5x, 8,57 kontrat; okuma anında −739 $.
+
+**Oslo Bot (6 işlem; listede olmayan 19 Ekim short'u dahil):**
+- 40x kaldıraç, açılışta piyasa fiyatından sapma yok (±%0,03). Bot ekleme yapmıyor.
+- Tutma 0,1–74 saat, MAE marjın %8–117'si. Yüksek kaldıraçlı, stop'u uzak ya da hiç olmayan bir bot.
+
+**Değişen sonuçlar:**
+- (1) Kademeli giriş var. Bu, Görev 9 §2 ve K4'ü düzeltiyor.
+- (2) Tutma süreleri "son dokunuş" alt sınırından uzun (LIT short ortanca 8 sa).
+- (3) Long'ların "sert düşüşte dip" profili daha belirgin.
+- Görev 10'un dondurulmuş K1/K2'si değişmedi. **Ortalama maliyetle ekleme**, sonraki test listesine yeni bir aday olarak yazıldı (rapor10 §6).

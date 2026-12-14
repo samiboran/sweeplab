@@ -120,7 +120,10 @@ Tam tablolar: `efe/kirilimlar_K1.csv`, `efe/kirilimlar_K2.csv`.
   2. Efe'nin girişlerinin kaçı aynı saatte bir K1/K2 sinyaliyle örtüşüyor.
   3. Efe'nin taze dönem getirisi ve max DD'si.
 
-<!-- CANLI_ILK_CALISMA -->
+**İlk çalıştırma (elle tetiklendi, 2026-12-14 14:18 UTC, başarılı; `efe-kayit` commit `04476f2`):**
+- Veri: 908 sembol, 2026-12-14 00:00'a kadar. Canlı dönem henüz başlamadığı için sinyal satırı yok.
+- Efe adresi: GitHub Actions'tan **erişilebilir** (HTTP 200). Yanıtta 50 kapanmış işlem, 1 açık pozisyon ve hesap özetleri var (toplam 48.931 $, başlangıç 40.000 $, +%22,3; manuel 38.568 $, bot 10.363 $). Bunlar `efe_kayit.csv`'ye 106 satır olarak yazıldı.
+- Bu okuma, adım 0'ın (gerçek saatler) kaynağı oldu: rapor9 "gerçek saatlerle" bölümü.
 
 ## 6. Sonraki test listesi (çalıştırılmadı)
 
@@ -129,3 +132,4 @@ Tam tablolar: `efe/kirilimlar_K1.csv`, `efe/kirilimlar_K2.csv`.
 3. **Piyasa geneli filtre:** BTC'nin ya da evrenin ortanca coininin son 24 saatlik getirisi +%3'ün altındayken K1.
 4. **Maker emirle K1 −%3 varyantı:** Brüt +%0,084; gidiş-dönüş maliyet %0,04 civarına inerse yeniden ölçülmeli.
 5. **Risk boyutlandırma:** Aynı anda açık işlem sayısına göre bölünmüş risk (ör. günlük toplam %2). İşlem başına %1 riskin çöküşünü önleyen bir kural, ancak yeni veride.
+6. **Efe'nin gerçek yöntemi (rapor9 "gerçek saatlerle"): ortalama maliyetle ekleme.** K1/K2 tipi girişte ilk pozisyon, aleyhe %1–3 harekette ekleme, ortalamaya göre küçük hedef, stop yok ya da çok uzak. Bu profil büyük ama seyrek zararlar üretir (BTC long: marjın −%201'i). Kuyruk riski ölçülerek, yeni veride.
