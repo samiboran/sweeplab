@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="robots" content="noindex">
+<title>Kör etiketleme</title>
+<style>
+  :root { --bg:#0f1216; --panel:#171b21; --line:#2a3039; --fg:#e6e9ee; --mut:#8b94a3; --up:#3fb68b; --dn:#e5534b; --acc:#4c8dff; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.35 -apple-system,system-ui,Segoe UI,Roboto,sans-serif; }
+  header { display:flex; align-items:center; justify-content:space-between; padding:8px 12px; gap:8px; }
+  header .cnt { font-weight:600; }
+  header button { background:var(--panel); color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:14px; }
+  .bar { height:4px; background:var(--line); } .bar > div { height:100%; background:var(--acc); width:0; }
+  .charts { padding:6px 8px 0; }
+  canvas { width:100%; display:block; background:var(--panel); border-radius:8px; }
+  #c1 { height:47vh; } #c4 { height:15vh; margin-top:6px; }
+  .legend { color:var(--mut); font-size:12px; padding:4px 10px; display:flex; flex-wrap:wrap; gap:10px; }
+  .legend i { display:inline-block; width:14px; height:3px; vertical-align:middle; margin-right:4px; }
+  .actions { position:sticky; bottom:0; background:var(--bg); padding:8px 8px calc(8px + env(safe-area-inset-bottom)); }
+  .big { display:flex; gap:8px; }
+  .big button { flex:1; min-height:64px; font-size:20px; font-weight:700; border:0; border-radius:12px; color:#fff; }
+  #yes { background:var(--up); } #no { background:var(--dn); }
+  #why { display:none; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:4px 0 8px; }
+  .chip { padding:12px 12px; border-radius:22px; border:1px solid var(--line); background:var(--panel); color:var(--fg); font-size:15px; }
+  .chip.on { background:#3a2424; border-color:var(--dn); }
+  textarea { width:100%; min-height:44px; background:var(--panel); color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:8px; font-size:15px; }
+  .row { display:flex; gap:8px; margin-top:8px; }
+  .row button { flex:1; min-height:52px; font-size:17px; border-radius:10px; border:1px solid var(--line); background:var(--panel); color:var(--fg); }
+  .row button.primary { background:var(--dn); border:0; color:#fff; font-weight:700; }
+  #done { display:none; padding:24px 16px; text-align:center; }
+  #done button { min-height:56px; padding:0 20px; font-size:18px; margin:6px; border-radius:10px; border:0; background:var(--acc); color:#fff; }
+  .muted { color:var(--mut); font-size:13px; }
+  .prev { color:var(--mut); font-size:13px; padding:0 12px; min-height:18px; }
+</style>
+</head>
+<body>
+<header>
+  <button id="back">← Geri</button>
+  <span class="cnt" id="cnt">0 / 0</span>
+  <button id="exp">Dışa aktar</button>
+</header>
+<div class="bar"><div id="prog"></div></div>
+<div id="main">
+  <div class="charts">
+    <canvas id="c1"></canvas>
+    <div class="legend">
+      <span><i style="background:#f0a33a"></i>EMA50</span><span><i style="background:#b678ff"></i>EMA200</span>
+      <span><i style="background:#4c8dff"></i>giriş (0.5 limit)</span><span><i style="background:#e5534b"></i>stop</span>
+      <span><i style="background:#3fb68b"></i>hedef</span><span><i style="background:#666"></i>fib</span>
+    </div>
+    <canvas id="c4"></canvas>
+    <div class="legend"><span>4h bağlam (giriş anında kapanmış son mumlar)</span></div>
+  </div>
+  <div class="prev" id="prevans"></div>
+  <div class="actions">
+    <div class="big" id="ask">
+      <button id="yes">Girerdim</button>
+      <button id="no">Girmezdim</button>
+    </div>
+    <div id="why">
+      <div class="muted">Neden? (birden çok seçilebilir)</div>
+      <div class="chips" id="chips"></div>
+      <textarea id="note" placeholder="kısa not (isteğe bağlı)"></textarea>
+      <div class="row"><button id="cancel">Vazgeç</button><button class="primary" id="save">Kaydet ve geç</button></div>
+    </div>
+  </div>
+</div>
+<div id="done">
+  <h2>Bitti 🎉</h2>
+  <p>Tüm grafikler etiketlendi. JSON'u dışa aktarıp gönder.</p>
+  <button id="exp2">Dışa aktar (indir)</button><button id="copy">Panoya kopyala</button>
+  <p class="muted">"← Geri" ile önceki kararları düzeltebilirsin.</p>
+</div>
+<script>
+const DATA = __DATA__;
+const REASONS = ["düşüş zayıf","iğneler dağınık","trend ters/yatay","sıkışık/konsolidasyon","tepki fazla derin","tepki yetersiz","stop çok yakın","diğer"];
+const KEY = "kor_etiket_v1";
+let st = JSON.parse(localStorage.getItem(KEY) || "null") || { ans:{}, pos:0 };
+let shownAt = performance.now(), hiddenMs = 0, hiddenAt = null, sel = new Set();
+
+function save(){ localStorage.setItem(KEY, JSON.stringify(st)); }
+function firstOpen(){ for (let k=0;k<DATA.length;k++) if (!st.ans[DATA[k].id]) return k; return DATA.length; }
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) hiddenAt = performance.now();
+  else if (hiddenAt !== null) { hiddenMs += performance.now() - hiddenAt; hiddenAt = null; }
+});
+
+function fit(cv){ const r = cv.getBoundingClientRect(), d = window.devicePixelRatio||1;
+  cv.width = Math.round(r.width*d); cv.height = Math.round(r.height*d);
+  const ctx = cv.getContext("2d"); ctx.setTransform(d,0,0,d,0,0); return [ctx, r.width, r.height]; }
+
+function draw(cv, o,h,l,c, emas, lines, fib){
+  const [ctx,W,H] = fit(cv); ctx.clearRect(0,0,W,H);
+  const padR = 48, padT = 8, padB = 8, n = c.length, plotW = W - padR - 4;
+  let lo = Infinity, hi = -Infinity;
+  for (let k=0;k<n;k++){ lo=Math.min(lo,l[k]); hi=Math.max(hi,h[k]); }
+  for (const ln of lines) { lo=Math.min(lo,ln.v); hi=Math.max(hi,ln.v); }
+  if (fib) for (const v of Object.values(fib)) { lo=Math.min(lo,v); hi=Math.max(hi,v); }
+  const span = (hi-lo)||1; lo -= span*0.03; hi += span*0.03;
+  const y = v => padT + (hi - v)/(hi-lo)*(H-padT-padB);
+  const step = plotW / Math.max(n, 1), bw = Math.max(1, step*0.65);
+  const x = k => 4 + k*step + step/2;
+  ctx.font = "11px system-ui"; ctx.textBaseline = "middle";
+  // grid in % of entry price
+  const gstep = [10,25,50,100,200,250,500,1000,2000][[10,25,50,100,200,250,500,1000,2000].findIndex(s => (hi-lo)/s < 8)] || 5000;
+  ctx.strokeStyle = "#222830"; ctx.fillStyle = "#6c7583";
+  for (let g = Math.ceil(lo/gstep)*gstep; g <= hi; g += gstep){ ctx.beginPath(); ctx.moveTo(0,y(g)); ctx.lineTo(W-padR,y(g)); ctx.stroke();
+    ctx.fillText((g>0?"+":"")+(g/100).toFixed(gstep<100?2:1)+"%", W-padR+4, y(g)); }
+  if (fib) { ctx.setLineDash([3,4]); ctx.strokeStyle = "#555"; ctx.fillStyle = "#777";
+    for (const [k,v] of Object.entries(fib)) { ctx.beginPath(); ctx.moveTo(0,y(v)); ctx.lineTo(W-padR,y(v)); ctx.stroke(); ctx.fillText(k, 2, y(v)-7); }
+    ctx.setLineDash([]); }
+  for (let k=0;k<n;k++){
+    const up = c[k] >= o[k]; ctx.strokeStyle = ctx.fillStyle = up ? "#3fb68b" : "#e5534b";
+    ctx.beginPath(); ctx.moveTo(x(k), y(h[k])); ctx.lineTo(x(k), y(l[k])); ctx.stroke();
+    const t = y(Math.max(o[k],c[k])), b = y(Math.min(o[k],c[k]));
+    ctx.fillRect(x(k)-bw/2, t, bw, Math.max(1, b-t));
+  }
+  for (const e of emas){ ctx.strokeStyle = e.col; ctx.lineWidth = 1.5; ctx.beginPath(); let s=false;
+    for (let k=0;k<n;k++){ const v=e.v[k]; if (v===null||isNaN(v)) { s=false; continue; } if(!s){ctx.moveTo(x(k),y(v)); s=true;} else ctx.lineTo(x(k),y(v)); }
+    ctx.stroke(); ctx.lineWidth = 1; }
+  for (const ln of lines){ ctx.strokeStyle = ln.col; ctx.lineWidth = 1.5; ctx.beginPath();
+    ctx.moveTo(ln.from===undefined?0:x(ln.from), y(ln.v)); ctx.lineTo(W-padR, y(ln.v)); ctx.stroke(); ctx.lineWidth=1;
+    ctx.fillStyle = ln.col; ctx.fillText(ln.t, W-padR-ctx.measureText(ln.t).width-4, y(ln.v)-8); }
+}
+
+function render(){
+  const k = st.pos, N = DATA.length, nAns = Object.keys(st.ans).length;
+  document.getElementById("cnt").textContent = `${Math.min(k+1,N)} / ${N}  ·  ${nAns} etiketli`;
+  document.getElementById("prog").style.width = (100*nAns/N) + "%";
+  if (k >= N) { document.getElementById("main").style.display="none"; document.getElementById("done").style.display="block"; return; }
+  document.getElementById("main").style.display="block"; document.getElementById("done").style.display="none";
+  const d = DATA[k], a = st.ans[d.id];
+  document.getElementById("prevans").textContent = a ? ("önceki kararın: " + a.karar + (a.nedenler.length? " — " + a.nedenler.join(", "):"")) : "";
+  const n = d.c.length;
+  draw(document.getElementById("c1"), d.o,d.h,d.l,d.c,
+       [{v:d.e50,col:"#f0a33a"},{v:d.e200,col:"#b678ff"}],
+       [{v:0,col:"#4c8dff",t:"giriş"},{v:d.stop,col:"#e5534b",t:"stop"},{v:d.tp,col:"#3fb68b",t:"hedef"}], d.fib);
+  draw(document.getElementById("c4"), d.o4,d.h4,d.l4,d.c4, [{v:d.e504,col:"#f0a33a"},{v:d.e2004,col:"#b678ff"}],
+       [{v:0,col:"#4c8dff",t:"giriş"}], null);
+  showAsk(); shownAt = performance.now(); hiddenMs = 0;
+}
+function showAsk(){ document.getElementById("ask").style.display="flex"; document.getElementById("why").style.display="none"; }
+function decide(karar, nedenler, not){
+  const d = DATA[st.pos];
+  const ms = Math.round(performance.now() - shownAt - hiddenMs);
+  st.ans[d.id] = { karar, nedenler, not, sure_ms: ms, ts: new Date().toISOString() };
+  st.pos = st.pos + 1 < DATA.length && st.ans[DATA[st.pos+1].id] ? firstOpen() : st.pos + 1;
+  save(); render(); window.scrollTo(0,0);
+}
+const chips = document.getElementById("chips");
+REASONS.forEach(r => { const b = document.createElement("button"); b.className="chip"; b.textContent=r;
+  b.onclick = () => { sel.has(r)? sel.delete(r) : sel.add(r); b.classList.toggle("on"); }; chips.appendChild(b); });
+document.getElementById("yes").onclick = () => decide("girerdim", [], "");
+document.getElementById("no").onclick = () => { sel = new Set(); chips.querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));
+  document.getElementById("note").value=""; document.getElementById("ask").style.display="none"; document.getElementById("why").style.display="block"; };
+document.getElementById("cancel").onclick = showAsk;
+document.getElementById("save").onclick = () => decide("girmezdim", [...sel], document.getElementById("note").value.trim());
+document.getElementById("back").onclick = () => { if (st.pos > 0) { st.pos -= 1; save(); render(); } };
+function exportJson(){
+  return JSON.stringify({ surum: 1, olusturma: new Date().toISOString(), toplam: DATA.length,
+    etiketler: DATA.filter(d => st.ans[d.id]).map(d => ({ sinyal_id: d.id, ...st.ans[d.id] })) }, null, 1);
+}
+function download(){
+  const blob = new Blob([exportJson()], {type:"application/json"});
+  const f = new File([blob], "etiketler.json", {type:"application/json"});
+  if (navigator.canShare && navigator.canShare({files:[f]})) { navigator.share({files:[f], title:"etiketler.json"}).catch(()=>{}); return; }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "etiketler.json"; a.click();
+}
+document.getElementById("exp").onclick = download; document.getElementById("exp2").onclick = download;
+document.getElementById("copy").onclick = () => navigator.clipboard.writeText(exportJson()).then(()=>alert("Kopyalandı"));
+window.addEventListener("resize", render);
+if (st.pos >= DATA.length || st.ans[DATA[st.pos]?.id]) st.pos = firstOpen();
+render();
+</script>
+</body>
+</html>

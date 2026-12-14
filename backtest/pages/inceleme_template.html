@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fib A (3R) inceleme</title>
+<style>
+  :root { --bg:#0f1216; --panel:#171b21; --line:#2a3039; --fg:#e6e9ee; --mut:#8b94a3; --up:#3fb68b; --dn:#e5534b; --acc:#4c8dff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.4 -apple-system,system-ui,Segoe UI,Roboto,sans-serif; }
+  .warn { background:#3a1d1d; border:2px solid var(--dn); margin:12px; padding:16px; border-radius:10px; }
+  .warn h1 { margin:0 0 8px; font-size:20px; }
+  .warn button { min-height:48px; padding:0 18px; font-size:16px; border:0; border-radius:8px; background:var(--dn); color:#fff; margin-top:8px; }
+  #app { display:none; padding:0 10px 40px; }
+  nav { position:sticky; top:0; background:var(--bg); padding:8px 0; display:flex; gap:8px; flex-wrap:wrap; z-index:2; }
+  nav a { color:var(--fg); background:var(--panel); border:1px solid var(--line); padding:8px 10px; border-radius:8px; text-decoration:none; }
+  h2 { margin:18px 0 6px; } .muted { color:var(--mut); }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; margin:10px 0; padding:8px; }
+  .card h3 { margin:2px 4px 6px; font-size:15px; }
+  canvas { width:100%; height:300px; display:block; }
+  table { border-collapse:collapse; width:100%; font-size:13px; margin-top:6px; }
+  td,th { border-bottom:1px solid var(--line); padding:4px 6px; text-align:right; } th:first-child, td:first-child { text-align:left; }
+  .pos { color:var(--up); } .neg { color:var(--dn); }
+  .tag { font-size:12px; padding:2px 6px; border-radius:6px; background:#222a35; margin-left:6px; }
+</style>
+</head>
+<body>
+<div class="warn" id="warn">
+  <h1>⚠️ Etiketlemeyi bitirmeden açma</h1>
+  Bu sayfa Fib A (3R) işlemlerinin <b>sonuçlarını</b> gösteriyor. Kör etiketlemeyi (etiketle.html) bitirmeden bakarsan
+  gördüğün sonuçlar kararlarını etkiler ve etiket analizi anlamsızlaşır.
+  <br><button id="go">Etiketlemeyi bitirdim, göster</button>
+</div>
+<div id="app">
+  <nav id="nav"></nav>
+  <p class="muted">Net pozitif = S0/S1/S2 (3R hedef) varyantlarından en az birinde net R &gt; 0 (komisyon %0.10, funding dahil).
+  Kaybedenler aynı sayıda rastgele seçildi. Grafik: girişe göre % (mavi dikey çizgi = dolum mumu), stop/hedef çizgileri S1'e ait;
+  ▼ işaretleri her varyantın çıkış mumu (S0 / S1 / S2). Tutma süresi en fazla 10 gün (240 saat), sonra zaman aşımı.</p>
+  <div id="list"></div>
+</div>
+<script>
+const DATA = __DATA__;
+const SEC = { timeout:"1. Zaman aşımıyla kârda kapananlar", hedef:"2. Diğer net pozitifler (hedef)", kayip:"3. Rastgele kaybedenler" };
+const VCOL = { S0:"#f0a33a", S1:"#4c8dff", S2:"#b678ff" };
+function draw(cv, d){
+  const r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio||1; cv.width=r.width*dpr; cv.height=r.height*dpr;
+  const ctx = cv.getContext("2d"); ctx.setTransform(dpr,0,0,dpr,0,0); const W=r.width, H=r.height;
+  const o=[...d.pre.o,...d.post.o], h=[...d.pre.h,...d.post.h], l=[...d.pre.l,...d.post.l], c=[...d.pre.c,...d.post.c];
+  const e50=[...d.pre.e50,...d.post.e50], n=c.length, i0=d.pre.c.length;
+  const s1 = d.vs.find(v=>v.v==="S1") || d.vs[0];
+  let lo=Math.min(...l, s1.stop, s1.tp), hi=Math.max(...h, s1.stop, s1.tp, ...Object.values(d.pre.fib));
+  const sp=(hi-lo)||1; lo-=sp*.04; hi+=sp*.04; const padR=48;
+  const y=v=>6+(hi-v)/(hi-lo)*(H-12), st=(W-padR-4)/n, x=k=>4+k*st+st/2, bw=Math.max(1,st*.65);
+  ctx.font="11px system-ui"; ctx.textBaseline="middle";
+  ctx.setLineDash([3,4]); ctx.strokeStyle="#444"; ctx.fillStyle="#777";
+  for (const [k,v] of Object.entries(d.pre.fib)) { ctx.beginPath(); ctx.moveTo(0,y(v)); ctx.lineTo(W-padR,y(v)); ctx.stroke(); ctx.fillText(k,2,y(v)-7); }
+  ctx.setLineDash([]);
+  ctx.strokeStyle="#4c8dff"; ctx.beginPath(); ctx.moveTo(x(i0),0); ctx.lineTo(x(i0),H); ctx.stroke();
+  for (let k=0;k<n;k++){ const up=c[k]>=o[k]; ctx.strokeStyle=ctx.fillStyle=up?"#3fb68b":"#e5534b";
+    ctx.beginPath(); ctx.moveTo(x(k),y(h[k])); ctx.lineTo(x(k),y(l[k])); ctx.stroke();
+    const t=y(Math.max(o[k],c[k])), b=y(Math.min(o[k],c[k])); ctx.fillRect(x(k)-bw/2,t,bw,Math.max(1,b-t)); }
+  ctx.strokeStyle="#f0a33a"; ctx.beginPath(); let s=false; for (let k=0;k<n;k++){ if(e50[k]===null){s=false;continue;} s?ctx.lineTo(x(k),y(e50[k])):ctx.moveTo(x(k),y(e50[k])); s=true;} ctx.stroke();
+  for (const [v,col,t] of [[0,"#4c8dff","giriş"],[s1.stop,"#e5534b","stop S1"],[s1.tp,"#3fb68b","hedef S1"]]) {
+    ctx.strokeStyle=col; ctx.beginPath(); ctx.moveTo(x(i0),y(v)); ctx.lineTo(W-padR,y(v)); ctx.stroke(); ctx.fillStyle=col; ctx.fillText(t,W-padR+4,y(v)); }
+  d.vs.forEach((v,j)=>{ const k=i0+v.exit; ctx.fillStyle=VCOL[v.v]; ctx.fillText("▼", x(k)-4, Math.max(8, y(h[Math.min(k,n-1)])-10-12*j)); });
+}
+function card(d){
+  const el=document.createElement("div"); el.className="card";
+  const rows=d.vs.map(v=>`<tr><td style="color:${VCOL[v.v]}">${v.v}</td><td>${v.sonuc}</td><td>${v.R.toFixed(2)}</td><td>${v.fund.toFixed(3)}</td>
+    <td>-${v.fee.toFixed(3)}</td><td class="${v.net>0?"pos":"neg"}">${v.net.toFixed(2)}</td><td>${v.hold}</td></tr>`).join("");
+  el.innerHTML=`<h3>${d.coin} · ${d.t} UTC <span class="tag">${d.trend?"trend filtresi: GEÇTİ":"trend filtresi: geçmedi"}</span></h3>
+    <canvas></canvas><table><tr><th>stop</th><th>çıkış</th><th>brüt R</th><th>funding R</th><th>komisyon R</th><th>net R</th><th>tutma (saat)</th></tr>${rows}</table>`;
+  return el;
+}
+function start(){
+  document.getElementById("warn").style.display="none"; document.getElementById("app").style.display="block";
+  const list=document.getElementById("list"), nav=document.getElementById("nav");
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting && !e.target._drawn){ draw(e.target.querySelector("canvas"), e.target._d); e.target._drawn=true; } }), {rootMargin:"400px"});
+  for (const [k,title] of Object.entries(SEC)) {
+    const items=DATA.filter(d=>d.sec===k); const h=document.createElement("h2"); h.id=k; h.textContent=`${title} (${items.length})`; list.appendChild(h);
+    const a=document.createElement("a"); a.href="#"+k; a.textContent=`${title.split(" ")[0]} ${items.length}`; nav.appendChild(a);
+    for (const d of items){ const c=card(d); c._d=d; list.appendChild(c); io.observe(c); }
+  }
+}
+document.getElementById("go").onclick=start;
+</script>
+</body>
+</html>

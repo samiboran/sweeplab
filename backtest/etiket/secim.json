@@ -1,0 +1,8 @@
+{
+ "seed": 20261214,
+ "id_seed": 99173,
+ "n": 300,
+ "trend_pass": 77,
+ "havuz": "Fib A, 3R, S1; tüm 1188 sinyal (77 trend filtresinden geçen)",
+ "yontem": "trend geçen/geçmeyen iki havuzdan (en fazla yarısı geçen), her havuzda coin×yıl hücreleri arasında sırayla rastgele seçim; sonra tüm liste rastgele karıştırıldı. sinyal_id = seed'li rastgele 12 hex."
+}

@@ -1,0 +1,8 @@
+# Data is NOT committed: regenerate with download_data.py, verify with verify_data.py
+data/*.csv.gz
+data/MANIFEST.csv
+results/trades.csv.gz
+results/random.csv.gz
+results/islemler_Sweep_*.csv.gz
+results/islemler_FVG1h.csv.gz
+__pycache__/
