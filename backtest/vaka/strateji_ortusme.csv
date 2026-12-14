@@ -1,0 +1,33 @@
+no,ticker,yon,hesap,eslesen,trend_filtresi
+1,LIT,LONG,Efe,1H FVG,
+3,LIT,LONG,Efe,-,
+5,LIT,LONG,Efe,1H FVG,
+O1,BTC,LONG,Oslo,1H FVG,
+O2,BTC,LONG,Oslo,-,
+O3,BTC,LONG,Oslo,-,
+O4,BTC,SHORT,Oslo,1H FVG,False
+O5,BTC,SHORT,Oslo,1H FVG,False
+12,LIT,SHORT,Efe,-,False
+14,LIT,SHORT,Efe,"1H FVG, dip tuzağı, dip tuzağı (filtreli)",False
+15,LIT,SHORT,Efe,dip tuzağı,False
+16,LIT,SHORT,Efe,-,False
+17,LIT,SHORT,Efe,-,False
+18,LIT,SHORT,Efe,dip tuzağı,False
+19,LIT,SHORT,Efe,-,False
+20,LIT,SHORT,Efe,-,False
+21,LIT,SHORT,Efe,-,False
+22,LIT,LONG,Efe,-,
+23,LIT,LONG,Efe,-,
+24,LIT,LONG,Efe,-,
+25,LIT,SHORT,Efe,-,False
+26,BTC,LONG,Efe,dip tuzağı,
+27,BTC,SHORT,Efe,-,False
+29,LIT,LONG,Efe,-,
+30,LIT,SHORT,Efe,1H FVG,False
+31,LIT,SHORT,Efe,1H FVG,False
+36,BTC,LONG,Efe,-,
+37,LIT,LONG,Efe,-,
+40,LIT,SHORT,Efe,-,False
+41,LIT,SHORT,Efe,-,False
+42,LIT,SHORT,Efe,-,False
+44,LIT,LONG,Efe,"Fib A, Fib B, Fib C, dip tuzağı",

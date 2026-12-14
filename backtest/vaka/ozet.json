@@ -1,0 +1,70 @@
+{
+ "sinyal_sayilari": {
+  "LIT short": {
+   "1H FVG": 106,
+   "Fib A": 4,
+   "Fib B": 2,
+   "Fib C": 3,
+   "dip tuzağı": 36,
+   "dip tuzağı (filtreli)": 10
+  },
+  "LIT ayna(long)": {
+   "1H FVG": 74,
+   "Fib A": 5,
+   "Fib B": 3,
+   "Fib C": 4,
+   "dip tuzağı": 25,
+   "dip tuzağı (filtreli)": 10
+  },
+  "BTC short": {
+   "1H FVG": 99,
+   "Fib A": 7,
+   "Fib B": 3,
+   "Fib C": 4,
+   "dip tuzağı": 34,
+   "dip tuzağı (filtreli)": 18
+  },
+  "BTC ayna(long)": {
+   "1H FVG": 69,
+   "Fib A": 11,
+   "Fib B": 2,
+   "Fib C": 8,
+   "dip tuzağı": 46,
+   "dip tuzağı (filtreli)": 18
+  }
+ },
+ "cikis_fark": {
+  "count": {
+   "false": 30.0,
+   "true": 7.0
+  },
+  "mean": {
+   "false": 1.4432381270530592,
+   "true": 0.5937031019145079
+  },
+  "std": {
+   "false": 7.904940780384675,
+   "true": 1.5707907602734235
+  },
+  "min": {
+   "false": 0.0,
+   "true": 0.0
+  },
+  "25%": {
+   "false": 0.0,
+   "true": 0.0
+  },
+  "50%": {
+   "false": 0.0,
+   "true": 0.0
+  },
+  "75%": {
+   "false": 0.0,
+   "true": 0.0
+  },
+  "max": {
+   "false": 43.29714381159177,
+   "true": 4.155921713401556
+  }
+ }
+}
