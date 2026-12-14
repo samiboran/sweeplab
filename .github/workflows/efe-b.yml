@@ -1,0 +1,48 @@
+# Görev 10 canlı takip (ön kayıt backtest/onkayit_efe.md, commit 13256eb; yorumlar backtest/efe-yorumlar.md).
+# Every day: runs the FROZEN code commit below on fresh data.binance.vision data (record only, no real trades),
+# reads Efe's public trade data address at most once per UTC day, and commits the append-only logs to `efe-kayit`.
+# Evaluation not before 2027-03-15.
+name: efe-b
+on:
+  schedule:
+    - cron: "47 11 * * *"   # data.binance.vision publishes a day's files ~1-2 days later; once a day
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: efe-b
+  cancel-in-progress: false
+env:
+  KOD_COMMIT: 81f4958feb12a7d24018b3f3cc93807d2c8ba8bb
+jobs:
+  kayit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.KOD_COMMIT }}
+          path: kod
+      - uses: actions/checkout@v4
+        with:
+          ref: efe-kayit
+          path: kayit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q pandas==3.0.5 numpy==2.5.3 scipy==1.18.1
+      - uses: actions/cache@v4
+        with:
+          path: veri
+          key: efe-b-veri-${{ github.run_id }}
+          restore-keys: efe-b-veri-
+      - name: K1/K2 kayıt + Efe işlemleri
+        run: python3 kod/backtest/efe_b.py --veri veri --cikti kayit/efe --efe-api
+      - name: Commit
+        working-directory: kayit
+        run: |
+          git config user.name "efe-b-bot"
+          git config user.email "efe-b-bot@users.noreply.github.com"
+          git add efe/
+          git commit -q -m "efe kayıt $(date -u +%FT%TZ) (kod ${KOD_COMMIT:0:7})" || echo "değişiklik yok"
+          for i in 1 2 3; do git pull --rebase -q origin efe-kayit && git push -q origin HEAD:efe-kayit && break; sleep 5; done
