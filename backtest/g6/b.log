@@ -1,0 +1,132 @@
+N15_T1.5 81
+N15_T3 6
+N60_T1.5 202
+N60_T3 25
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/sweeplab/backtest/gorev6.py:390: RuntimeWarning: Mean of empty slice
+  m = x.mean()
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)

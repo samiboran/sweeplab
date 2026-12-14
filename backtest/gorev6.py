@@ -402,6 +402,9 @@ def mdd(event_net):
 def b_stats():
     B = pd.read_csv(os.path.join(G6, "b_islemler.csv.gz"))
     R = pd.read_csv(os.path.join(G6, "b_rastgele.csv.gz"))
+    nb, nr = B.gross.isna().sum(), R.gross.isna().sum()     # random entries that run into a data gap
+    B, R = B.dropna(subset=["gross"]).copy(), R.dropna(subset=["gross"]).copy()
+    json.dump(dict(atilan_islem=int(nb), atilan_rastgele=int(nr)), open(os.path.join(G6, "b_atilan.json"), "w"))
     out, cmp_rows = [], []
     for fee in FEES:
         B["net"] = B.gross + B.fund - fee
@@ -422,7 +425,7 @@ def b_stats():
             # comparisons (event level)
             best = g[g.grup == "en_iyi"]
             eb = best.groupby("olay").net.mean()
-            rr = R[(R.cell == cell) & (R.var == var) & (R.grup == "en_iyi")]
+            rr = R[(R.cell == cell) & (R["var"] == var) & (R.grup == "en_iyi")]
             mb, seb, _ = cl_mean(best.net, best.olay)
             mr, ser, _ = cl_mean(rr.net, (rr.r_t // (DAYM * MS)))
             z = (mb - mr) / np.hypot(seb, ser)
