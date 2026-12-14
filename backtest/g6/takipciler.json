@@ -1,0 +1,78 @@
+{
+ "olusturma": "Görev 6 Bölüm A, yalnızca ilk yarı (2023-12-01 .. 2025-05-31 UTC)",
+ "en_iyi_5": [
+  "XMRUSDT",
+  "TRXUSDT",
+  "XRPUSDT",
+  "LITUSDT",
+  "LINKUSDT"
+ ],
+ "en_kotu_5": [
+  "SUIUSDT",
+  "ARBUSDT",
+  "FETUSDT",
+  "TIAUSDT",
+  "1000PEPEUSDT"
+ ],
+ "beta_olay": {
+  "XMRUSDT": 0.5052922739949208,
+  "TRXUSDT": 0.3813537302628048,
+  "XRPUSDT": 1.038288947329158,
+  "LITUSDT": 1.0789215826929524,
+  "LINKUSDT": 1.2544934749112238,
+  "SUIUSDT": 1.3130360368189282,
+  "ARBUSDT": 1.2605142641684175,
+  "FETUSDT": 1.393915093733886,
+  "TIAUSDT": 1.3474806862105428,
+  "1000PEPEUSDT": 1.6372171612085546,
+  "BTCUSDT": 1.0
+ },
+ "siralama": "tetikten sonraki ek düşüş: giriş (i+1 açılış) → i+60 kapanış, 4 tetik hücresinin ortalamaları eşit ağırlıkla",
+ "tetik_izgara": [
+  {
+   "N": 15,
+   "T": 0.015
+  },
+  {
+   "N": 15,
+   "T": 0.03
+  },
+  {
+   "N": 60,
+   "T": 0.015
+  },
+  {
+   "N": 60,
+   "T": 0.03
+  }
+ ],
+ "olaylar_arasi_dk": 360,
+ "hacim_sarti": {
+  "pencere_dk": 15,
+  "esik": 3.0,
+  "tanim": "tetikten önceki 15 dk BTC hacmi / önceki 24 saatin 15 dk ortalaması ≥ 3"
+ },
+ "cikis": {
+  "V1": {
+   "tp": 0.05,
+   "sl": 0.025,
+   "H": 1440
+  },
+  "V2": {
+   "hedef": "beta_olay × |BTC'nin N dk düşüşü|",
+   "stop": "hedefin yarısı",
+   "H": 1440
+  },
+  "V3_H": [
+   60,
+   240
+  ]
+ },
+ "komisyon_kayma": [
+  0.0015,
+  0.003
+ ],
+ "rastgele_k": 5,
+ "seed": 6060,
+ "ikinci_yari_baslangic": "2025-06-01"
+}
