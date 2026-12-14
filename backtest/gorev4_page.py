@@ -1,5 +1,8 @@
 """Görev 4 step 4: build ../kontrol.html (+ kontrol/claude_kontrol.json, the per-item checklist table).
-Inputs: kontrol/grafikler.json, kontrol/sayisal_kontrol.json, kontrol/claude_fvg_notlar.py.
+Inputs: kontrol/grafikler.json, kontrol/sayisal_kontrol.json, kontrol/claude_fvg_notlar.py;
+Görev 7 "dip tuzağı" block: kontrol/dip_grafikler.json, dip_sayisal.json, claude_dip_notlar.py;
+Görev 7 E6 "yavaş dip" block: kontrol/ydip_grafikler.json, ydip_sayisal.json, claude_ydip_notlar.py.
+Block order FVG, Fib, DIP, YDIP: new blocks are appended so positions saved on a phone stay valid.
 No outcome and no coin/date goes into the page."""
 import importlib.util
 import json
@@ -22,11 +25,47 @@ FVG_ITEMS = {
 }
 
 
-def load_notes():
-    spec = importlib.util.spec_from_file_location("notlar", os.path.join(KDIR, "claude_fvg_notlar.py"))
+DIP_ITEMS = {
+    "1": "1. dip fractal w=5", "2": "2. iğne 4–24 mum, kesin altında", "3": "geri alım ≤2 mum",
+    "4": "tepki ≤30 mum, iğneden sonra dokunma", "5": "ret kapanışı seviyenin altında", "6": "2. iğnenin altına inilmedi",
+    "7": "4h short", "8": "1h short", "9": "stop/hedef", "10": "genel benzerlik",
+}
+YDIP_ITEMS = {
+    "1": "1. dip fractal w=5", "2": "2. iğne 4–24 mum, kesin altında", "3": "geri alım ≤2 mum",
+    "4": "FVG dolmamış, ≥0.05×ATR", "5": "FVG'ye ilk dokunuş, iğneden ≤30 mum", "6": "dokunuşa kadar iğnenin altına inilmedi",
+    "7": "4h + 1h short filtresi", "8": "düşüş hızı (yavaş mı?)", "9": "en büyük tek mum",
+    "10": "genel: yavaş düşüş + hafif çift dip mi?",
+}
+SEED_DIP, SEED_YDIP = 7172, 7576
+
+
+def load_notes(name="claude_fvg_notlar.py"):
+    spec = importlib.util.spec_from_file_location("notlar", os.path.join(KDIR, name))
     m = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(m)
     return m.V
+
+
+def block(typ, gf, sf, nf, items_, rows):
+    charts = json.load(open(os.path.join(KDIR, gf)))
+    num = json.load(open(os.path.join(KDIR, sf)))
+    V = load_notes(nf)
+    out = []
+    for ch in charts:
+        sid, n = ch["id"], num[ch["id"]]
+        genel, why, notes = V[sid]
+        its = []
+        for k, name in items_.items():
+            karar, note = (genel, why) if k == "10" else notes.get(k, ("uyuyor", ""))
+            sn = n["sayisal"].get(k)
+            its.append(dict(madde=f"{k}. {name}", karar=karar, **({"not": note} if note and k != "10" else {}), sayisal=sn))
+            rows.append(dict(sinyal_id=sid, tur=typ, grup=n["grup"], madde=f"{k}. {name}", claude=karar, not_=note,
+                             sayisal=None if sn is None else ("uyuyor" if sn["ok"] else "uymuyor"),
+                             sayisal_deger=None if sn is None else sn["deger"]))
+        page = {k: v for k, v in ch.items() if k not in ("extra", "grup", "lines", "gap_atr")}
+        page["rv"] = dict(grup=n["grup"], neden=n.get("neden", ""), sayisal=n["sayisal"], claude=dict(genel=genel, neden=why, maddeler=its))
+        out.append(page)
+    return out
 
 
 def build():
@@ -61,6 +100,11 @@ def build():
     fv = [d for d in data if d["typ"] == "FVG"]
     fb = [d for d in data if d["typ"] != "FVG"]
     data = [fv[j] for j in rng.permutation(len(fv))] + [fb[j] for j in rng.permutation(len(fb))]
+    for typ, gf, sf, nf, items_, seed in (("DIP", "dip_grafikler.json", "dip_sayisal.json", "claude_dip_notlar.py", DIP_ITEMS, SEED_DIP),
+                                           ("YDIP", "ydip_grafikler.json", "ydip_sayisal.json", "claude_ydip_notlar.py", YDIP_ITEMS, SEED_YDIP)):
+        blk = block(typ, gf, sf, nf, items_, rows)
+        r2 = np.random.default_rng(seed)
+        data += [blk[j] for j in r2.permutation(len(blk))]
     for d in data:   # no outcome fields may exist
         assert not set(d) & {"outcome", "R", "R_gross", "exit", "sonuc", "coin", "t", "time"}, d.keys()
     json.dump(rows, open(os.path.join(KDIR, "claude_kontrol.json"), "w"), ensure_ascii=False, indent=1)

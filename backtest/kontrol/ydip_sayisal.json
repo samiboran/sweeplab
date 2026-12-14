@@ -1,0 +1,632 @@
+{
+ "f59e5f846e": {
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 10 mum sonra, 0.47×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 1.36×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 26 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.216 ATR/mum (33 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 2.44×ATR"
+   }
+  }
+ },
+ "e74652685b": {
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 21 mum sonra, 1.04×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 1.17×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 4 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 1.053 ATR/mum (9 mum) → Q4 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 3.52×ATR"
+   }
+  }
+ },
+ "28d55268b7": {
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 6 mum sonra, 0.13×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 1.10×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 3 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.339 ATR/mum (18 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 2.02×ATR"
+   }
+  }
+ },
+ "c3121bc594": {
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 14 mum sonra, 0.07×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 1.10×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.323 ATR/mum (14 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 1.40×ATR"
+   }
+  }
+ },
+ "3c140bd23c": {
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 18 mum sonra, 0.24×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 0.97×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 4 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.702 ATR/mum (6 mum) → Q4 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 1.75×ATR"
+   }
+  }
+ },
+ "7f6c505001": {
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 11 mum sonra, 0.14×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 0.65×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 2 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.937 ATR/mum (3 mum) → Q4 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 0.99×ATR"
+   }
+  }
+ },
+ "37405b5761": {
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 6 mum sonra, 3.25×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 2 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 1.58×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 16 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.772 ATR/mum (6 mum) → Q4 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 1.95×ATR"
+   }
+  }
+ },
+ "f80581262e": {
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 8 mum sonra, 1.02×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 0.41×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 2 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.325 ATR/mum (10 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 1.18×ATR"
+   }
+  }
+ },
+ "c7f171fc8e": {
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 7 mum sonra, 1.15×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 1.21×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 9 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.319 ATR/mum (18 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 1.47×ATR"
+   }
+  }
+ },
+ "18b07c7090": {
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 7 mum sonra, 0.25×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 0.30×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 4 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.684 ATR/mum (5 mum) → Q4 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 0.78×ATR"
+   }
+  }
+ },
+ "097da2fe87": {
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 8 mum sonra, 1.94×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 0.20×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 3 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.315 ATR/mum (23 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 1.06×ATR"
+   }
+  }
+ },
+ "ad7f8b3809": {
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 6 mum sonra, 0.38×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 2.95×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.196 ATR/mum (18 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 4.33×ATR"
+   }
+  }
+ },
+ "327401369f": {
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 17 mum sonra, 0.01×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 1.45×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 6 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.283 ATR/mum (25 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 2.81×ATR"
+   }
+  }
+ },
+ "d0bf8bb0d6": {
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 13 mum sonra, 0.58×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 0.25×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 20 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.333 ATR/mum (21 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 1.61×ATR"
+   }
+  }
+ },
+ "dd0d3458df": {
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: fractal w=5"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 10 mum sonra, 0.07×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "FVG dolmamış, boşluk 0.56×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "FVG'ye ilk dokunuş 2. iğneden 14 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h + 1h short filtresi (k−1 kapanışında)"
+   },
+   "8": {
+    "ok": true,
+    "deger": "düşüş hızı 0.219 ATR/mum (25 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+   },
+   "9": {
+    "ok": true,
+    "deger": "en büyük tek mum gövdesi 1.21×ATR"
+   }
+  }
+ }
+}

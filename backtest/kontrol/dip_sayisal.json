@@ -1,0 +1,862 @@
+{
+ "20f1741f9d": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 7 mum sonra, 0.28×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 2 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.87×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -7.58%, EMA50 eğimi -2.47%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -3.67%, eğim -1.23%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 1.25×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "59d101bfce": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 16 mum sonra, 0.11×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 1 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.25×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -8.50%, EMA50 eğimi -3.29%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -3.33%, eğim -1.40%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.64×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "cca37ca32f": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E2",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 15 mum sonra, 0.36×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 7 mum sonra (E2), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.02×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -3.77%, EMA50 eğimi -1.88%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -0.03%, eğim -0.83%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.77×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "c462355272": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 12 mum sonra, 0.15×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 1 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.49×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -6.86%, EMA50 eğimi -2.97%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -1.50%, eğim -0.04%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 2.78×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "0deebfffdc": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 22 mum sonra, 1.33×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 9 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.62×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -1.61%, EMA50 eğimi -0.22%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -0.97%, eğim -0.65%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.99×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "00c2438e77": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 11 mum sonra, 0.65×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 2 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.10×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -2.22%, EMA50 eğimi -0.45%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -1.03%, eğim -0.64%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.52×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "b7111e141a": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 22 mum sonra, 1.00×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 9 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.35×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -2.32%, EMA50 eğimi -0.92%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -1.06%, eğim -0.54%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.70×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "db396ada4a": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 7 mum sonra, 1.51×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 2 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 2 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.02×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -8.35%, EMA50 eğimi -3.16%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -1.51%, eğim -0.89%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.46×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "a5b64ecebc": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 9 mum sonra, 0.69×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 7 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.15×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -7.29%, EMA50 eğimi -2.50%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -3.14%, eğim -1.73%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.87×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "939287c2e3": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 20 mum sonra, 0.40×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 4 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.15×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -1.94%, EMA50 eğimi -0.53%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -1.28%, eğim -0.68%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.42×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "cfba2aed2c": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 6 mum sonra, 0.51×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 2 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.62×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -3.89%, EMA50 eğimi -1.70%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -1.28%, eğim -0.45%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 1.63×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "21fcc6aa5e": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 9 mum sonra, 0.90×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 2 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 4 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -1.09×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -2.72%, EMA50 eğimi -0.52%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -1.73%, eğim -0.67%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 1.98×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "d54783ec82": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 9 mum sonra, 1.14×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 5 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.10×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -6.39%, EMA50 eğimi -1.52%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -2.91%, eğim -1.82%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.42×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "e25436cfdb": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 8 mum sonra, 0.05×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 1 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.06×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -5.15%, EMA50 eğimi -1.08%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -2.36%, eğim -1.17%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.45×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "a9313c1193": {
+  "grup": "Dip örnek",
+  "neden": "",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 7 mum sonra, 0.83×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 2 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 2 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.18×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -4.62%, EMA50 eğimi -2.44%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -0.18%, eğim -0.05%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.48×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "afb0455f24": {
+  "grup": "Dip sınır",
+  "neden": "1h filtresi: giriş 1h EMA50'nin 0.03×ATR üstünde",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 21 mum sonra, 0.05×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 1 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.12×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -3.24%, EMA50 eğimi -1.24%"
+   },
+   "8": {
+    "ok": false,
+    "deger": "giriş/1h EMA50 − 1 = +0.03%, eğim -0.14%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.50×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "fd9e314afd": {
+  "grup": "Dip sınır",
+  "neden": "2. iğne 1. dipten 26 mum sonra (kural 4–24)",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": false,
+    "deger": "2. iğne 1. dipten 26 mum sonra, 2.16×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 2 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 10 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": true,
+    "deger": "ret kapanışı seviyenin -0.06×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -21.49%, EMA50 eğimi -5.87%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -7.07%, eğim -4.89%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.42×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "b5cde099ec": {
+  "grup": "Dip sınır",
+  "neden": "E1: ret mumu seviyenin 0.10×ATR üstünde kapandı",
+  "giris": "E1",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 12 mum sonra, 0.93×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 0 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 1 mum sonra (E1), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": false,
+    "deger": "ret kapanışı seviyenin +0.10×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -1.77%, EMA50 eğimi -0.26%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -0.56%, eğim -0.31%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 1.50×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "31f15f2a66": {
+  "grup": "Dip sınır",
+  "neden": "E2: ret mumu seviyenin 0.04×ATR üstünde kapandı",
+  "giris": "E2",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 17 mum sonra, 0.45×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 5 mum sonra (E2), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": false,
+    "deger": "ret kapanışı seviyenin +0.04×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -2.73%, EMA50 eğimi -1.75%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -0.11%, eğim -0.45%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.76×ATR üstte, hedef 2R"
+   }
+  }
+ },
+ "80ecdb8bda": {
+  "grup": "Dip sınır",
+  "neden": "E3: ret mumu seviyenin 0.08×ATR üstünde kapandı",
+  "giris": "E3",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+   },
+   "2": {
+    "ok": true,
+    "deger": "2. iğne 1. dipten 10 mum sonra, 0.28×ATR altında"
+   },
+   "3": {
+    "ok": true,
+    "deger": "geri alım iğneden 1 mum sonra"
+   },
+   "4": {
+    "ok": true,
+    "deger": "dokunma 2. iğneden 4 mum sonra (E3), iğne mumundan sonra"
+   },
+   "5": {
+    "ok": false,
+    "deger": "ret kapanışı seviyenin +0.08×ATR"
+   },
+   "6": {
+    "ok": true,
+    "deger": "tepki sırasında 2. iğnenin altına inilmedi"
+   },
+   "7": {
+    "ok": true,
+    "deger": "4h close/EMA50 − 1 = -4.04%, EMA50 eğimi -1.22%"
+   },
+   "8": {
+    "ok": true,
+    "deger": "giriş/1h EMA50 − 1 = -0.63%, eğim -0.55%"
+   },
+   "9": {
+    "ok": true,
+    "deger": "stop (Sa) = 0.54×ATR üstte, hedef 2R"
+   }
+  }
+ }
+}

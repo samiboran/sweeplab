@@ -1888,5 +1888,3505 @@
   "not_": "4h EMA50 düşüyor ama fiyat son mumlarda EMA'nın biraz üstünde; 1h fiyat EMA civarında",
   "sayisal": null,
   "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "20f1741f9d",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "20f1741f9d",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 7 mum sonra, 0.28×ATR altında"
+ },
+ {
+  "sinyal_id": "20f1741f9d",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "20f1741f9d",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 2 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "20f1741f9d",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.87×ATR"
+ },
+ {
+  "sinyal_id": "20f1741f9d",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "20f1741f9d",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -7.58%, EMA50 eğimi -2.47%"
+ },
+ {
+  "sinyal_id": "20f1741f9d",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -3.67%, eğim -1.23%"
+ },
+ {
+  "sinyal_id": "20f1741f9d",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 1.25×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "20f1741f9d",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "evet",
+  "not_": "düşüş sonrası sıkışmada dip, daha aşağı iğne, BB ortaya tepki ve belirgin kırmızı ret mumu",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "59d101bfce",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "59d101bfce",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "kırılım çok sığ",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 16 mum sonra, 0.11×ATR altında"
+ },
+ {
+  "sinyal_id": "59d101bfce",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "59d101bfce",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 1 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "59d101bfce",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.25×ATR"
+ },
+ {
+  "sinyal_id": "59d101bfce",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "59d101bfce",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -8.50%, EMA50 eğimi -3.29%"
+ },
+ {
+  "sinyal_id": "59d101bfce",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -3.33%, eğim -1.40%"
+ },
+ {
+  "sinyal_id": "59d101bfce",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.64×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "59d101bfce",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "kısmen",
+  "not_": "2. iğne dibin ancak 0.11×ATR altında; tepki tek mum, uzun yatay bölgenin içinde",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "cca37ca32f",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "cca37ca32f",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 15 mum sonra, 0.36×ATR altında"
+ },
+ {
+  "sinyal_id": "cca37ca32f",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "cca37ca32f",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 7 mum sonra (E2), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "cca37ca32f",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "kapanış seviyenin hemen altında, ret görünmüyor",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.02×ATR"
+ },
+ {
+  "sinyal_id": "cca37ca32f",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "cca37ca32f",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -3.77%, EMA50 eğimi -1.88%"
+ },
+ {
+  "sinyal_id": "cca37ca32f",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -0.03%, eğim -0.83%"
+ },
+ {
+  "sinyal_id": "cca37ca32f",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.77×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "cca37ca32f",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "kısmen",
+  "not_": "giriş mumu güçlü yeşil, FVG alt kenarının yalnızca 0.02×ATR altında kapanıyor; gözle bir ret yok",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "c462355272",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "c462355272",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 12 mum sonra, 0.15×ATR altında"
+ },
+ {
+  "sinyal_id": "c462355272",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "c462355272",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 1 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "c462355272",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.49×ATR"
+ },
+ {
+  "sinyal_id": "c462355272",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "c462355272",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -6.86%, EMA50 eğimi -2.97%"
+ },
+ {
+  "sinyal_id": "c462355272",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -1.50%, eğim -0.04%"
+ },
+ {
+  "sinyal_id": "c462355272",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "stop ret mumunun tepesi + 0.25×ATR; oynak mum yüzünden çok geniş",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 2.78×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "c462355272",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "kısmen",
+  "not_": "tek mumluk sert iğne + sert yükseliş + sert ret; stop çok geniş (%5.5)",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "0deebfffdc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "0deebfffdc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 22 mum sonra, 1.33×ATR altında"
+ },
+ {
+  "sinyal_id": "0deebfffdc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "0deebfffdc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 9 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "0deebfffdc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.62×ATR"
+ },
+ {
+  "sinyal_id": "0deebfffdc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "0deebfffdc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "4h EMA50 eğimi yeni negatife dönmüş",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -1.61%, EMA50 eğimi -0.22%"
+ },
+ {
+  "sinyal_id": "0deebfffdc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -0.97%, eğim -0.65%"
+ },
+ {
+  "sinyal_id": "0deebfffdc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.99×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "0deebfffdc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "evet",
+  "not_": "net dip, 22 mum sonra daha derin iğne, BB ortaya tepki ve ret; 4h EMA yeni dönmüş",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "00c2438e77",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "00c2438e77",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 11 mum sonra, 0.65×ATR altında"
+ },
+ {
+  "sinyal_id": "00c2438e77",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "00c2438e77",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 2 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "00c2438e77",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.10×ATR"
+ },
+ {
+  "sinyal_id": "00c2438e77",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "00c2438e77",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -2.22%, EMA50 eğimi -0.45%"
+ },
+ {
+  "sinyal_id": "00c2438e77",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -1.03%, eğim -0.64%"
+ },
+ {
+  "sinyal_id": "00c2438e77",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.52×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "00c2438e77",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "evet",
+  "not_": "düşüş trendinde dip, iğne, BB ortaya dokunup altında kapanış",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "b7111e141a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "b7111e141a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 22 mum sonra, 1.00×ATR altında"
+ },
+ {
+  "sinyal_id": "b7111e141a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "b7111e141a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "dokunma, fiyatın yükselmesinden değil bandın inmesinden",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 9 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "b7111e141a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.35×ATR"
+ },
+ {
+  "sinyal_id": "b7111e141a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "b7111e141a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -2.32%, EMA50 eğimi -0.92%"
+ },
+ {
+  "sinyal_id": "b7111e141a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -1.06%, eğim -0.54%"
+ },
+ {
+  "sinyal_id": "b7111e141a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.70×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "b7111e141a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "kısmen",
+  "not_": "görünür bir tepki yok: fiyat yatay giderken BB orta bant fiyatın üstüne indi",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "db396ada4a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "db396ada4a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 7 mum sonra, 1.51×ATR altında"
+ },
+ {
+  "sinyal_id": "db396ada4a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 2 mum sonra"
+ },
+ {
+  "sinyal_id": "db396ada4a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 2 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "db396ada4a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "çok zayıf ret",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.02×ATR"
+ },
+ {
+  "sinyal_id": "db396ada4a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "db396ada4a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -8.35%, EMA50 eğimi -3.16%"
+ },
+ {
+  "sinyal_id": "db396ada4a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -1.51%, eğim -0.89%"
+ },
+ {
+  "sinyal_id": "db396ada4a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.46×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "db396ada4a",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "kısmen",
+  "not_": "uzun iğne ve geri alım güzel; ret kapanışı orta bandın yalnızca 0.02×ATR altında",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "a5b64ecebc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "a5b64ecebc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 9 mum sonra, 0.69×ATR altında"
+ },
+ {
+  "sinyal_id": "a5b64ecebc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "a5b64ecebc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 7 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "a5b64ecebc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.15×ATR"
+ },
+ {
+  "sinyal_id": "a5b64ecebc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "a5b64ecebc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -7.29%, EMA50 eğimi -2.50%"
+ },
+ {
+  "sinyal_id": "a5b64ecebc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -3.14%, eğim -1.73%"
+ },
+ {
+  "sinyal_id": "a5b64ecebc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.87×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "a5b64ecebc",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "evet",
+  "not_": "sert düşüş sonrası dip, daha aşağı iğne, BB ortaya kadar tepki, altında kapanış",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "939287c2e3",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "939287c2e3",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 20 mum sonra, 0.40×ATR altında"
+ },
+ {
+  "sinyal_id": "939287c2e3",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "939287c2e3",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 4 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "939287c2e3",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.15×ATR"
+ },
+ {
+  "sinyal_id": "939287c2e3",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "939287c2e3",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "4h düşüş bağlamı zayıf",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -1.94%, EMA50 eğimi -0.53%"
+ },
+ {
+  "sinyal_id": "939287c2e3",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -1.28%, eğim -0.68%"
+ },
+ {
+  "sinyal_id": "939287c2e3",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.42×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "939287c2e3",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "kısmen",
+  "not_": "1h şekil uygun; 4h bağlamda EMA50 uzun süre yükselmiş, eğim yeni negatif",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "cfba2aed2c",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "cfba2aed2c",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 6 mum sonra, 0.51×ATR altında"
+ },
+ {
+  "sinyal_id": "cfba2aed2c",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "cfba2aed2c",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 2 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "cfba2aed2c",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.62×ATR"
+ },
+ {
+  "sinyal_id": "cfba2aed2c",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "cfba2aed2c",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -3.89%, EMA50 eğimi -1.70%"
+ },
+ {
+  "sinyal_id": "cfba2aed2c",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -1.28%, eğim -0.45%"
+ },
+ {
+  "sinyal_id": "cfba2aed2c",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 1.63×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "cfba2aed2c",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "evet",
+  "not_": "iğne, güçlü yeşil tepki mumu orta banda, ardından kırmızı ret",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "21fcc6aa5e",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "21fcc6aa5e",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 9 mum sonra, 0.90×ATR altında"
+ },
+ {
+  "sinyal_id": "21fcc6aa5e",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 2 mum sonra"
+ },
+ {
+  "sinyal_id": "21fcc6aa5e",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 4 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "21fcc6aa5e",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -1.09×ATR"
+ },
+ {
+  "sinyal_id": "21fcc6aa5e",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "21fcc6aa5e",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -2.72%, EMA50 eğimi -0.52%"
+ },
+ {
+  "sinyal_id": "21fcc6aa5e",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -1.73%, eğim -0.67%"
+ },
+ {
+  "sinyal_id": "21fcc6aa5e",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 1.98×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "21fcc6aa5e",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "evet",
+  "not_": "dip, iğne, orta banda tepki ve büyük kırmızı ret (−1.1×ATR)",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "d54783ec82",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "d54783ec82",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 9 mum sonra, 1.14×ATR altında"
+ },
+ {
+  "sinyal_id": "d54783ec82",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "d54783ec82",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "zayıf tepki",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 5 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "d54783ec82",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "zayıf ret",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.10×ATR"
+ },
+ {
+  "sinyal_id": "d54783ec82",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "d54783ec82",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -6.39%, EMA50 eğimi -1.52%"
+ },
+ {
+  "sinyal_id": "d54783ec82",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -2.91%, eğim -1.82%"
+ },
+ {
+  "sinyal_id": "d54783ec82",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.42×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "d54783ec82",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "kısmen",
+  "not_": "tepki çok küçük: orta bant fiyatın üstüne indi, giriş mumu yeşil ve bandın hemen altında",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "e25436cfdb",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "e25436cfdb",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "kırılım çok sığ",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 8 mum sonra, 0.05×ATR altında"
+ },
+ {
+  "sinyal_id": "e25436cfdb",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "e25436cfdb",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 1 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "e25436cfdb",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "zayıf ret",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.06×ATR"
+ },
+ {
+  "sinyal_id": "e25436cfdb",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "e25436cfdb",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -5.15%, EMA50 eğimi -1.08%"
+ },
+ {
+  "sinyal_id": "e25436cfdb",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -2.36%, eğim -1.17%"
+ },
+ {
+  "sinyal_id": "e25436cfdb",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.45×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "e25436cfdb",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "kısmen",
+  "not_": "2. iğne dibin yalnızca 0.05×ATR altında; ret kapanışı 0.06×ATR",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "a9313c1193",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "a9313c1193",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 7 mum sonra, 0.83×ATR altında"
+ },
+ {
+  "sinyal_id": "a9313c1193",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 2 mum sonra"
+ },
+ {
+  "sinyal_id": "a9313c1193",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 2 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "a9313c1193",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.18×ATR"
+ },
+ {
+  "sinyal_id": "a9313c1193",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "a9313c1193",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -4.62%, EMA50 eğimi -2.44%"
+ },
+ {
+  "sinyal_id": "a9313c1193",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "kural sağlanıyor ama 1h görünüm yatay",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -0.18%, eğim -0.05%"
+ },
+ {
+  "sinyal_id": "a9313c1193",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.48×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "a9313c1193",
+  "tur": "DIP",
+  "grup": "Dip örnek",
+  "madde": "10. genel benzerlik",
+  "claude": "kısmen",
+  "not_": "1h fiyat uzun süredir EMA50 çevresinde yatay; düşüş trendi içindeki bir dip gibi görünmüyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "afb0455f24",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "afb0455f24",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 21 mum sonra, 0.05×ATR altında"
+ },
+ {
+  "sinyal_id": "afb0455f24",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "afb0455f24",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 1 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "afb0455f24",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.12×ATR"
+ },
+ {
+  "sinyal_id": "afb0455f24",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "afb0455f24",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -3.24%, EMA50 eğimi -1.24%"
+ },
+ {
+  "sinyal_id": "afb0455f24",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "8. 1h short",
+  "claude": "uymuyor",
+  "not_": "giriş 1h EMA50'nin hemen üstünde",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = +0.03%, eğim -0.14%"
+ },
+ {
+  "sinyal_id": "afb0455f24",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.50×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "afb0455f24",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "10. genel benzerlik",
+  "claude": "kısmen",
+  "not_": "şekil kabul edilenlerle aynı; yalnızca giriş 1h EMA50'nin 0.03×ATR üstünde",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "fd9e314afd",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "fd9e314afd",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uymuyor",
+  "not_": "iğne 1. dipten 26 mum sonra (kural ≤24)",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "2. iğne 1. dipten 26 mum sonra, 2.16×ATR altında"
+ },
+ {
+  "sinyal_id": "fd9e314afd",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 2 mum sonra"
+ },
+ {
+  "sinyal_id": "fd9e314afd",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 10 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "fd9e314afd",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "ret kapanışı seviyenin -0.06×ATR"
+ },
+ {
+  "sinyal_id": "fd9e314afd",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "fd9e314afd",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -21.49%, EMA50 eğimi -5.87%"
+ },
+ {
+  "sinyal_id": "fd9e314afd",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -7.07%, eğim -4.89%"
+ },
+ {
+  "sinyal_id": "fd9e314afd",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.42×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "fd9e314afd",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "10. genel benzerlik",
+  "claude": "evet",
+  "not_": "gözle en temiz dip tuzağı örneklerinden; yalnızca iğne 26 mum sonra geldi",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "b5cde099ec",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "b5cde099ec",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 12 mum sonra, 0.93×ATR altında"
+ },
+ {
+  "sinyal_id": "b5cde099ec",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "b5cde099ec",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 1 mum sonra (E1), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "b5cde099ec",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uymuyor",
+  "not_": "kapanış orta bandın 0.10×ATR üstünde",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "ret kapanışı seviyenin +0.10×ATR"
+ },
+ {
+  "sinyal_id": "b5cde099ec",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "b5cde099ec",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -1.77%, EMA50 eğimi -0.26%"
+ },
+ {
+  "sinyal_id": "b5cde099ec",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -0.56%, eğim -0.31%"
+ },
+ {
+  "sinyal_id": "b5cde099ec",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 1.50×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "b5cde099ec",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "10. genel benzerlik",
+  "claude": "hayır",
+  "not_": "giriş mumu orta bandın üstünde kapanıyor; ret yok, kural doğru eliyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "31f15f2a66",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "31f15f2a66",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 17 mum sonra, 0.45×ATR altında"
+ },
+ {
+  "sinyal_id": "31f15f2a66",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "31f15f2a66",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 5 mum sonra (E2), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "31f15f2a66",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uymuyor",
+  "not_": "kapanış FVG alt kenarının 0.04×ATR üstünde",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "ret kapanışı seviyenin +0.04×ATR"
+ },
+ {
+  "sinyal_id": "31f15f2a66",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "31f15f2a66",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -2.73%, EMA50 eğimi -1.75%"
+ },
+ {
+  "sinyal_id": "31f15f2a66",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -0.11%, eğim -0.45%"
+ },
+ {
+  "sinyal_id": "31f15f2a66",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.76×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "31f15f2a66",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "10. genel benzerlik",
+  "claude": "hayır",
+  "not_": "fiyat FVG'nin içine yeşil mumla giriyor; ret yok, kural doğru eliyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "80ecdb8bda",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: solundaki 5 mumdan kesin düşük, sağındaki 5 mumdan düşük/eşit"
+ },
+ {
+  "sinyal_id": "80ecdb8bda",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 10 mum sonra, 0.28×ATR altında"
+ },
+ {
+  "sinyal_id": "80ecdb8bda",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "80ecdb8bda",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "4. tepki ≤30 mum, iğneden sonra dokunma",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunma 2. iğneden 4 mum sonra (E3), iğne mumundan sonra"
+ },
+ {
+  "sinyal_id": "80ecdb8bda",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "5. ret kapanışı seviyenin altında",
+  "claude": "uymuyor",
+  "not_": "kapanış seviyenin 0.08×ATR üstünde",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "ret kapanışı seviyenin +0.08×ATR"
+ },
+ {
+  "sinyal_id": "80ecdb8bda",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "6. 2. iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "tepki sırasında 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "80ecdb8bda",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "7. 4h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h close/EMA50 − 1 = -4.04%, EMA50 eğimi -1.22%"
+ },
+ {
+  "sinyal_id": "80ecdb8bda",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "8. 1h short",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/1h EMA50 − 1 = -0.63%, eğim -0.55%"
+ },
+ {
+  "sinyal_id": "80ecdb8bda",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "9. stop/hedef",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop (Sa) = 0.54×ATR üstte, hedef 2R"
+ },
+ {
+  "sinyal_id": "80ecdb8bda",
+  "tur": "DIP",
+  "grup": "Dip sınır",
+  "madde": "10. genel benzerlik",
+  "claude": "hayır",
+  "not_": "orta bant/FVG bölgesinde kapanış; ret yok",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "f59e5f846e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "f59e5f846e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 10 mum sonra, 0.47×ATR altında"
+ },
+ {
+  "sinyal_id": "f59e5f846e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "f59e5f846e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 1.36×ATR"
+ },
+ {
+  "sinyal_id": "f59e5f846e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 26 mum sonra"
+ },
+ {
+  "sinyal_id": "f59e5f846e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "f59e5f846e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "f59e5f846e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "kısmen",
+  "not_": "ortalama hız düşük ama düşüşün içinde sert bir çöküş var",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.216 ATR/mum (33 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "f59e5f846e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 2.44×ATR"
+ },
+ {
+  "sinyal_id": "f59e5f846e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "kısmen",
+  "not_": "önce yavaş düşüş, sonra 2 mumluk sert çöküş; iki dip uzun ve dar bir yatay bantta",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "e74652685b",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "e74652685b",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 21 mum sonra, 1.04×ATR altında"
+ },
+ {
+  "sinyal_id": "e74652685b",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "e74652685b",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 1.17×ATR"
+ },
+ {
+  "sinyal_id": "e74652685b",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 4 mum sonra"
+ },
+ {
+  "sinyal_id": "e74652685b",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "e74652685b",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "e74652685b",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 1.053 ATR/mum (9 mum) → Q4 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "e74652685b",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 3.52×ATR"
+ },
+ {
+  "sinyal_id": "e74652685b",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "hayır",
+  "not_": "tepeden hemen sonra 5–6 mumluk sert çöküş; klasik sert düşüş, kastedilen bu değil",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "28d55268b7",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "28d55268b7",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 6 mum sonra, 0.13×ATR altında"
+ },
+ {
+  "sinyal_id": "28d55268b7",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "28d55268b7",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 1.10×ATR"
+ },
+ {
+  "sinyal_id": "28d55268b7",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 3 mum sonra"
+ },
+ {
+  "sinyal_id": "28d55268b7",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "28d55268b7",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "28d55268b7",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "kısmen",
+  "not_": "sert başlangıç + yavaş devam",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.339 ATR/mum (18 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "28d55268b7",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 2.02×ATR"
+ },
+ {
+  "sinyal_id": "28d55268b7",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "kısmen",
+  "not_": "tepeden sonra 4 mumluk sert düşüş, ardından yavaş sürünme; dipler bu sürünmenin içinde",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "c3121bc594",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "c3121bc594",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "iğne derin ve sert",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 14 mum sonra, 0.07×ATR altında"
+ },
+ {
+  "sinyal_id": "c3121bc594",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "c3121bc594",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 1.10×ATR"
+ },
+ {
+  "sinyal_id": "c3121bc594",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "c3121bc594",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "c3121bc594",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "c3121bc594",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.323 ATR/mum (14 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "c3121bc594",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 1.40×ATR"
+ },
+ {
+  "sinyal_id": "c3121bc594",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "kısmen",
+  "not_": "düşüş kademeli ama 2. iğne büyük bir çöküş mumu, 'hafif' değil; dolum için sonraki mumda FVG'ye kadar sert sıçrama gerekiyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "3c140bd23c",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "3c140bd23c",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 18 mum sonra, 0.24×ATR altında"
+ },
+ {
+  "sinyal_id": "3c140bd23c",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "3c140bd23c",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 0.97×ATR"
+ },
+ {
+  "sinyal_id": "3c140bd23c",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 4 mum sonra"
+ },
+ {
+  "sinyal_id": "3c140bd23c",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "3c140bd23c",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "3c140bd23c",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.702 ATR/mum (6 mum) → Q4 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "3c140bd23c",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 1.75×ATR"
+ },
+ {
+  "sinyal_id": "3c140bd23c",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "hayır",
+  "not_": "tepe sonrası 3 mumluk sert düşüş, ardından yatay; sert düşüş grubu doğru",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "7f6c505001",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "7f6c505001",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 11 mum sonra, 0.14×ATR altında"
+ },
+ {
+  "sinyal_id": "7f6c505001",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "7f6c505001",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 0.65×ATR"
+ },
+ {
+  "sinyal_id": "7f6c505001",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 2 mum sonra"
+ },
+ {
+  "sinyal_id": "7f6c505001",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "7f6c505001",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "7f6c505001",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.937 ATR/mum (3 mum) → Q4 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "7f6c505001",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 0.99×ATR"
+ },
+ {
+  "sinyal_id": "7f6c505001",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "kısmen",
+  "not_": "düşüş birkaç kırmızı mumla ama genliği küçük; gözle orta hızda",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "37405b5761",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "37405b5761",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 6 mum sonra, 3.25×ATR altında"
+ },
+ {
+  "sinyal_id": "37405b5761",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 2 mum sonra"
+ },
+ {
+  "sinyal_id": "37405b5761",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 1.58×ATR"
+ },
+ {
+  "sinyal_id": "37405b5761",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 16 mum sonra"
+ },
+ {
+  "sinyal_id": "37405b5761",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "37405b5761",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "37405b5761",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.772 ATR/mum (6 mum) → Q4 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "37405b5761",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 1.95×ATR"
+ },
+ {
+  "sinyal_id": "37405b5761",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "kısmen",
+  "not_": "tepeden 5 mumluk istikrarlı düşüş; 2. iğne çok uzun tek bir fitil",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "f80581262e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "f80581262e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 8 mum sonra, 1.02×ATR altında"
+ },
+ {
+  "sinyal_id": "f80581262e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "f80581262e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 0.41×ATR"
+ },
+ {
+  "sinyal_id": "f80581262e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 2 mum sonra"
+ },
+ {
+  "sinyal_id": "f80581262e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "f80581262e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "f80581262e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.325 ATR/mum (10 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "f80581262e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 1.18×ATR"
+ },
+ {
+  "sinyal_id": "f80581262e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "evet",
+  "not_": "küçük bir tepeden kademeli düşüş, 1. dip, biraz altında 2. iğne, üstte ince bir FVG",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "c7f171fc8e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "c7f171fc8e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 7 mum sonra, 1.15×ATR altında"
+ },
+ {
+  "sinyal_id": "c7f171fc8e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "c7f171fc8e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 1.21×ATR"
+ },
+ {
+  "sinyal_id": "c7f171fc8e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 9 mum sonra"
+ },
+ {
+  "sinyal_id": "c7f171fc8e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "c7f171fc8e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "c7f171fc8e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.319 ATR/mum (18 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "c7f171fc8e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "tek büyük mum düşüşü taşıyor",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 1.47×ATR"
+ },
+ {
+  "sinyal_id": "c7f171fc8e",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "kısmen",
+  "not_": "düşüş genelde kademeli ama tek büyük kırmızı mumla hızlanıyor; iki dip belirgin",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "18b07c7090",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "18b07c7090",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 7 mum sonra, 0.25×ATR altında"
+ },
+ {
+  "sinyal_id": "18b07c7090",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "18b07c7090",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 0.30×ATR"
+ },
+ {
+  "sinyal_id": "18b07c7090",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 4 mum sonra"
+ },
+ {
+  "sinyal_id": "18b07c7090",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "18b07c7090",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "18b07c7090",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.684 ATR/mum (5 mum) → Q4 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "18b07c7090",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 0.78×ATR"
+ },
+ {
+  "sinyal_id": "18b07c7090",
+  "tur": "YDIP",
+  "grup": "Sert dip (Q4, en sert çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "hayır",
+  "not_": "tepe sonrası büyük mumlarla sert düşüş; kastedilen bu değil",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "097da2fe87",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "097da2fe87",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 8 mum sonra, 1.94×ATR altında"
+ },
+ {
+  "sinyal_id": "097da2fe87",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "097da2fe87",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 0.20×ATR"
+ },
+ {
+  "sinyal_id": "097da2fe87",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 3 mum sonra"
+ },
+ {
+  "sinyal_id": "097da2fe87",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "097da2fe87",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "097da2fe87",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.315 ATR/mum (23 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "097da2fe87",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 1.06×ATR"
+ },
+ {
+  "sinyal_id": "097da2fe87",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "evet",
+  "not_": "uzun ve kademeli düşüş, 1. dip, altında 2. iğne; FVG çok ince ve giriş fiyatın hemen üstünde",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "ad7f8b3809",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "ad7f8b3809",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 6 mum sonra, 0.38×ATR altında"
+ },
+ {
+  "sinyal_id": "ad7f8b3809",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "ad7f8b3809",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 2.95×ATR"
+ },
+ {
+  "sinyal_id": "ad7f8b3809",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 1 mum sonra"
+ },
+ {
+  "sinyal_id": "ad7f8b3809",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "ad7f8b3809",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "ad7f8b3809",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uymuyor",
+  "not_": "ölçüt hatası: ATR 1. dipte ölçülüyor, çöküş mumları ATR'yi büyütüp hızı küçük gösteriyor",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.196 ATR/mum (18 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "ad7f8b3809",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 4.33×ATR"
+ },
+ {
+  "sinyal_id": "ad7f8b3809",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "hayır",
+  "not_": "aslında tek dev kırmızı mumla sert çöküş; ATR çöküşle şiştiği için ölçü 'yavaş' diyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "327401369f",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "327401369f",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 17 mum sonra, 0.01×ATR altında"
+ },
+ {
+  "sinyal_id": "327401369f",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "327401369f",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 1.45×ATR"
+ },
+ {
+  "sinyal_id": "327401369f",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 6 mum sonra"
+ },
+ {
+  "sinyal_id": "327401369f",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "327401369f",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "327401369f",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.283 ATR/mum (25 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "327401369f",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "dip mumu büyük",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 2.81×ATR"
+ },
+ {
+  "sinyal_id": "327401369f",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "kısmen",
+  "not_": "kademeli düşüş, ama 1. dip tek büyük kırmızı mumun dibi; iki dip yatay bantta",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "d0bf8bb0d6",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "d0bf8bb0d6",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 13 mum sonra, 0.58×ATR altında"
+ },
+ {
+  "sinyal_id": "d0bf8bb0d6",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "d0bf8bb0d6",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 0.25×ATR"
+ },
+ {
+  "sinyal_id": "d0bf8bb0d6",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 20 mum sonra"
+ },
+ {
+  "sinyal_id": "d0bf8bb0d6",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "d0bf8bb0d6",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "d0bf8bb0d6",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "kısmen",
+  "not_": "sert başlangıç + yatay",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.333 ATR/mum (21 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "d0bf8bb0d6",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 1.61×ATR"
+ },
+ {
+  "sinyal_id": "d0bf8bb0d6",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "kısmen",
+  "not_": "tepeden sonra sert düşüş, sonra uzun yatay sürünme; çift dip sığ ve yatayın içinde",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "dd0d3458df",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "1. 1. dip fractal w=5",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. dip: fractal w=5"
+ },
+ {
+  "sinyal_id": "dd0d3458df",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "2. 2. iğne 4–24 mum, kesin altında",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "2. iğne 1. dipten 10 mum sonra, 0.07×ATR altında"
+ },
+ {
+  "sinyal_id": "dd0d3458df",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "3. geri alım ≤2 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "geri alım iğneden 0 mum sonra"
+ },
+ {
+  "sinyal_id": "dd0d3458df",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "4. FVG dolmamış, ≥0.05×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG dolmamış, boşluk 0.56×ATR"
+ },
+ {
+  "sinyal_id": "dd0d3458df",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "5. FVG'ye ilk dokunuş, iğneden ≤30 mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "FVG'ye ilk dokunuş 2. iğneden 14 mum sonra"
+ },
+ {
+  "sinyal_id": "dd0d3458df",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "6. dokunuşa kadar iğnenin altına inilmedi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "dokunuşa kadar 2. iğnenin altına inilmedi"
+ },
+ {
+  "sinyal_id": "dd0d3458df",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "7. 4h + 1h short filtresi",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "4h + 1h short filtresi (k−1 kapanışında)"
+ },
+ {
+  "sinyal_id": "dd0d3458df",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "8. düşüş hızı (yavaş mı?)",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "düşüş hızı 0.219 ATR/mum (25 mum) → Q1 (sınırlar 0.341, 0.463, 0.682)"
+ },
+ {
+  "sinyal_id": "dd0d3458df",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "9. en büyük tek mum",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "en büyük tek mum gövdesi 1.21×ATR"
+ },
+ {
+  "sinyal_id": "dd0d3458df",
+  "tur": "YDIP",
+  "grup": "Yavaş dip (Q1, en yavaş çeyrek)",
+  "madde": "10. genel: yavaş düşüş + hafif çift dip mi?",
+  "claude": "evet",
+  "not_": "kademeli düşüş, 1. dip, 8 mum sonra biraz daha derin iğne, belirgin tepki ve FVG'ye dönüş",
+  "sayisal": null,
+  "sayisal_deger": null
  }
 ]
