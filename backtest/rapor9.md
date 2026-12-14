@@ -152,3 +152,14 @@ Uyarı: K1 ve K2 rastgele anların da üçte birinde sağlanıyor. Yani bunlar E
 
 - `vaka/LIT_1h.png`, `vaka/BTC_1h.png`: tüm dönem, EMA20/50/200. Long ▲ yeşil, short ▼ kırmızı, ok girişten çıkışa; Oslo Bot kare ve kesik ok.
 - `vaka/islem_<no>.png`: her işlem için 15m yakın plan, girişten 48 mum önce ile çıkıştan 24 mum sonrası arası. Kırmızı/yeşil dikey çizgi son dokunuş girişi, gri kesik çizgi en erken olası giriş (pencerenin içindeyse).
+
+## Gerçek saatlerle (Görev 10 / adım 0): BEKLİYOR
+
+- `efe_islemler_okx.csv` (OKX kaynaklı 50 işlem, gerçek açılış/kapanış saatleri ve kaldıraç) bu oturuma ulaşmadı. Ek dosya klasörleri boş, diskte bu adla dosya yok.
+- Bu yüzden bağlam analizi gerçek açılış saatleriyle yeniden çalıştırılamadı. Yukarıdaki "son dokunuş / ilk dokunuş" sınırları geçerliliğini koruyor. Dosya gelince `gorev9.py` giriş zamanını tahmin etmek yerine dosyadan okuyacak şekilde genişletilecek. Lighter işlemleri ayrı tutulacak.
+- **BTC long (69.662, "2026-11-12'de açıldı", 23 gün, kısmi kapanış):** Fiyat verisinden şunlar hesaplanabildi (Binance BTCUSDT perp, 5m):
+  - **Tarih uyuşmuyor.** 12 Kasım'da BTC 71.082–74.192 aralığında; 69.662'ye ilk kez **13 Kasım 03:15 UTC**'de değiyor. Açılış saati muhtemelen emrin verildiği an ya da başka bir saat dilimi. Gerçek saat dosyadan doğrulanacak.
+  - **En kötü gerçekleşmemiş zarar** (13 Kas 03:15 – 5 Ara 10:33 UTC, kapanış kaydına kadar): en düşük **41.689,5** (4 Ara 23:05 UTC). Fiyat **−%40,2**; 5x kaldıraçla pozisyon marjının **−%201**'i. Marj ≈ 5.217 $, pozisyon ≈ 26.086 $; zarar ≈ **−10.475 $**, yani başlangıç sermayesi 30.000 $'ın **≈ %35**'i.
+  - **Marj tipi.** 5x **izole** marjla pozisyon −%20'de (≈ 55.730) tasfiye olurdu. Bu seviye ilk kez **21 Kasım 04:05 UTC**'de görüldü. Pozisyonun 5 Aralık'a kadar yaşaması, çapraz marj (tüm hesap teminat) kullanıldığını gösteriyor. Bu durumda gerçek risk, hesabın yaklaşık üçte biri.
+  - Kayıttaki 64.344 çıkış fiyatı, 5 Aralık'taki fiyatla (≈ 41–45k) uyuşmuyor. Kısmi kapanış daha önce (64.344'ün görüldüğü 18–23 Kasım) yapılmış olmalı. 5 Aralık, kartın son güncelleme tarihi olabilir.
+- Taslak kurallar bu görevde değişmedi (Görev 10'daki K1/K2 dondurulmuş).
