@@ -26,7 +26,8 @@ WASTED_DAYS = 5         # "boşuna stop" look-forward window from entry
 SWEEP_W = 5
 SWEEP_WICK_BODY = 0.40
 SWEEP_RR = 2.0
-FVG_MIN_GAP_ATR = 0.3   # gaps smaller than 0.3*ATR are ignored (see rapor.md: assumption)
+FVG_GAP_ATR = 0.3       # frozen rule: ONLY gaps SMALLER than 0.3*ATR are taken (Görev 4 fix;
+                        # Görev 1 had this inverted: it kept gaps >= 0.3*ATR)
 FVG_EXPIRY = 24         # bars a mid-gap limit stays live (assumption)
 FVG_STOP_ATR = 1.0
 FVG_TGT_ATR = 3.0
@@ -37,6 +38,8 @@ FIB_MAX_DROP_BARS = 72  # top -> first wick within 72 1h bars
 FIB_GAP_MIN, FIB_GAP_MAX = 4, 24   # 1h bars strictly between the two wicks
 FIB_REBOUND_ATR = 1.0   # "belirgin tepki" between the wicks >= 1*ATR
 FIB_EXPIRY = 120        # entries allowed up to 120 1h bars after the 2nd wick
+FIB_WICK2_TOL = 0.0     # 0 = 2nd wick strictly below the 1st (the rule). Only gorev4's near-miss
+                        # search sets this > 0 temporarily; never used for results.
 
 
 # ---- data -------------------------------------------------------------------
@@ -135,7 +138,8 @@ def gen_sweep(d, bear4h=None):
     return sigs
 
 
-def gen_fvg(d, bear4h):
+def gen_fvg(d, bear4h, gap_rule="lt"):
+    """gap_rule='lt' (correct): gap < 0.3*ATR.  'ge' reproduces the inverted Görev 1 run."""
     h, l, o, c, a, e = d["h"], d["l"], d["o"], d["c"], d["atr"], d["ema50"]
     n = len(h)
     pending = []  # (k, mid, top, expiry)
@@ -157,7 +161,8 @@ def gen_fvg(d, bear4h):
         pending = keep
         # 2) new bearish FVG completed at bar i (candles i-2, i-1, i)
         top, bot = l[i - 2], h[i]
-        if top > bot and np.isfinite(a[i]) and (top - bot) >= FVG_MIN_GAP_ATR * a[i]:
+        gap_ok = ((top - bot) < FVG_GAP_ATR * a[i]) if gap_rule == "lt" else ((top - bot) >= FVG_GAP_ATR * a[i])
+        if top > bot and np.isfinite(a[i]) and gap_ok:
             if c[i] < e[i] and bear4h[i]:
                 pending.append((i, (top + bot) / 2, top))
     return sigs
@@ -181,7 +186,7 @@ def gen_fib(d):
         cands = pl_idx[(pl_idx < b) & (b - pl_idx - 1 >= FIB_GAP_MIN) & (b - pl_idx - 1 <= FIB_GAP_MAX)]
         setup = None
         for a1 in cands[::-1]:
-            if not l[b] < l[a1]:
+            if not l[b] < l[a1] * (1 + FIB_WICK2_TOL):
                 continue
             if l[a1 + 1:b].min() < l[a1]:
                 continue

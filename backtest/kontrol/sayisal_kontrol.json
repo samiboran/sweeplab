@@ -1,0 +1,1682 @@
+{
+ "da7b9015da": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -6.14%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -4.40%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.012×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.012×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 10 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "56f8e03e85": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -1.21%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -0.20%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.058×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.058×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "0d94df13da": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -1.04%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -0.14%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.106×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.106×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 24 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "ccba096357": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -2.63%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -2.08%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.165×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.165×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "723b16a636": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.26%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -2.37%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.033×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.033×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 9 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "6d76fddc9f": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.89%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -0.94%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.254×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.254×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 6 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "fbc8c628de": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -6.36%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -1.88%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.265×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.265×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "6ada671c6d": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.46%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -1.22%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.008×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.008×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "955cbd39d3": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.37%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -1.66%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.170×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.170×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "97175168b9": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.11%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -0.56%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.213×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.213×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "07f9d33147": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -7.39%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -0.62%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.001×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.001×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "2e60c36c7a": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -4.69%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -1.54%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.183×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.183×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "b10e806eb8": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.34%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -0.95%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.106×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.106×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "7a98c7402a": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -1.23%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -1.63%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.067×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.067×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 23 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "a1ae62ecaf": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -3.28%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -1.08%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.257×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.257×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 8 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "bc7c268d9e": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -8.28%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -3.59%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.075×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.075×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 20 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "a655e3816d": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -6.01%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -3.14%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.142×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.142×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "77eb51c58a": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.85%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -2.68%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.253×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.253×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "5d7678a3b1": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -2.43%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -5.62%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.099×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.099×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "cbc49be2ca": {
+  "grup": "FVG örnek",
+  "neden": "",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -4.71%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -7.70%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.049×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.049×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 5 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "546949b9b3": {
+  "grup": "FVG sınır",
+  "neden": "boşluk 0.363×ATR (kural < 0.3)",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -2.17%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -1.63%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.363×ATR"
+   },
+   "4": {
+    "ok": false,
+    "deger": "boşluk = 0.363×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "d86b31f991": {
+  "grup": "FVG sınır",
+  "neden": "boşluk 0.373×ATR (kural < 0.3)",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -8.07%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -7.59%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.373×ATR"
+   },
+   "4": {
+    "ok": false,
+    "deger": "boşluk = 0.373×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "ae958e5d53": {
+  "grup": "FVG sınır",
+  "neden": "boşluk 0.337×ATR (kural < 0.3)",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.05%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -0.02%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.337×ATR"
+   },
+   "4": {
+    "ok": false,
+    "deger": "boşluk = 0.337×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "027c222647": {
+  "grup": "FVG sınır",
+  "neden": "boşluk 0.319×ATR (kural < 0.3)",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -1.24%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -1.78%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.319×ATR"
+   },
+   "4": {
+    "ok": false,
+    "deger": "boşluk = 0.319×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 6 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "8a7cc6466f": {
+  "grup": "FVG sınır",
+  "neden": "boşluk 0.327×ATR (kural < 0.3)",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.05%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -1.31%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.327×ATR"
+   },
+   "4": {
+    "ok": false,
+    "deger": "boşluk = 0.327×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 3 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "d269c54b18": {
+  "grup": "FVG sınır",
+  "neden": "3. mum 1h EMA50'nin 0.080×ATR üstünde kapandı",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -6.02%"
+   },
+   "2": {
+    "ok": false,
+    "deger": "3. mum close/EMA50 − 1 = +0.14%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.017×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.017×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "814bed031e": {
+  "grup": "FVG sınır",
+  "neden": "3. mum 1h EMA50'nin 0.097×ATR üstünde kapandı",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.71%"
+   },
+   "2": {
+    "ok": false,
+    "deger": "3. mum close/EMA50 − 1 = +0.13%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.188×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.188×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 4 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "ef5ff117b6": {
+  "grup": "FVG sınır",
+  "neden": "3. mum 1h EMA50'nin 0.058×ATR üstünde kapandı",
+  "sayisal": {
+   "1": {
+    "ok": true,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = -0.14%"
+   },
+   "2": {
+    "ok": false,
+    "deger": "3. mum close/EMA50 − 1 = +0.08%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.059×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.059×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "4fd42d1049": {
+  "grup": "FVG sınır",
+  "neden": "son kapanmış 4h close, 4h EMA50'nin 0.035×ATR(4h) üstünde",
+  "sayisal": {
+   "1": {
+    "ok": false,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = +0.13%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -1.22%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.095×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.095×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "d1a25a34c9": {
+  "grup": "FVG sınır",
+  "neden": "son kapanmış 4h close, 4h EMA50'nin 0.143×ATR(4h) üstünde",
+  "sayisal": {
+   "1": {
+    "ok": false,
+    "deger": "son kapanmış 4h close/EMA50 − 1 = +0.15%"
+   },
+   "2": {
+    "ok": true,
+    "deger": "3. mum close/EMA50 − 1 = -0.00%"
+   },
+   "3": {
+    "ok": true,
+    "deger": "1. low − 3. high = +0.125×ATR"
+   },
+   "4": {
+    "ok": true,
+    "deger": "boşluk = 0.125×ATR"
+   },
+   "5": {
+    "ok": true,
+    "deger": "giriş/orta − 1 = +0.000%, dolum 9 mum sonra"
+   },
+   "6": {
+    "ok": true,
+    "deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+   }
+  }
+ },
+ "142f522ed9": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.05×ATR, tepe→iğne1 5 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.078%, arada 5 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.501 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.17R)"
+   }
+  }
+ },
+ "3584db5895": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "7.69×ATR, tepe→iğne1 9 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -3.428%, arada 9 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.548 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.21R)"
+   }
+  }
+ },
+ "7d3a5a983a": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.73×ATR, tepe→iğne1 12 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -2.492%, arada 6 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.598 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.17R)"
+   }
+  }
+ },
+ "eee6a76628": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "6.76×ATR, tepe→iğne1 10 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.127%, arada 9 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.795 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.682 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 2.72R)"
+   }
+  }
+ },
+ "128909a7db": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.06×ATR, tepe→iğne1 9 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -3.019%, arada 4 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.632 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.14R)"
+   }
+  }
+ },
+ "ac9dce19bc": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "6.08×ATR, tepe→iğne1 18 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -2.484%, arada 4 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.500 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.17R)"
+   }
+  }
+ },
+ "fdee22e2f1": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.85×ATR, tepe→iğne1 12 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.463%, arada 8 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.522 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.17R)"
+   }
+  }
+ },
+ "c7043bc1c5": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "6.58×ATR, tepe→iğne1 14 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -1.208%, arada 21 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.749 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.659 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 2.45R)"
+   }
+  }
+ },
+ "1e4882590f": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "7.38×ATR, tepe→iğne1 12 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.512%, arada 13 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.651 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.20R)"
+   }
+  }
+ },
+ "8402d2309c": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "8.58×ATR, tepe→iğne1 12 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.283%, arada 7 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.549 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.20R)"
+   }
+  }
+ },
+ "0859538415": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.08×ATR, tepe→iğne1 10 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -4.695%, arada 19 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.567 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.15R)"
+   }
+  }
+ },
+ "6dba93a910": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.00×ATR, tepe→iğne1 3 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.423%, arada 12 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.523 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.16R)"
+   }
+  }
+ },
+ "b8edf12a96": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "7.40×ATR, tepe→iğne1 7 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -4.595%, arada 4 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.621 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.536 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.39R)"
+   }
+  }
+ },
+ "af16135060": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "6.14×ATR, tepe→iğne1 1 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -1.761%, arada 13 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.524 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.18R)"
+   }
+  }
+ },
+ "3bd00d84e2": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.79×ATR, tepe→iğne1 3 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -1.628%, arada 5 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.812 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.18R)"
+   }
+  }
+ },
+ "a3ca401644": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.25×ATR, tepe→iğne1 8 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -2.097%, arada 10 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.597 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.17R)"
+   }
+  }
+ },
+ "abbcf3a211": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.76×ATR, tepe→iğne1 5 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.417%, arada 5 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.701 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.18R)"
+   }
+  }
+ },
+ "a791cd101c": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "9.04×ATR, tepe→iğne1 20 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.153%, arada 6 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.573 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.21R)"
+   }
+  }
+ },
+ "c02a4c566d": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "6.44×ATR, tepe→iğne1 7 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.259%, arada 7 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.514 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.19R)"
+   }
+  }
+ },
+ "5c12cb3bbd": {
+  "grup": "Fib A örnek",
+  "neden": "",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.15×ATR, tepe→iğne1 16 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.962%, arada 5 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.941 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.16R)"
+   }
+  }
+ },
+ "bdb05dd170": {
+  "grup": "Fib sınır",
+  "neden": "düşüş 4.53×ATR < 5.0",
+  "sayisal": {
+   "düşüş": {
+    "ok": false,
+    "deger": "4.53×ATR, tepe→iğne1 5 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.523%, arada 18 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.530 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.13R)"
+   }
+  }
+ },
+ "a7879559d2": {
+  "grup": "Fib sınır",
+  "neden": "iğneler arası 3 mum (kural 4–24)",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "7.36×ATR, tepe→iğne1 4 mum"
+   },
+   "iki iğne": {
+    "ok": false,
+    "deger": "iğne2/iğne1 − 1 = -2.700%, arada 3 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.577 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.19R)"
+   }
+  }
+ },
+ "70b080bbd9": {
+  "grup": "Fib sınır",
+  "neden": "2. iğne 1.'nin altına inmiyor (fark %+0.092)",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "6.48×ATR, tepe→iğne1 3 mum"
+   },
+   "iki iğne": {
+    "ok": false,
+    "deger": "iğne2/iğne1 − 1 = +0.092%, arada 22 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.623 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.18R)"
+   }
+  }
+ },
+ "2d4ea0f430": {
+  "grup": "Fib sınır",
+  "neden": "düşüş 4.71×ATR < 5.0",
+  "sayisal": {
+   "düşüş": {
+    "ok": false,
+    "deger": "4.71×ATR, tepe→iğne1 6 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.551%, arada 4 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.529 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.14R)"
+   }
+  }
+ },
+ "e0a42faa39": {
+  "grup": "Fib sınır",
+  "neden": "iğneler arası 3 mum (kural 4–24)",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.99×ATR, tepe→iğne1 8 mum"
+   },
+   "iki iğne": {
+    "ok": false,
+    "deger": "iğne2/iğne1 − 1 = -1.718%, arada 3 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.539 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.18R)"
+   }
+  }
+ },
+ "b4ac4e3ca0": {
+  "grup": "Fib sınır",
+  "neden": "2. iğne 1.'nin altına inmiyor (fark %+0.043)",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "6.29×ATR, tepe→iğne1 12 mum"
+   },
+   "iki iğne": {
+    "ok": false,
+    "deger": "iğne2/iğne1 − 1 = +0.043%, arada 6 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.516 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.18R)"
+   }
+  }
+ },
+ "b6795b36e1": {
+  "grup": "Fib sınır",
+  "neden": "düşüş 4.58×ATR < 5.0",
+  "sayisal": {
+   "düşüş": {
+    "ok": false,
+    "deger": "4.58×ATR, tepe→iğne1 7 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.603%, arada 6 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.554 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.14R)"
+   }
+  }
+ },
+ "a7332d1faf": {
+  "grup": "Fib sınır",
+  "neden": "iğneler arası 3 mum (kural 4–24)",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.02×ATR, tepe→iğne1 5 mum"
+   },
+   "iki iğne": {
+    "ok": false,
+    "deger": "iğne2/iğne1 − 1 = -1.345%, arada 3 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.515 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.16R)"
+   }
+  }
+ },
+ "e46d49ab3f": {
+  "grup": "Fib sınır",
+  "neden": "2. iğne 1.'nin altına inmiyor (fark %+0.083)",
+  "sayisal": {
+   "düşüş": {
+    "ok": true,
+    "deger": "5.65×ATR, tepe→iğne1 10 mum"
+   },
+   "iki iğne": {
+    "ok": false,
+    "deger": "iğne2/iğne1 − 1 = +0.083%, arada 9 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.504 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.17R)"
+   }
+  }
+ },
+ "53828e9416": {
+  "grup": "Fib sınır",
+  "neden": "düşüş 4.80×ATR < 5.0",
+  "sayisal": {
+   "düşüş": {
+    "ok": false,
+    "deger": "4.80×ATR, tepe→iğne1 13 mum"
+   },
+   "iki iğne": {
+    "ok": true,
+    "deger": "iğne2/iğne1 − 1 = -0.508%, arada 6 mum"
+   },
+   "tepki 0.5–0.886": {
+    "ok": true,
+    "deger": "girişe kadar en yüksek = 0.501 fib"
+   },
+   "giriş 0.5": {
+    "ok": true,
+    "deger": "giriş = 0.500 fib"
+   },
+   "stop/hedef": {
+    "ok": true,
+    "deger": "S1 = 0.886 + 0.25×ATR; hedef 3R (kendi hedefi 0 = 1.15R)"
+   }
+  }
+ }
+}

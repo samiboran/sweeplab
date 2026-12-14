@@ -1,0 +1,58 @@
+"""Claude's visual checklist for the FVG charts (Görev 4, step 3).
+Written by looking at the review PNGs (chart cut at the entry candle, no outcome visible),
+BEFORE comparing with sayisal_kontrol.json. Format per signal:
+  id: (overall 'evet'|'kısmen'|'hayır', why, {item: ('uyuyor'|'uymuyor', note)})  — only items with a note are listed;
+  unlisted items 1–6 = 'uyuyor' with no note.
+Items: 1 4h bağlam EMA50 altında | 2 1h EMA50 altında | 3 gerçek boşluk | 4 boşluk < 0.3×ATR |
+       5 giriş orta + retest | 6 stop/hedef 1 & 3 ATR | 7 genel benzerlik."""
+GAP_TINY = "boşluk var ama çıplak gözle görünmüyor (≈0×ATR)"
+V = {
+ "da7b9015da": ("kısmen", "boşluk görünmeyecek kadar küçük; geri kalanı şemaya uyuyor", {"3": ("uyuyor", GAP_TINY)}),
+ "56f8e03e85": ("kısmen", "1h: önceki ~10 mum EMA50'nin üstündeydi, 3. mum ancak hemen altında kapandı; boşluk çok küçük",
+                {"2": ("uyuyor", "3. mum EMA50'nin hemen altında; öncesi EMA üstü — zayıf düşüş bağlamı"), "3": ("uyuyor", "çok küçük boşluk")}),
+ "0d94df13da": ("kısmen", "giriş, boşluktan 24 mum sonra (limit süresinin son mumu); girişten önceki mum 1h EMA50'nin üstünde kapanmış",
+                {"2": ("uyuyor", "oluşumda altında; girişe gelindiğinde fiyat EMA50'ye geri çıkmış"), "5": ("uyuyor", "retest 24 mum sonra")}),
+ "ccba096357": ("evet", "4h EMA50 yatay, 4h fiyat EMA etrafında; diğer her şey şemaya uyuyor",
+                {"1": ("uyuyor", "son 4h kapanışı EMA altında ama 4h EMA yatay, net bir düşüş bağlamı değil")}),
+ "723b16a636": ("kısmen", "boşluk çok küçük; 4h son kapanış EMA'nın hemen altında, 4h bağlam karışık",
+                {"1": ("uyuyor", "4h son kapanış EMA'nın %0.26 altında; önceki 4h mumları EMA üstündeydi"), "3": ("uyuyor", "çok küçük boşluk")}),
+ "6d76fddc9f": ("kısmen", "4h: pencerenin çoğunda fiyat EMA50 üstünde, son mumlarda yeni altına inmiş",
+                {"1": ("uyuyor", "4h EMA50'nin altına yeni geçiş")}),
+ "fbc8c628de": ("evet", "4h ve 1h net düşüşte, görünür boşluk, hemen retest", {}),
+ "6ada671c6d": ("hayır", "4h güçlü yükseliş trendinde, son mum EMA'nın hemen altında; boşluk görünmüyor",
+                {"1": ("uyuyor", "kural (son kapanış < EMA50) sağlanıyor ama 4h görünüm yükseliş"), "3": ("uyuyor", GAP_TINY)}),
+ "955cbd39d3": ("kısmen", "4h EMA50 dikçe yükseliyor, son 4h kapanışı EMA'nın biraz altında",
+                {"1": ("uyuyor", "4h yükseliş trendinden yeni dönüş")}),
+ "97175168b9": ("kısmen", "4h yükseliş trendinin içinde son mum EMA'nın hemen altında; 1h'de öncesi EMA üstü",
+                {"1": ("uyuyor", "4h son kapanış EMA'nın %0.11 altında"), "2": ("uyuyor", "3. mum EMA altında, öncesi EMA üstü")}),
+ "07f9d33147": ("kısmen", "4h ve 1h düşüşte ama boşluk görünmüyor", {"3": ("uyuyor", GAP_TINY)}),
+ "2e60c36c7a": ("evet", "4h net düşüş, 1h EMA altı, görünür boşluk, ertesi mum retest", {}),
+ "b10e806eb8": ("kısmen", "4h EMA50 yükseliyor, fiyat EMA'nın altına yeni inmiş",
+                {"1": ("uyuyor", "4h EMA'nın altına yeni geçiş")}),
+ "7a98c7402a": ("kısmen", "boşluk küçük; retest 23 mum sonra geliyor",
+                {"3": ("uyuyor", "küçük boşluk"), "5": ("uyuyor", "retest 23 mum sonra")}),
+ "a1ae62ecaf": ("evet", "4h ve 1h düşüşte, görünür boşluk, 8 mum sonra retest", {}),
+ "bc7c268d9e": ("kısmen", "retest 20 mum sonra; girişe gelindiğinde fiyat 1h EMA50'ye geri dönmüş",
+                {"2": ("uyuyor", "oluşumda çok altında; girişte EMA civarında"), "5": ("uyuyor", "retest 20 mum sonra")}),
+ "a655e3816d": ("evet", "4h ve 1h net düşüş, görünür boşluk", {}),
+ "77eb51c58a": ("kısmen", "4h yükseliş trendinde, yalnızca son 4h mumu EMA'nın altına sarktı",
+                {"1": ("uyuyor", "4h tek mumluk EMA altı kapanış")}),
+ "5d7678a3b1": ("evet", "4h EMA yatay ama fiyat altında; 1h düşüş; boşluk görünür", {}),
+ "cbc49be2ca": ("kısmen", "4h yükselişten sert düşüşle EMA altına geçmiş; boşluk çok küçük",
+                {"1": ("uyuyor", "4h EMA altına yeni geçiş"), "3": ("uyuyor", "çok küçük boşluk")}),
+ # ---- near misses (rejected by the rule; one condition fails)
+ "546949b9b3": ("evet", "görünüş olarak kabul edilen örneklerden ayırt edilemiyor; tek fark boşluk 0.36×ATR",
+                {"4": ("uymuyor", "boşluk 0.36×ATR")}),
+ "d86b31f991": ("evet", "4h ve 1h düşüş, görünür boşluk; yalnızca boşluk 0.37×ATR", {"4": ("uymuyor", "boşluk 0.37×ATR")}),
+ "ae958e5d53": ("kısmen", "1h'de fiyat dipten yeni EMA civarına çıkmış; boşluk 0.34×ATR",
+                {"4": ("uymuyor", "boşluk 0.34×ATR"), "2": ("uyuyor", "3. mum EMA50'nin hemen altında")}),
+ "027c222647": ("evet", "1h ve 4h uygun, görünür boşluk; yalnızca boşluk 0.32×ATR", {"4": ("uymuyor", "boşluk 0.32×ATR")}),
+ "8a7cc6466f": ("kısmen", "4h EMA civarında yatay; boşluk 0.33×ATR", {"4": ("uymuyor", "boşluk 0.33×ATR")}),
+ "d269c54b18": ("hayır", "1h yükseliş trendinde (EMA50 yükseliyor, fiyat üstünde); boşluk görünmüyor",
+                {"2": ("uymuyor", "3. mum EMA50 üstünde"), "3": ("uyuyor", GAP_TINY)}),
+ "814bed031e": ("hayır", "1h yükseliş sonrası ilk düşüş; fiyat EMA50'nin üstünde", {"2": ("uymuyor", "3. mum EMA50 üstünde")}),
+ "ef5ff117b6": ("hayır", "1h fiyat EMA50 üstünde, yükselen EMA", {"2": ("uymuyor", "3. mum EMA50 üstünde")}),
+ "4fd42d1049": ("kısmen", "4h EMA civarında yatay/yükseliş; 1h düşüşte", {"1": ("uymuyor", "son 4h kapanışı EMA'nın biraz üstünde")}),
+ "d1a25a34c9": ("kısmen", "4h EMA50 düşüyor ama fiyat son mumlarda EMA'nın biraz üstünde; 1h fiyat EMA civarında",
+                {"1": ("uymuyor", "son 4h kapanışı EMA'nın 0.14×ATR(4h) üstünde")}),
+}

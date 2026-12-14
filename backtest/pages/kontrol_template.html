@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="robots" content="noindex">
+<title>Görsel kural kontrolü</title>
+<style>
+  :root { --bg:#0f1216; --panel:#171b21; --line:#2a3039; --fg:#e6e9ee; --mut:#8b94a3; --up:#3fb68b; --dn:#e5534b; --acc:#4c8dff; --box:#8a7dff; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.35 -apple-system,system-ui,Segoe UI,Roboto,sans-serif; }
+  header { display:flex; align-items:center; justify-content:space-between; padding:8px 12px; gap:8px; }
+  header .cnt { font-weight:600; font-size:14px; text-align:center; }
+  header button { background:var(--panel); color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:14px; }
+  .bar { height:4px; background:var(--line); } .bar > div { height:100%; background:var(--acc); width:0; }
+  .charts { padding:6px 8px 0; }
+  canvas { width:100%; display:block; background:var(--panel); border-radius:8px; }
+  #c1 { height:46vh; } #c4 { height:14vh; margin-top:6px; }
+  .legend { color:var(--mut); font-size:12px; padding:4px 10px; display:flex; flex-wrap:wrap; gap:10px; }
+  .legend i { display:inline-block; width:14px; height:3px; vertical-align:middle; margin-right:4px; }
+  .tag { display:inline-block; padding:2px 8px; border-radius:10px; background:var(--panel); border:1px solid var(--line); font-size:12px; margin-left:6px; }
+  .actions { padding:8px 8px calc(8px + env(safe-area-inset-bottom)); }
+  .big { display:flex; gap:8px; }
+  .big button { flex:1; min-height:60px; font-size:19px; font-weight:700; border:0; border-radius:12px; color:#fff; }
+  .big button:disabled { opacity:.35; }
+  #yes { background:var(--up); } #no { background:var(--dn); }
+  .big button.sel { outline:3px solid #fff; }
+  textarea { width:100%; min-height:40px; margin-top:8px; background:var(--panel); color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:8px; font-size:15px; }
+  .row { display:flex; gap:8px; margin-top:8px; }
+  .row button { flex:1; min-height:50px; font-size:16px; border-radius:10px; border:1px solid var(--line); background:var(--panel); color:var(--fg); }
+  .row button.primary { background:var(--acc); border:0; color:#fff; font-weight:700; }
+  .row button:disabled { opacity:.35; }
+  #reveal { display:none; margin-top:10px; background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px; }
+  #reveal h3 { margin:0 0 6px; font-size:15px; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  td, th { border-top:1px solid var(--line); padding:5px 4px; vertical-align:top; text-align:left; }
+  .ok { color:var(--up); font-weight:600; } .bad { color:var(--dn); font-weight:600; } .mid { color:#e0b341; font-weight:600; }
+  .muted { color:var(--mut); font-size:13px; }
+  #done { display:none; padding:24px 16px; text-align:center; }
+  #done button { min-height:56px; padding:0 20px; font-size:18px; margin:6px; border-radius:10px; border:0; background:var(--acc); color:#fff; }
+  #intro { padding:16px; }
+  #intro button { width:100%; min-height:56px; font-size:18px; border-radius:12px; border:0; background:var(--acc); color:#fff; margin-top:12px; }
+</style>
+</head>
+<body>
+<div id="intro">
+  <h2 style="margin:0 0 8px">Görsel kural kontrolü</h2>
+  <p>Her grafik bir sinyalin <b>giriş mumundan hemen önce</b> kesilmiş hâli. Sonuç (kazandı/kaybetti) hiçbir yerde yok; coin ve tarih gizli.</p>
+  <p>Soru: <b>Bu grafik yazılı kurala / referans şemaya uyuyor mu?</b> Önce sen karar ver (Uyuyor / Uymuyor, istersen kısa not). Karar verdikten sonra "Claude'un kararını göster" açılır; açtıktan sonra kararın kilitlenir.</p>
+  <p class="muted">Bazı grafikler kuralı kıl payı kaçırıp <b>reddedilmiş</b> sinyaller ("sınır" örnekleri); hangileri olduğu karar verdikten sonra görünür. FVG referansı: <a style="color:var(--acc)" href="referans/fvg_short.png">referans/fvg_short.png</a>. Fib için referans ekran görüntüleri gelmeden Claude'un Fib kararı yok; yalnızca sayısal kontrol görünür.</p>
+  <p class="muted">Kararlar bu cihazda saklanır (localStorage). Bitince "Dışa aktar" ile JSON'u gönder.</p>
+  <button id="start">Başla</button>
+</div>
+<div id="app" style="display:none">
+<header>
+  <button id="back">← Geri</button>
+  <span class="cnt" id="cnt">0 / 0</span>
+  <button id="exp">Dışa aktar</button>
+</header>
+<div class="bar"><div id="prog"></div></div>
+<div id="main">
+  <div class="legend" id="title"></div>
+  <div class="charts">
+    <canvas id="c1"></canvas>
+    <div class="legend" id="leg"></div>
+    <canvas id="c4"></canvas>
+    <div class="legend"><span>4h bağlam (girişte kapanmış son 4h mumları) · <i style="background:#f0a33a"></i>4h EMA50</span></div>
+  </div>
+  <div class="actions">
+    <div class="big">
+      <button id="yes">Uyuyor</button>
+      <button id="no">Uymuyor</button>
+    </div>
+    <textarea id="note" placeholder="kısa not (isteğe bağlı)"></textarea>
+    <div class="row"><button id="show" disabled>Claude'un kararını göster</button><button class="primary" id="next">Sonraki →</button></div>
+    <div id="reveal"></div>
+  </div>
+</div>
+<div id="done">
+  <h2>Bitti</h2>
+  <p>Tüm grafiklere karar verildi. JSON'u dışa aktarıp gönder.</p>
+  <button id="exp2">Dışa aktar (indir)</button><button id="copy">Panoya kopyala</button>
+  <p class="muted">"← Geri" ile önceki grafiklere dönebilirsin (Claude'un kararını açtığın grafiklerde kararın kilitli).</p>
+</div>
+</div>
+<script>
+const DATA = __DATA__;
+const KEY = "gorsel_kontrol_v1";
+let st = JSON.parse(localStorage.getItem(KEY) || "null") || { ans:{}, pos:0, started:false };
+function save(){ localStorage.setItem(KEY, JSON.stringify(st)); }
+
+function fit(cv){ const r = cv.getBoundingClientRect(), d = window.devicePixelRatio||1;
+  cv.width = Math.round(r.width*d); cv.height = Math.round(r.height*d);
+  const ctx = cv.getContext("2d"); ctx.setTransform(d,0,0,d,0,0); return [ctx, r.width, r.height]; }
+
+function draw(cv, d, small){
+  const o = small?d.o4:d.o, h = small?d.h4:d.h, l = small?d.l4:d.l, c = small?d.c4:d.c, e = small?d.e504:d.e50;
+  const [ctx,W,H] = fit(cv); ctx.clearRect(0,0,W,H);
+  const padR = 50, padT = 10, padB = 10, n = c.length, extra = small?1:5, plotW = W - padR - 4;
+  let lo = Infinity, hi = -Infinity;
+  for (let k=0;k<n;k++){ if (l[k]!==null) lo=Math.min(lo,l[k]); if (h[k]!==null) hi=Math.max(hi,h[k]); }
+  const lines = small ? [{v:0,col:"#4c8dff",t:"giriş"}]
+    : [{v:0,col:"#4c8dff",t:"giriş"},{v:d.stop,col:"#e5534b",t:"stop"},{v:d.tp,col:"#3fb68b",t:"hedef"}];
+  for (const ln of lines) { lo=Math.min(lo,ln.v); hi=Math.max(hi,ln.v); }
+  if (!small && d.fib) for (const v of Object.values(d.fib)) { lo=Math.min(lo,v); hi=Math.max(hi,v); }
+  const span = (hi-lo)||1; lo -= span*0.04; hi += span*0.04;
+  const y = v => padT + (hi - v)/(hi-lo)*(H-padT-padB);
+  const step = plotW / (n + extra), bw = Math.max(1, step*0.65);
+  const x = k => 4 + k*step + step/2;
+  ctx.font = "11px system-ui"; ctx.textBaseline = "middle";
+  const G = [10,25,50,100,200,250,500,1000,2000,5000];
+  const gstep = G[G.findIndex(s => (hi-lo)/s < 8)] || 10000;
+  ctx.strokeStyle = "#222830"; ctx.fillStyle = "#6c7583";
+  for (let g = Math.ceil(lo/gstep)*gstep; g <= hi; g += gstep){ ctx.beginPath(); ctx.moveTo(0,y(g)); ctx.lineTo(W-padR,y(g)); ctx.stroke();
+    ctx.fillText((g>0?"+":"")+(g/100).toFixed(gstep<100?2:1)+"%", W-padR+4, y(g)); }
+  if (!small && d.box) { const b = d.box; ctx.fillStyle = "rgba(138,125,255,0.30)"; ctx.strokeStyle = "#8a7dff";
+    const x0 = x(b.x0)-step/2, x1 = x(b.x1)+step/2, yt = y(b.top), yb = y(b.bot);
+    ctx.fillRect(x0, yt, x1-x0, Math.max(2, yb-yt)); ctx.strokeRect(x0, yt, x1-x0, Math.max(2, yb-yt)); }
+  if (!small && d.fib) { ctx.setLineDash([3,4]); ctx.strokeStyle = "#555"; ctx.fillStyle = "#888";
+    for (const [k,v] of Object.entries(d.fib)) { ctx.beginPath(); ctx.moveTo(0,y(v)); ctx.lineTo(W-padR,y(v)); ctx.stroke(); ctx.fillText(k, 2, y(v)-7); }
+    ctx.setLineDash([]); }
+  for (let k=0;k<n;k++){
+    if (c[k]===null) continue;
+    const up = c[k] >= o[k]; ctx.strokeStyle = ctx.fillStyle = up ? "#3fb68b" : "#e5534b";
+    ctx.beginPath(); ctx.moveTo(x(k), y(h[k])); ctx.lineTo(x(k), y(l[k])); ctx.stroke();
+    const t = y(Math.max(o[k],c[k])), bb = y(Math.min(o[k],c[k]));
+    ctx.fillRect(x(k)-bw/2, t, bw, Math.max(1, bb-t));
+  }
+  ctx.strokeStyle = "#f0a33a"; ctx.lineWidth = 1.5; ctx.beginPath(); let s=false;
+  for (let k=0;k<n;k++){ const v=e[k]; if (v===null) { s=false; continue; } if(!s){ctx.moveTo(x(k),y(v)); s=true;} else ctx.lineTo(x(k),y(v)); }
+  ctx.stroke(); ctx.lineWidth = 1;
+  for (const ln of lines){ ctx.strokeStyle = ln.col; ctx.lineWidth = 1.5; ctx.beginPath();
+    ctx.moveTo(0, y(ln.v)); ctx.lineTo(W-padR, y(ln.v)); ctx.stroke(); ctx.lineWidth=1;
+    ctx.fillStyle = ln.col; ctx.fillText(ln.t, W-padR-ctx.measureText(ln.t).width-4, y(ln.v)-8); }
+  if (!small) {
+    ctx.fillStyle = "#cfd5de"; ctx.font = "bold 12px system-ui";
+    for (const m of d.marks) if (m.x>=0 && m.x<n) { const top = m.t==="tepe";
+      ctx.fillText(m.t, x(m.x)-ctx.measureText(m.t).width/2, top ? y(h[m.x])-9 : y(l[m.x])+10); }
+    // 1 ATR ruler right of the last candle
+    const xr = x(n+1.5); ctx.strokeStyle = "#cfd5de"; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(xr, y(0)); ctx.lineTo(xr, y(d.atr)); ctx.stroke(); ctx.lineWidth=1;
+    ctx.font = "11px system-ui"; ctx.fillText("1 ATR", xr-14, y(d.atr)-8);
+    ctx.strokeStyle = "#4c8dff"; ctx.setLineDash([2,3]); ctx.beginPath(); ctx.moveTo(x(n), padT); ctx.lineTo(x(n), H-padB); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = "#4c8dff"; ctx.fillText("giriş mumu", x(n)-28, H-padB-6);
+  }
+}
+
+function cls(v){ return v==="uyuyor"||v==="evet"||v===true ? "ok" : (v==="kısmen"?"mid":"bad"); }
+function esc(s){ return String(s).replace(/[&<>]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[ch])); }
+function revealHtml(d){
+  const r = d.rv; let h = `<h3>${esc(r.grup)}</h3>`;
+  if (r.neden) h += `<div class="muted" style="margin-bottom:6px">Kuralın reddetme nedeni: <b>${esc(r.neden)}</b></div>`;
+  if (r.claude) {
+    h += `<div style="margin:4px 0 8px">Claude'un genel kararı: <span class="${cls(r.claude.genel)}">${esc(r.claude.genel)}</span> — ${esc(r.claude.neden)}</div>`;
+    h += `<table><tr><th>madde</th><th>Claude (görsel)</th><th>sayısal</th></tr>`;
+    for (const it of r.claude.maddeler) h += `<tr><td>${esc(it.madde)}</td><td><span class="${cls(it.karar)}">${esc(it.karar)}</span>${it.not?"<br><span class='muted'>"+esc(it.not)+"</span>":""}</td>`
+      + `<td>${it.sayisal? `<span class="${cls(it.sayisal.ok)}">${it.sayisal.ok?"uyuyor":"uymuyor"}</span><br><span class="muted">${esc(it.sayisal.deger)}</span>` : "–"}</td></tr>`;
+    h += `</table>`;
+  } else {
+    h += `<div class="mid" style="margin:4px 0 8px">Claude'un görsel Fib kontrolü: referans ekran görüntüleri bekleniyor (başlatılmadı).</div>`;
+    h += `<table><tr><th>sayısal madde</th><th>sonuç</th></tr>`;
+    for (const [k,v] of Object.entries(r.sayisal)) h += `<tr><td>${esc(k)}</td><td><span class="${cls(v.ok)}">${v.ok?"uyuyor":"uymuyor"}</span><br><span class="muted">${esc(v.deger)}</span></td></tr>`;
+    h += `</table>`;
+  }
+  return h;
+}
+
+function render(){
+  const k = st.pos, N = DATA.length, nAns = Object.keys(st.ans).filter(i => st.ans[i].karar).length;
+  document.getElementById("cnt").textContent = `${Math.min(k+1,N)} / ${N} · ${nAns} karar`;
+  document.getElementById("prog").style.width = (100*nAns/N) + "%";
+  if (k >= N) { document.getElementById("main").style.display="none"; document.getElementById("done").style.display="block"; return; }
+  document.getElementById("main").style.display="block"; document.getElementById("done").style.display="none";
+  const d = DATA[k], a = st.ans[d.id] || {};
+  document.getElementById("title").innerHTML = `<b>${d.typ==="FVG"?"1H FVG short":"Fib A short"}</b><span class="tag">sinyal_id ${d.id}</span>`;
+  document.getElementById("leg").innerHTML = (d.typ==="FVG"
+    ? `<span><i style="background:#8a7dff"></i>FVG kutusu (1–2–3 mumları)</span>` : `<span><i style="background:#666"></i>fib seviyeleri (tepe, iğne1, iğne2)</span>`)
+    + `<span><i style="background:#f0a33a"></i>1h EMA50</span><span><i style="background:#4c8dff"></i>giriş</span><span><i style="background:#e5534b"></i>stop</span><span><i style="background:#3fb68b"></i>hedef</span>`;
+  draw(document.getElementById("c1"), d, false);
+  draw(document.getElementById("c4"), d, true);
+  const locked = !!a.acildi;
+  for (const [id,val] of [["yes","uyuyor"],["no","uymuyor"]]) { const b = document.getElementById(id);
+    b.classList.toggle("sel", a.karar===val); b.disabled = locked; }
+  const note = document.getElementById("note"); note.value = a.not || ""; note.disabled = locked;
+  document.getElementById("show").disabled = !a.karar;
+  const rv = document.getElementById("reveal");
+  if (locked) { rv.innerHTML = revealHtml(d); rv.style.display = "block"; } else { rv.style.display = "none"; rv.innerHTML = ""; }
+}
+function setAns(val){
+  const d = DATA[st.pos]; const a = st.ans[d.id] || {};
+  if (a.acildi) return;
+  a.karar = val; a.not = document.getElementById("note").value.trim(); a.ts = new Date().toISOString();
+  st.ans[d.id] = a; save(); render();
+}
+document.getElementById("yes").onclick = () => setAns("uyuyor");
+document.getElementById("no").onclick = () => setAns("uymuyor");
+document.getElementById("note").onchange = () => { const d = DATA[st.pos]; const a = st.ans[d.id];
+  if (a && !a.acildi) { a.not = document.getElementById("note").value.trim(); save(); } };
+document.getElementById("show").onclick = () => { const d = DATA[st.pos]; const a = st.ans[d.id];
+  if (!a || !a.karar) return; a.not = document.getElementById("note").value.trim(); a.acildi = true; a.acilma_ts = new Date().toISOString(); save(); render(); };
+document.getElementById("next").onclick = () => { st.pos = Math.min(st.pos + 1, DATA.length); save(); render(); window.scrollTo(0,0); };
+document.getElementById("back").onclick = () => { if (st.pos > 0) { st.pos -= 1; save(); render(); window.scrollTo(0,0); } };
+function exportJson(){
+  return JSON.stringify({ surum: 1, sayfa: "kontrol", olusturma: new Date().toISOString(), toplam: DATA.length,
+    kararlar: DATA.filter(d => st.ans[d.id] && st.ans[d.id].karar).map(d => ({ sinyal_id: d.id, tur: d.typ,
+      karar: st.ans[d.id].karar, not: st.ans[d.id].not || "", claude_acildi: !!st.ans[d.id].acildi, ts: st.ans[d.id].ts })) }, null, 1);
+}
+function download(){
+  const blob = new Blob([exportJson()], {type:"application/json"});
+  const f = new File([blob], "kontrol_kararlar.json", {type:"application/json"});
+  if (navigator.canShare && navigator.canShare({files:[f]})) { navigator.share({files:[f], title:"kontrol_kararlar.json"}).catch(()=>{}); return; }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "kontrol_kararlar.json"; a.click();
+}
+document.getElementById("exp").onclick = download; document.getElementById("exp2").onclick = download;
+document.getElementById("copy").onclick = () => navigator.clipboard.writeText(exportJson()).then(()=>alert("Kopyalandı"));
+function start(){ document.getElementById("intro").style.display="none"; document.getElementById("app").style.display="block"; st.started = true; save(); render(); }
+document.getElementById("start").onclick = start;
+window.addEventListener("resize", () => { if (st.started) render(); });
+if (st.started) start();
+</script>
+</body>
+</html>

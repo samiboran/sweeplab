@@ -2,7 +2,7 @@
 
 Outputs
   backtest/rapor2.md                      trend-filter tables (+ label section filled by etiket_analiz.py)
-  backtest/etiket/kor_anahtar.csv         answer key for the blind set (id -> coin, time, outcome)  [NOT in the page]
+  ~/.sweeplab_private/kor_anahtar.csv     answer key for the blind set (id -> coin, time, outcome)  [NOT in git; hash in etiket/kor_anahtar.sha256]
   backtest/etiket/secim.json              sampling seed and recipe
   etiketle.html  (repo root, GitHub Pages) blind labeling page: pre-entry charts only
   inceleme.html  (repo root, GitHub Pages) review page: outcomes visible
@@ -258,7 +258,8 @@ def build_pages(tr, charts):
                 rec[f"{v}_R"] = x.R_gross
                 rec[f"{v}_net"] = x.R_gross + x.funding_R - FEES[0] / x.stop_pct
         key.append(rec)
-    pd.DataFrame(key).to_csv(os.path.join(ETI, "kor_anahtar.csv"), index=False)
+    import ozel
+    ozel.write_key(pd.DataFrame(key))   # private path, only the hash goes into git (Görev 4)
     json.dump(dict(seed=SEED_BLIND, id_seed=SEED_IDS, n=len(pick), trend_pass=int(pick.trend.sum()),
                    havuz=f"Fib A, 3R, S1; tüm {len(s1)} sinyal ({n_pass} trend filtresinden geçen)",
                    yontem="trend geçen/geçmeyen iki havuzdan (en fazla yarısı geçen), her havuzda coin×yıl hücreleri "
@@ -314,7 +315,7 @@ def build_pages(tr, charts):
             f"- Yıl dağılımı: " + ", ".join(f"{k} {v}" for k, v in pick.year.value_counts().sort_index().items()) + "\n"
             "- Grafik: dolum mumundan ÖNCEKİ son kapanmış 1h muma kadar (dolum mumu ve sonrası yok), üstte 1h, altta 4h bağlam "
             "(dolum anında kapanmış son 60 mum). Fiyat ekseni girişe göre %, zaman ekseni yok, coin/tarih yok. "
-            "Sayfada sonuç, coin, tarih, trend bayrağı yok; cevap anahtarı yalnızca `etiket/kor_anahtar.csv`'de.\n"
+            "Sayfada sonuç, coin, tarih, trend bayrağı yok; cevap anahtarı yalnızca repo dışındaki özel `kor_anahtar.csv`'de (repoda sadece sha256'sı).\n"
             f"- İnceleme sayfası: {cnt.get('timeout',0)} zaman aşımıyla kârda, {cnt.get('hedef',0)} diğer net pozitif, "
             f"{cnt.get('kayip',0)} rastgele kaybeden (seed `{SEED_REVIEW}`). Net pozitif = S0/S1/S2 3R'den en az birinde net R > 0 (%0.10).\n")
     return info, pick

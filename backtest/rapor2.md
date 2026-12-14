@@ -49,7 +49,7 @@ Kâr ayrıştırması sütunları işlem başına ortalama R katkısıdır ve to
 - Seçim: 300 sinyal (77 filtreli, 223 filtresiz), coin×yıl dengeli, seed `20261214` (`etiket/secim.json`).
 - Coin dağılımı: ADA 31, AVAX 25, BNB 27, BTC 28, DOGE 33, DOT 29, ETH 27, LINK 26, LTC 26, SOL 24, XRP 24
 - Yıl dağılımı: 2020 34, 2021 37, 2022 43, 2023 53, 2024 43, 2025 47, 2026 43
-- Grafik: dolum mumundan ÖNCEKİ son kapanmış 1h muma kadar (dolum mumu ve sonrası yok), üstte 1h, altta 4h bağlam (dolum anında kapanmış son 60 mum). Fiyat ekseni girişe göre %, zaman ekseni yok, coin/tarih yok. Sayfada sonuç, coin, tarih, trend bayrağı yok; cevap anahtarı yalnızca `etiket/kor_anahtar.csv`'de.
+- Grafik: dolum mumundan ÖNCEKİ son kapanmış 1h muma kadar (dolum mumu ve sonrası yok), üstte 1h, altta 4h bağlam (dolum anında kapanmış son 60 mum). Fiyat ekseni girişe göre %, zaman ekseni yok, coin/tarih yok. Sayfada sonuç, coin, tarih, trend bayrağı yok; cevap anahtarı yalnızca repo dışındaki özel `kor_anahtar.csv`'de (repoda sadece sha256'sı).
 - İnceleme sayfası: 95 zaman aşımıyla kârda, 314 diğer net pozitif, 409 rastgele kaybeden (seed `4242`). Net pozitif = S0/S1/S2 3R'den en az birinde net R > 0 (%0.10).
 
 

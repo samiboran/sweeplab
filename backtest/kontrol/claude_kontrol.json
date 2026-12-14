@@ -1,0 +1,1892 @@
+[
+ {
+  "sinyal_id": "da7b9015da",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -6.14%"
+ },
+ {
+  "sinyal_id": "da7b9015da",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -4.40%"
+ },
+ {
+  "sinyal_id": "da7b9015da",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "boşluk var ama çıplak gözle görünmüyor (≈0×ATR)",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.012×ATR"
+ },
+ {
+  "sinyal_id": "da7b9015da",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.012×ATR"
+ },
+ {
+  "sinyal_id": "da7b9015da",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 10 mum sonra"
+ },
+ {
+  "sinyal_id": "da7b9015da",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "da7b9015da",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "boşluk görünmeyecek kadar küçük; geri kalanı şemaya uyuyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "56f8e03e85",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -1.21%"
+ },
+ {
+  "sinyal_id": "56f8e03e85",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "3. mum EMA50'nin hemen altında; öncesi EMA üstü — zayıf düşüş bağlamı",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -0.20%"
+ },
+ {
+  "sinyal_id": "56f8e03e85",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "çok küçük boşluk",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.058×ATR"
+ },
+ {
+  "sinyal_id": "56f8e03e85",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.058×ATR"
+ },
+ {
+  "sinyal_id": "56f8e03e85",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+ },
+ {
+  "sinyal_id": "56f8e03e85",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "56f8e03e85",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "1h: önceki ~10 mum EMA50'nin üstündeydi, 3. mum ancak hemen altında kapandı; boşluk çok küçük",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "0d94df13da",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -1.04%"
+ },
+ {
+  "sinyal_id": "0d94df13da",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "oluşumda altında; girişe gelindiğinde fiyat EMA50'ye geri çıkmış",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -0.14%"
+ },
+ {
+  "sinyal_id": "0d94df13da",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.106×ATR"
+ },
+ {
+  "sinyal_id": "0d94df13da",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.106×ATR"
+ },
+ {
+  "sinyal_id": "0d94df13da",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "retest 24 mum sonra",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 24 mum sonra"
+ },
+ {
+  "sinyal_id": "0d94df13da",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "0d94df13da",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "giriş, boşluktan 24 mum sonra (limit süresinin son mumu); girişten önceki mum 1h EMA50'nin üstünde kapanmış",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "ccba096357",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "son 4h kapanışı EMA altında ama 4h EMA yatay, net bir düşüş bağlamı değil",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -2.63%"
+ },
+ {
+  "sinyal_id": "ccba096357",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -2.08%"
+ },
+ {
+  "sinyal_id": "ccba096357",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.165×ATR"
+ },
+ {
+  "sinyal_id": "ccba096357",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.165×ATR"
+ },
+ {
+  "sinyal_id": "ccba096357",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+ },
+ {
+  "sinyal_id": "ccba096357",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "ccba096357",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "evet",
+  "not_": "4h EMA50 yatay, 4h fiyat EMA etrafında; diğer her şey şemaya uyuyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "723b16a636",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "4h son kapanış EMA'nın %0.26 altında; önceki 4h mumları EMA üstündeydi",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.26%"
+ },
+ {
+  "sinyal_id": "723b16a636",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -2.37%"
+ },
+ {
+  "sinyal_id": "723b16a636",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "çok küçük boşluk",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.033×ATR"
+ },
+ {
+  "sinyal_id": "723b16a636",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.033×ATR"
+ },
+ {
+  "sinyal_id": "723b16a636",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 9 mum sonra"
+ },
+ {
+  "sinyal_id": "723b16a636",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "723b16a636",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "boşluk çok küçük; 4h son kapanış EMA'nın hemen altında, 4h bağlam karışık",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "6d76fddc9f",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "4h EMA50'nin altına yeni geçiş",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.89%"
+ },
+ {
+  "sinyal_id": "6d76fddc9f",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -0.94%"
+ },
+ {
+  "sinyal_id": "6d76fddc9f",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.254×ATR"
+ },
+ {
+  "sinyal_id": "6d76fddc9f",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.254×ATR"
+ },
+ {
+  "sinyal_id": "6d76fddc9f",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 6 mum sonra"
+ },
+ {
+  "sinyal_id": "6d76fddc9f",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "6d76fddc9f",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "4h: pencerenin çoğunda fiyat EMA50 üstünde, son mumlarda yeni altına inmiş",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "fbc8c628de",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -6.36%"
+ },
+ {
+  "sinyal_id": "fbc8c628de",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -1.88%"
+ },
+ {
+  "sinyal_id": "fbc8c628de",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.265×ATR"
+ },
+ {
+  "sinyal_id": "fbc8c628de",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.265×ATR"
+ },
+ {
+  "sinyal_id": "fbc8c628de",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+ },
+ {
+  "sinyal_id": "fbc8c628de",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "fbc8c628de",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "evet",
+  "not_": "4h ve 1h net düşüşte, görünür boşluk, hemen retest",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "6ada671c6d",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "kural (son kapanış < EMA50) sağlanıyor ama 4h görünüm yükseliş",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.46%"
+ },
+ {
+  "sinyal_id": "6ada671c6d",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -1.22%"
+ },
+ {
+  "sinyal_id": "6ada671c6d",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "boşluk var ama çıplak gözle görünmüyor (≈0×ATR)",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.008×ATR"
+ },
+ {
+  "sinyal_id": "6ada671c6d",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.008×ATR"
+ },
+ {
+  "sinyal_id": "6ada671c6d",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+ },
+ {
+  "sinyal_id": "6ada671c6d",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "6ada671c6d",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "hayır",
+  "not_": "4h güçlü yükseliş trendinde, son mum EMA'nın hemen altında; boşluk görünmüyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "955cbd39d3",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "4h yükseliş trendinden yeni dönüş",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.37%"
+ },
+ {
+  "sinyal_id": "955cbd39d3",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -1.66%"
+ },
+ {
+  "sinyal_id": "955cbd39d3",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.170×ATR"
+ },
+ {
+  "sinyal_id": "955cbd39d3",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.170×ATR"
+ },
+ {
+  "sinyal_id": "955cbd39d3",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+ },
+ {
+  "sinyal_id": "955cbd39d3",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "955cbd39d3",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "4h EMA50 dikçe yükseliyor, son 4h kapanışı EMA'nın biraz altında",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "97175168b9",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "4h son kapanış EMA'nın %0.11 altında",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.11%"
+ },
+ {
+  "sinyal_id": "97175168b9",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "3. mum EMA altında, öncesi EMA üstü",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -0.56%"
+ },
+ {
+  "sinyal_id": "97175168b9",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.213×ATR"
+ },
+ {
+  "sinyal_id": "97175168b9",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.213×ATR"
+ },
+ {
+  "sinyal_id": "97175168b9",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+ },
+ {
+  "sinyal_id": "97175168b9",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "97175168b9",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "4h yükseliş trendinin içinde son mum EMA'nın hemen altında; 1h'de öncesi EMA üstü",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "07f9d33147",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -7.39%"
+ },
+ {
+  "sinyal_id": "07f9d33147",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -0.62%"
+ },
+ {
+  "sinyal_id": "07f9d33147",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "boşluk var ama çıplak gözle görünmüyor (≈0×ATR)",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.001×ATR"
+ },
+ {
+  "sinyal_id": "07f9d33147",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.001×ATR"
+ },
+ {
+  "sinyal_id": "07f9d33147",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+ },
+ {
+  "sinyal_id": "07f9d33147",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "07f9d33147",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "4h ve 1h düşüşte ama boşluk görünmüyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "2e60c36c7a",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -4.69%"
+ },
+ {
+  "sinyal_id": "2e60c36c7a",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -1.54%"
+ },
+ {
+  "sinyal_id": "2e60c36c7a",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.183×ATR"
+ },
+ {
+  "sinyal_id": "2e60c36c7a",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.183×ATR"
+ },
+ {
+  "sinyal_id": "2e60c36c7a",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+ },
+ {
+  "sinyal_id": "2e60c36c7a",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "2e60c36c7a",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "evet",
+  "not_": "4h net düşüş, 1h EMA altı, görünür boşluk, ertesi mum retest",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "b10e806eb8",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "4h EMA'nın altına yeni geçiş",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.34%"
+ },
+ {
+  "sinyal_id": "b10e806eb8",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -0.95%"
+ },
+ {
+  "sinyal_id": "b10e806eb8",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.106×ATR"
+ },
+ {
+  "sinyal_id": "b10e806eb8",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.106×ATR"
+ },
+ {
+  "sinyal_id": "b10e806eb8",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+ },
+ {
+  "sinyal_id": "b10e806eb8",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "b10e806eb8",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "4h EMA50 yükseliyor, fiyat EMA'nın altına yeni inmiş",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "7a98c7402a",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -1.23%"
+ },
+ {
+  "sinyal_id": "7a98c7402a",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -1.63%"
+ },
+ {
+  "sinyal_id": "7a98c7402a",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "küçük boşluk",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.067×ATR"
+ },
+ {
+  "sinyal_id": "7a98c7402a",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.067×ATR"
+ },
+ {
+  "sinyal_id": "7a98c7402a",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "retest 23 mum sonra",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 23 mum sonra"
+ },
+ {
+  "sinyal_id": "7a98c7402a",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "7a98c7402a",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "boşluk küçük; retest 23 mum sonra geliyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "a1ae62ecaf",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -3.28%"
+ },
+ {
+  "sinyal_id": "a1ae62ecaf",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -1.08%"
+ },
+ {
+  "sinyal_id": "a1ae62ecaf",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.257×ATR"
+ },
+ {
+  "sinyal_id": "a1ae62ecaf",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.257×ATR"
+ },
+ {
+  "sinyal_id": "a1ae62ecaf",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 8 mum sonra"
+ },
+ {
+  "sinyal_id": "a1ae62ecaf",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "a1ae62ecaf",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "evet",
+  "not_": "4h ve 1h düşüşte, görünür boşluk, 8 mum sonra retest",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "bc7c268d9e",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -8.28%"
+ },
+ {
+  "sinyal_id": "bc7c268d9e",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "oluşumda çok altında; girişte EMA civarında",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -3.59%"
+ },
+ {
+  "sinyal_id": "bc7c268d9e",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.075×ATR"
+ },
+ {
+  "sinyal_id": "bc7c268d9e",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.075×ATR"
+ },
+ {
+  "sinyal_id": "bc7c268d9e",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "retest 20 mum sonra",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 20 mum sonra"
+ },
+ {
+  "sinyal_id": "bc7c268d9e",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "bc7c268d9e",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "retest 20 mum sonra; girişe gelindiğinde fiyat 1h EMA50'ye geri dönmüş",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "a655e3816d",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -6.01%"
+ },
+ {
+  "sinyal_id": "a655e3816d",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -3.14%"
+ },
+ {
+  "sinyal_id": "a655e3816d",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.142×ATR"
+ },
+ {
+  "sinyal_id": "a655e3816d",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.142×ATR"
+ },
+ {
+  "sinyal_id": "a655e3816d",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+ },
+ {
+  "sinyal_id": "a655e3816d",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "a655e3816d",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "evet",
+  "not_": "4h ve 1h net düşüş, görünür boşluk",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "77eb51c58a",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "4h tek mumluk EMA altı kapanış",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.85%"
+ },
+ {
+  "sinyal_id": "77eb51c58a",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -2.68%"
+ },
+ {
+  "sinyal_id": "77eb51c58a",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.253×ATR"
+ },
+ {
+  "sinyal_id": "77eb51c58a",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.253×ATR"
+ },
+ {
+  "sinyal_id": "77eb51c58a",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+ },
+ {
+  "sinyal_id": "77eb51c58a",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "77eb51c58a",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "4h yükseliş trendinde, yalnızca son 4h mumu EMA'nın altına sarktı",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "5d7678a3b1",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -2.43%"
+ },
+ {
+  "sinyal_id": "5d7678a3b1",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -5.62%"
+ },
+ {
+  "sinyal_id": "5d7678a3b1",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.099×ATR"
+ },
+ {
+  "sinyal_id": "5d7678a3b1",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.099×ATR"
+ },
+ {
+  "sinyal_id": "5d7678a3b1",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+ },
+ {
+  "sinyal_id": "5d7678a3b1",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "5d7678a3b1",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "evet",
+  "not_": "4h EMA yatay ama fiyat altında; 1h düşüş; boşluk görünür",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "cbc49be2ca",
+  "grup": "FVG örnek",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "4h EMA altına yeni geçiş",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -4.71%"
+ },
+ {
+  "sinyal_id": "cbc49be2ca",
+  "grup": "FVG örnek",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -7.70%"
+ },
+ {
+  "sinyal_id": "cbc49be2ca",
+  "grup": "FVG örnek",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "çok küçük boşluk",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.049×ATR"
+ },
+ {
+  "sinyal_id": "cbc49be2ca",
+  "grup": "FVG örnek",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.049×ATR"
+ },
+ {
+  "sinyal_id": "cbc49be2ca",
+  "grup": "FVG örnek",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 5 mum sonra"
+ },
+ {
+  "sinyal_id": "cbc49be2ca",
+  "grup": "FVG örnek",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "cbc49be2ca",
+  "grup": "FVG örnek",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "4h yükselişten sert düşüşle EMA altına geçmiş; boşluk çok küçük",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "546949b9b3",
+  "grup": "FVG sınır",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -2.17%"
+ },
+ {
+  "sinyal_id": "546949b9b3",
+  "grup": "FVG sınır",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -1.63%"
+ },
+ {
+  "sinyal_id": "546949b9b3",
+  "grup": "FVG sınır",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.363×ATR"
+ },
+ {
+  "sinyal_id": "546949b9b3",
+  "grup": "FVG sınır",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uymuyor",
+  "not_": "boşluk 0.36×ATR",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "boşluk = 0.363×ATR"
+ },
+ {
+  "sinyal_id": "546949b9b3",
+  "grup": "FVG sınır",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+ },
+ {
+  "sinyal_id": "546949b9b3",
+  "grup": "FVG sınır",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "546949b9b3",
+  "grup": "FVG sınır",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "evet",
+  "not_": "görünüş olarak kabul edilen örneklerden ayırt edilemiyor; tek fark boşluk 0.36×ATR",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "d86b31f991",
+  "grup": "FVG sınır",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -8.07%"
+ },
+ {
+  "sinyal_id": "d86b31f991",
+  "grup": "FVG sınır",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -7.59%"
+ },
+ {
+  "sinyal_id": "d86b31f991",
+  "grup": "FVG sınır",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.373×ATR"
+ },
+ {
+  "sinyal_id": "d86b31f991",
+  "grup": "FVG sınır",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uymuyor",
+  "not_": "boşluk 0.37×ATR",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "boşluk = 0.373×ATR"
+ },
+ {
+  "sinyal_id": "d86b31f991",
+  "grup": "FVG sınır",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+ },
+ {
+  "sinyal_id": "d86b31f991",
+  "grup": "FVG sınır",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "d86b31f991",
+  "grup": "FVG sınır",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "evet",
+  "not_": "4h ve 1h düşüş, görünür boşluk; yalnızca boşluk 0.37×ATR",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "ae958e5d53",
+  "grup": "FVG sınır",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.05%"
+ },
+ {
+  "sinyal_id": "ae958e5d53",
+  "grup": "FVG sınır",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "3. mum EMA50'nin hemen altında",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -0.02%"
+ },
+ {
+  "sinyal_id": "ae958e5d53",
+  "grup": "FVG sınır",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.337×ATR"
+ },
+ {
+  "sinyal_id": "ae958e5d53",
+  "grup": "FVG sınır",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uymuyor",
+  "not_": "boşluk 0.34×ATR",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "boşluk = 0.337×ATR"
+ },
+ {
+  "sinyal_id": "ae958e5d53",
+  "grup": "FVG sınır",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+ },
+ {
+  "sinyal_id": "ae958e5d53",
+  "grup": "FVG sınır",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "ae958e5d53",
+  "grup": "FVG sınır",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "1h'de fiyat dipten yeni EMA civarına çıkmış; boşluk 0.34×ATR",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "027c222647",
+  "grup": "FVG sınır",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -1.24%"
+ },
+ {
+  "sinyal_id": "027c222647",
+  "grup": "FVG sınır",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -1.78%"
+ },
+ {
+  "sinyal_id": "027c222647",
+  "grup": "FVG sınır",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.319×ATR"
+ },
+ {
+  "sinyal_id": "027c222647",
+  "grup": "FVG sınır",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uymuyor",
+  "not_": "boşluk 0.32×ATR",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "boşluk = 0.319×ATR"
+ },
+ {
+  "sinyal_id": "027c222647",
+  "grup": "FVG sınır",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 6 mum sonra"
+ },
+ {
+  "sinyal_id": "027c222647",
+  "grup": "FVG sınır",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "027c222647",
+  "grup": "FVG sınır",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "evet",
+  "not_": "1h ve 4h uygun, görünür boşluk; yalnızca boşluk 0.32×ATR",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "8a7cc6466f",
+  "grup": "FVG sınır",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.05%"
+ },
+ {
+  "sinyal_id": "8a7cc6466f",
+  "grup": "FVG sınır",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -1.31%"
+ },
+ {
+  "sinyal_id": "8a7cc6466f",
+  "grup": "FVG sınır",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.327×ATR"
+ },
+ {
+  "sinyal_id": "8a7cc6466f",
+  "grup": "FVG sınır",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uymuyor",
+  "not_": "boşluk 0.33×ATR",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "boşluk = 0.327×ATR"
+ },
+ {
+  "sinyal_id": "8a7cc6466f",
+  "grup": "FVG sınır",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 3 mum sonra"
+ },
+ {
+  "sinyal_id": "8a7cc6466f",
+  "grup": "FVG sınır",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "8a7cc6466f",
+  "grup": "FVG sınır",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "4h EMA civarında yatay; boşluk 0.33×ATR",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "d269c54b18",
+  "grup": "FVG sınır",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -6.02%"
+ },
+ {
+  "sinyal_id": "d269c54b18",
+  "grup": "FVG sınır",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uymuyor",
+  "not_": "3. mum EMA50 üstünde",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = +0.14%"
+ },
+ {
+  "sinyal_id": "d269c54b18",
+  "grup": "FVG sınır",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "boşluk var ama çıplak gözle görünmüyor (≈0×ATR)",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.017×ATR"
+ },
+ {
+  "sinyal_id": "d269c54b18",
+  "grup": "FVG sınır",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.017×ATR"
+ },
+ {
+  "sinyal_id": "d269c54b18",
+  "grup": "FVG sınır",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 2 mum sonra"
+ },
+ {
+  "sinyal_id": "d269c54b18",
+  "grup": "FVG sınır",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "d269c54b18",
+  "grup": "FVG sınır",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "hayır",
+  "not_": "1h yükseliş trendinde (EMA50 yükseliyor, fiyat üstünde); boşluk görünmüyor",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "814bed031e",
+  "grup": "FVG sınır",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.71%"
+ },
+ {
+  "sinyal_id": "814bed031e",
+  "grup": "FVG sınır",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uymuyor",
+  "not_": "3. mum EMA50 üstünde",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = +0.13%"
+ },
+ {
+  "sinyal_id": "814bed031e",
+  "grup": "FVG sınır",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.188×ATR"
+ },
+ {
+  "sinyal_id": "814bed031e",
+  "grup": "FVG sınır",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.188×ATR"
+ },
+ {
+  "sinyal_id": "814bed031e",
+  "grup": "FVG sınır",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 4 mum sonra"
+ },
+ {
+  "sinyal_id": "814bed031e",
+  "grup": "FVG sınır",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "814bed031e",
+  "grup": "FVG sınır",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "hayır",
+  "not_": "1h yükseliş sonrası ilk düşüş; fiyat EMA50'nin üstünde",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "ef5ff117b6",
+  "grup": "FVG sınır",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = -0.14%"
+ },
+ {
+  "sinyal_id": "ef5ff117b6",
+  "grup": "FVG sınır",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uymuyor",
+  "not_": "3. mum EMA50 üstünde",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = +0.08%"
+ },
+ {
+  "sinyal_id": "ef5ff117b6",
+  "grup": "FVG sınır",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.059×ATR"
+ },
+ {
+  "sinyal_id": "ef5ff117b6",
+  "grup": "FVG sınır",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.059×ATR"
+ },
+ {
+  "sinyal_id": "ef5ff117b6",
+  "grup": "FVG sınır",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+ },
+ {
+  "sinyal_id": "ef5ff117b6",
+  "grup": "FVG sınır",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "ef5ff117b6",
+  "grup": "FVG sınır",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "hayır",
+  "not_": "1h fiyat EMA50 üstünde, yükselen EMA",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "4fd42d1049",
+  "grup": "FVG sınır",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uymuyor",
+  "not_": "son 4h kapanışı EMA'nın biraz üstünde",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = +0.13%"
+ },
+ {
+  "sinyal_id": "4fd42d1049",
+  "grup": "FVG sınır",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -1.22%"
+ },
+ {
+  "sinyal_id": "4fd42d1049",
+  "grup": "FVG sınır",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.095×ATR"
+ },
+ {
+  "sinyal_id": "4fd42d1049",
+  "grup": "FVG sınır",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.095×ATR"
+ },
+ {
+  "sinyal_id": "4fd42d1049",
+  "grup": "FVG sınır",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 1 mum sonra"
+ },
+ {
+  "sinyal_id": "4fd42d1049",
+  "grup": "FVG sınır",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "4fd42d1049",
+  "grup": "FVG sınır",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "4h EMA civarında yatay/yükseliş; 1h düşüşte",
+  "sayisal": null,
+  "sayisal_deger": null
+ },
+ {
+  "sinyal_id": "d1a25a34c9",
+  "grup": "FVG sınır",
+  "madde": "1. 4h bağlam: son kapanmış 4h close < 4h EMA50",
+  "claude": "uymuyor",
+  "not_": "son 4h kapanışı EMA'nın 0.14×ATR(4h) üstünde",
+  "sayisal": "uymuyor",
+  "sayisal_deger": "son kapanmış 4h close/EMA50 − 1 = +0.15%"
+ },
+ {
+  "sinyal_id": "d1a25a34c9",
+  "grup": "FVG sınır",
+  "madde": "2. 1h: 3. mum close < 1h EMA50",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "3. mum close/EMA50 − 1 = -0.00%"
+ },
+ {
+  "sinyal_id": "d1a25a34c9",
+  "grup": "FVG sınır",
+  "madde": "3. gerçek boşluk: 1. mum low > 3. mum high",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "1. low − 3. high = +0.125×ATR"
+ },
+ {
+  "sinyal_id": "d1a25a34c9",
+  "grup": "FVG sınır",
+  "madde": "4. boşluk < 0.3×ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "boşluk = 0.125×ATR"
+ },
+ {
+  "sinyal_id": "d1a25a34c9",
+  "grup": "FVG sınır",
+  "madde": "5. giriş boşluk ortasında, retest oldu",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "giriş/orta − 1 = +0.000%, dolum 9 mum sonra"
+ },
+ {
+  "sinyal_id": "d1a25a34c9",
+  "grup": "FVG sınır",
+  "madde": "6. stop +1 ATR, hedef −3 ATR",
+  "claude": "uyuyor",
+  "not_": "",
+  "sayisal": "uyuyor",
+  "sayisal_deger": "stop 1.00×ATR, hedef 3.00×ATR (ATR kod/bağımsız = 1.0000)"
+ },
+ {
+  "sinyal_id": "d1a25a34c9",
+  "grup": "FVG sınır",
+  "madde": "7. genel benzerlik (referans şema)",
+  "claude": "kısmen",
+  "not_": "4h EMA50 düşüyor ama fiyat son mumlarda EMA'nın biraz üstünde; 1h fiyat EMA civarında",
+  "sayisal": null,
+  "sayisal_deger": null
+ }
+]

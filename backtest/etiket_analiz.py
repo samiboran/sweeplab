@@ -1,7 +1,8 @@
 """Analyse the blind labels exported from etiketle.html.
 
 usage: python3 etiket_analiz.py etiketler.json
-Joins labels to etiket/kor_anahtar.csv (the answer key, never shown in the page),
+Joins labels to the private answer key (~/.sweeplab_private/kor_anahtar.csv or $KOR_ANAHTAR;
+not in git, sha256-checked against etiket/kor_anahtar.sha256),
 writes etiket/etiket_analiz.md and fills the label section of rapor2.md.
 Works with fewer than 300 labels and reports statistical power for the n it has.
 """
@@ -50,7 +51,8 @@ def grp_line(name, g):
 def main(path):
     raw = json.load(open(path))
     lab = pd.DataFrame(raw["etiketler"] if isinstance(raw, dict) else raw)
-    key = pd.read_csv(os.path.join(ETI, "kor_anahtar.csv"))
+    import ozel
+    key = ozel.read_key()
     df = lab.merge(key, on="sinyal_id", how="inner")
     unknown = len(lab) - len(df)
     df["gir"] = df.karar.eq("girerdim")

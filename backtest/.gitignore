@@ -7,3 +7,5 @@ results/islemler_Sweep_*.csv.gz
 results/islemler_FVG1h.csv.gz
 __pycache__/
 kumeler_grafik/
+results/islemler_FVG1h_lt.csv.gz
+etiket/kor_anahtar.csv
