@@ -44,7 +44,8 @@ def load(sym, iv, mirror=False):
     df = pd.read_csv(os.path.join(DATA, f"{sym}_{iv}.csv.gz"))
     d = {"t": df.t.values.astype(np.int64), "o": df.o.values.astype(float),
          "h": df.h.values.astype(float), "l": df.l.values.astype(float),
-         "c": df.c.values.astype(float), "tf": TF_MS[iv], "sym": sym, "iv": iv}
+         "c": df.c.values.astype(float), "v": df.v.values.astype(float),
+         "tf": TF_MS[iv], "sym": sym, "iv": iv}
     if mirror:
         d["o"], d["h"], d["l"], d["c"] = -d["o"], -d["l"], -d["h"], -d["c"]
     d["atr"] = atr(d["h"], d["l"], d["c"])
@@ -204,7 +205,7 @@ def gen_fib(d):
         a1, ht, H, L = setup
         D = H - L
         lv = {x: L + x * D for x in (0.382, 0.5, 0.886)}
-        meta = dict(setup_t=int(d["t"][b]), top_t=int(d["t"][ht]), H=H, L=L)
+        meta = dict(setup_t=int(d["t"][b]), top_t=int(d["t"][ht]), H=H, L=L, a1=int(a1), b=int(b), ht=int(ht))
         done = {"A": False, "B": False, "C": False}
         touched = False      # reached >= 0.5 level
         broke382 = False     # a close below 0.382 after the zone touch
