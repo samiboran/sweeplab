@@ -44,6 +44,9 @@ N_REP = 1000
 SEED = 20261215
 TARGET_VARIANTS = (0.01, 0.03)
 RISK = 0.01
+# Düzeltme (efe-yorumlar.md §17, sonuç görüldükten sonra, kural değil kontrol tasarımı): "aynı gün" havuzu ileriye bakıyordu.
+# "donem": aynı coin, coinin evrende olduğu tüm dönemden, aynı trend koşulu (K1) / koşulsuz (K2) saatler.
+CONTROL_MODE = "donem"
 
 
 def ema(x, n):
@@ -306,13 +309,20 @@ def daily_mean(day, val):
     return s.groupby(level=0).mean()
 
 
-def control_draws(R, P, fee, rng):
-    """for each trade draw N_REP random pool trades of the same coin+day -> (n_trades, N_REP) net returns"""
+def control_draws(R, P, fee, rng, mode=None):
+    """for each trade draw N_REP random pool trades -> (n_trades, N_REP) net returns.
+    mode "gun" (v1, biased: same coin + same entry day) or "donem" (same coin, whole in-universe period)"""
+    mode = mode or CONTROL_MODE
     P = P.assign(net=P.gross + P.funding - fee)
-    groups = {k: g.net.values for k, g in P.groupby(["coin", "day"])}
     M = np.empty((len(R), N_REP), np.float32)
-    for q, (cn, dy) in enumerate(zip(R.coin.values, R.day.values)):
-        v = groups[(cn, dy)]
+    if mode == "gun":
+        groups = {k: g.net.values for k, g in P.groupby(["coin", "day"])}
+        keys = zip(R.coin.values, R.day.values)
+    else:
+        groups = {k: g.net.values for k, g in P.groupby("coin")}
+        keys = R.coin.values
+    for q, key in enumerate(keys):
+        v = groups[key]
         M[q] = v[rng.integers(0, len(v), N_REP)]
     return M
 

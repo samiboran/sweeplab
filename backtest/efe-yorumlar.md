@@ -48,3 +48,10 @@
     - `efe_b.py` (testten sonra yazılır, çalıştırılmadan önce sabitlenir) her gün 2026-12-15'ten itibaren aynı fonksiyonlarla (`efe.py`) K1/K2 sinyallerini ve 24 saat sonraki sonuçlarını `efe-kayit` dalına yalnızca satır ekleyerek yazar.
     - Efe'nin işlemleri için günde bir kez `https://www.winningcircle.io/api/efe-yolda/okx` okunur.
     - Değerlendirme en erken 2027-03-15.
+
+## 17. Düzeltme (2026-12-14, ilk çalıştırmadan sonra): rastgele kontrolde ileriye bakma
+
+- İlk çalıştırmada (§10) kontrol saatleri, K1 işleminin **aynı giriş günü** içinden çekildi. Bu ileriye bakıyor: K1 günü tanım gereği +%3'lük bir yükselişin olduğu gün. Aynı günün yükseliş öncesindeki saatlerinde açılan rastgele short'lar, sonradan gelecek yükselişi "bilerek" seçilmiş oluyor. Sonuç olarak kontrol yapay olarak kötüleşiyor: ETH'de K1 günlerinde −%0,95/işlem, tüm dönemde −%0,29. K2'de de aynı sorun var (çöküş günü).
+- Ön kayıt metni "aynı gün" demiyor ("aynı coin, aynı trend koşulu sağlanan rastgele saatler"). Hata benim yorumumdaydı.
+- **Düzeltilmiş kontrol (`CONTROL_MODE = "donem"`):** her K1 işlemi için aynı coin, coinin evrende olduğu tüm test döneminden, K1 trend koşulunun sağlandığı ve açılabilen rastgele saatler (K2: koşulsuz). Çekilen kontrol işlemi eşleştiği K1 işleminin gününe yazılır; günlük test ve kriter aynen uygulanır.
+- İlk sonuç (`efe/ozet_v1_ayni_gun_HATALI.*`) kayıtta tutulur ama **geçersizdir**. Karar düzeltilmiş kontrolle verilir. Bu karar sonuç görüldükten sonra alındığı için raporda açıkça belirtilir; kural, eşik ve çıkışlar değişmedi. Test sayacına düzeltilmiş iki kontrol testi de eklenir (455 → 457).
