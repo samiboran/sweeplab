@@ -12,3 +12,7 @@ etiket/kor_anahtar.csv
 data/1m/
 data/1h_all/
 zayif/A_evren.csv.gz
+data/15m/
+g8/*.npy
+g8/yon_rastgele5.csv.gz
+g8/hizli_islemler.csv.gz
