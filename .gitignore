@@ -8,3 +8,5 @@ venv/
 # SweepLab Bot
 .env
 bot_state/
+backtest/efe/evren.csv.gz
+backtest/efe/islemler_*.csv.gz
