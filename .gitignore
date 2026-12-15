@@ -10,3 +10,4 @@ venv/
 bot_state/
 backtest/efe/evren.csv.gz
 backtest/efe/islemler_*.csv.gz
+backtest/efe/kesif_2r/kural_2r.csv.gz
