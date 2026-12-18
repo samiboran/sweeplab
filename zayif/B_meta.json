@@ -1,9 +1,75 @@
 {
- "calisma": "2026-12-17T16:40:33Z",
- "veri_sonu": "2026-12-17 00:00:00",
+ "calisma": "2026-12-18T16:21:46Z",
+ "veri_sonu": "2026-12-18 00:00:00",
  "funding_sonu": "2026-11-30 16:00:00",
- "sembol": 908,
+ "sembol": 913,
  "yeni_sinyal_gunu": [
-  "2026-12-16"
- ]
+  "2026-12-17"
+ ],
+ "sonuc_son_gun": "2026-12-15",
+ "sonuc": {
+  "fee": 0.0015,
+  "zayif5": {
+   "n": 4,
+   "gun": 1,
+   "net_ort": 4.1253190198162075,
+   "kazanma": 75.0,
+   "tutma_h": 72.0,
+   "stop_pct": 0.0,
+   "veri_bitti": 0,
+   "funding_ort": 0.0,
+   "brut_ort": 4.275319019816208,
+   "komisyon": 0.15,
+   "equity_son": 1.0057777798082745,
+   "mdd": 0.0,
+   "en_uzun_kayip": 1
+  },
+  "K2_guclu5": {
+   "n": 0
+  },
+  "K3_btc": {
+   "n": 1,
+   "gun": 1,
+   "net_ort": 1.810775735728382,
+   "kazanma": 100.0,
+   "tutma_h": 72.0,
+   "stop_pct": 0.0,
+   "veri_bitti": 0,
+   "funding_ort": 0.0,
+   "brut_ort": 1.9607757357283822,
+   "komisyon": 0.15,
+   "equity_son": 1.0029933575048475,
+   "mdd": 0.0,
+   "en_uzun_kayip": 0
+  },
+  "K4_trendsiz": {
+   "n": 5,
+   "gun": 1,
+   "net_ort": 3.9853866390118573,
+   "kazanma": 80.0,
+   "tutma_h": 72.0,
+   "stop_pct": 0.0,
+   "veri_bitti": 0,
+   "funding_ort": 0.0,
+   "brut_ort": 4.135386639011857,
+   "komisyon": 0.15,
+   "equity_son": 1.0075864834210586,
+   "mdd": 0.0,
+   "en_uzun_kayip": 1
+  },
+  "K1_gunluk_ort": -3.82160304421161,
+  "zayif5_gunluk_ort": 4.1253190198162075,
+  "fark_gunluk_ort": 7.946922064027817,
+  "fark_gun": 1,
+  "t": NaN,
+  "p_tek": NaN,
+  "p_tek_nw3": NaN,
+  "zayif5_eksi_K2": NaN,
+  "p_tek_K2": NaN,
+  "zayif5_eksi_K3": 2.314543284087826,
+  "p_tek_K3": NaN,
+  "zayif5_eksi_K4": 0.1399323808043508,
+  "p_tek_K4": NaN,
+  "KRITER_gecti": false
+ }
 }
