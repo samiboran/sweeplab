@@ -8,7 +8,7 @@
  "schema_version": 1,
  "schema": "phd.today/1",
  "license_note": "Yalnızca görüntüleme: K1, K2, K3, D1 ve N1 kurallarının işaret/yön/değer alanları (lisanslı girdiler: ICE BofA, Nasdaq, ICE, Cboe) ve Yahoo kaynaklı altın/petrol yüzdeleri. Ayrıntı: veri.html",
- "status": "güncel",
+ "status": "güncellenmedi",
  "mode": "live",
  "data_date": "2026-12-16",
  "publish_date": "2026-12-18",
@@ -272,5 +272,8 @@
    ],
    "link": "yontem.html"
   }
- ]
+ ],
+ "stale_reason": "derleme hatası: ValueError",
+ "checked_at": "2026-12-19T11:09:50Z",
+ "check_date": "2026-12-19"
 }
