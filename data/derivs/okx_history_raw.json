@@ -5,15 +5,26 @@
    "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT-SWAP&bar=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "45028.2",
+     "45888.8",
+     "44609",
+     "45216.3",
+     "7992255.2",
+     "79922.552",
+     "3618878592.07721",
+     "0"
+    ],
+    [
      "1797811200000",
      "46421",
      "46455.9",
-     "44850",
-     "44987.7",
-     "7907320.36",
-     "79073.2036",
-     "3604679673.1478",
-     "0"
+     "44423",
+     "45028.1",
+     "14488062.56",
+     "144880.6256",
+     "6563686949.26683",
+     "1"
     ],
     [
      "1797724800000",
@@ -4392,17 +4403,6 @@
      "120604.7049",
      "11032806991.80726",
      "1"
-    ],
-    [
-     "1763337600000",
-     "94224.4",
-     "96000",
-     "91255.1",
-     "92170.1",
-     "10850166.96",
-     "108501.6696",
-     "10193386968.33192",
-     "1"
     ]
    ]
   },
@@ -4411,10 +4411,16 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=BTC-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "3168694.31000001447",
+     "31686.9431000001447",
+     "1433834175.275006547675"
+    ],
+    [
      "1797811200000",
-     "3215363.84000001688",
-     "32158.8613000001678",
-     "1446930078.24316754985896"
+     "3127496.15000001463",
+     "31274.9615000001463",
+     "1407560917.2690065843778"
     ],
     [
      "1797724800000",
@@ -5003,12 +5009,6 @@
      "2629319.39000000971",
      "26293.1939000000971",
      "2054884094.90853758862717"
-    ],
-    [
-     "1789257600000",
-     "2786827.8100000131",
-     "27868.278100000131",
-     "2140423099.470510061455"
     ]
    ]
   },
@@ -5017,8 +5017,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio-contract?instId=BTC-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "2.256229147440903"
+    ],
+    [
      "1797811200000",
-     "2.437226089198247"
+     "2.7131254061078622"
     ],
     [
      "1797724800000",
@@ -5411,10 +5415,6 @@
     [
      "1789344000000",
      "1.2431774005442529"
-    ],
-    [
-     "1789257600000",
-     "1.8350632194753727"
     ]
    ]
   },
@@ -5423,9 +5423,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=BTC-USDT-SWAP&period=1Dutc&unit=2&limit=100",
    "data": [
     [
+     "1797897600000",
+     "1819218354.77485003779",
+     "1796483296.89401004049"
+    ],
+    [
      "1797811200000",
-     "1885843968.37775003193",
-     "1713677457.79486004228"
+     "3395292182.65436005004",
+     "3168394766.612470076"
     ],
     [
      "1797724800000",
@@ -5916,11 +5921,6 @@
      "1789344000000",
      "3154562382.11998008426",
      "3202962393.97688006228"
-    ],
-    [
-     "1789257600000",
-     "1410156678.502500029417",
-     "1319917861.741750015544"
     ]
    ]
   },
@@ -5928,6 +5928,33 @@
    "ok": true,
    "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=BTC-USDT-SWAP&limit=100",
    "data": [
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0000112667922372",
+     "fundingTime": "1797926400000",
+     "instId": "BTC-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0000112667922372"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "-0.0000170216747695",
+     "fundingTime": "1797897600000",
+     "instId": "BTC-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "-0.0000170216747695"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "-0.0000012811971293",
+     "fundingTime": "1797868800000",
+     "instId": "BTC-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "-0.0000012811971293"
+    },
     {
      "formulaType": "withRate",
      "fundingRate": "0.0000625419337919",
@@ -8357,204 +8384,6 @@
      "instType": "SWAP",
      "method": "current_period",
      "realizedRate": "0.0000544099189888"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1790064000000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1790035200000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000202484424372",
-     "fundingTime": "1790006400000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000202484424372"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789977600000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000925806509055",
-     "fundingTime": "1789948800000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000925806509055"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000785786760489",
-     "fundingTime": "1789920000000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000785786760489"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789891200000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789862400000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789833600000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789804800000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789776000000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000898885586635",
-     "fundingTime": "1789747200000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000898885586635"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.000059534112371",
-     "fundingTime": "1789718400000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.000059534112371"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.000076118853958",
-     "fundingTime": "1789689600000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.000076118853958"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000888704148709",
-     "fundingTime": "1789660800000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000888704148709"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000506329180277",
-     "fundingTime": "1789632000000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000506329180277"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000865523413528",
-     "fundingTime": "1789603200000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000865523413528"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000399717187267",
-     "fundingTime": "1789574400000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000399717187267"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000238063433416",
-     "fundingTime": "1789545600000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000238063433416"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000579570681267",
-     "fundingTime": "1789516800000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000579570681267"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000825809944941",
-     "fundingTime": "1789488000000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000825809944941"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000332459151794",
-     "fundingTime": "1789459200000",
-     "instId": "BTC-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000332459151794"
     }
    ]
   },
@@ -8563,9 +8392,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=BTC&period=1D",
    "data": [
     [
+     "1797868800000",
+     "2184940754.436",
+     "5491754497.5345"
+    ],
+    [
      "1797782400000",
-     "2176731852.2735",
-     "5176596515.3413"
+     "2188420344.3851",
+     "6810673387.3997"
     ],
     [
      "1797696000000",
@@ -9456,11 +9290,6 @@
      "1782403200000",
      "2700609722.6585",
      "15079770627.2733"
-    ],
-    [
-     "1782316800000",
-     "2703500354.8087",
-     "7694723101.9513"
     ]
    ]
   },
@@ -9469,8 +9298,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio?ccy=BTC&period=1D",
    "data": [
     [
+     "1797868800000",
+     "2.42"
+    ],
+    [
      "1797782400000",
-     "2.56"
+     "2.64"
     ],
     [
      "1797696000000",
@@ -10183,10 +10016,6 @@
     [
      "1782403200000",
      "2.05"
-    ],
-    [
-     "1782316800000",
-     "2.12"
     ]
    ]
   },
@@ -10195,9 +10024,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=BTC&instType=CONTRACTS&period=1D",
    "data": [
     [
+     "1797868800000",
+     "2743452735.3322",
+     "2706550435.9322"
+    ],
+    [
      "1797782400000",
-     "2701456542.51",
-     "2512241403.8271"
+     "3531526081.0037",
+     "3279147306.396"
     ],
     [
      "1797696000000",
@@ -10548,11 +10382,6 @@
      "1791734400000",
      "939972655.2994",
      "982595399.0929"
-    ],
-    [
-     "1791648000000",
-     "1072525483.1223",
-     "1181789310.6762"
     ]
    ]
   }
@@ -10563,15 +10392,26 @@
    "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT-SWAP&bar=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "1486.76",
+     "1514.99",
+     "1444",
+     "1464.9",
+     "24706365.75",
+     "2470636.575",
+     "3642094945.76281",
+     "0"
+    ],
+    [
      "1797811200000",
      "1540.96",
      "1542.04",
-     "1478.74",
-     "1481.67",
-     "23240157.32",
-     "2324015.732",
-     "3498048467.68012",
-     "0"
+     "1457.12",
+     "1486.77",
+     "38895676.99",
+     "3889567.699",
+     "5812779388.87613",
+     "1"
     ],
     [
      "1797724800000",
@@ -14950,17 +14790,6 @@
      "4716645.088",
      "14389302100.26414",
      "1"
-    ],
-    [
-     "1763337600000",
-     "3093.59",
-     "3222",
-     "2958",
-     "3029.84",
-     "49381212.65",
-     "4938121.265",
-     "15342621714.7418",
-     "1"
     ]
    ]
   },
@@ -14969,10 +14798,16 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=ETH-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "6922844.0500000172",
+     "692284.40500000172",
+     "1014646638.188252520918"
+    ],
+    [
      "1797811200000",
-     "7164589.5400000143",
-     "716458.95400000143",
-     "1061835157.3652421193458"
+     "6634135.7500000141",
+     "663413.57500000141",
+     "986223986.4592520960919"
     ],
     [
      "1797724800000",
@@ -15561,12 +15396,6 @@
      "5960611.2700000181",
      "596061.12700000181",
      "1498163879.0468845493264"
-    ],
-    [
-     "1789257600000",
-     "6421504.3400000152",
-     "642150.43400000152",
-     "1589893838.0362637633528"
     ]
    ]
   },
@@ -15575,8 +15404,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio-contract?instId=ETH-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "2.6916699565732333"
+    ],
+    [
      "1797811200000",
-     "2.254152397260274"
+     "2.6993828089718501"
     ],
     [
      "1797724800000",
@@ -15969,10 +15802,6 @@
     [
      "1789344000000",
      "1.2713865230460922"
-    ],
-    [
-     "1789257600000",
-     "1.6116075945098304"
     ]
    ]
   },
@@ -15981,9 +15810,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=ETH-USDT-SWAP&period=1Dutc&unit=2&limit=100",
    "data": [
     [
+     "1797897600000",
+     "1846807737.135550102679",
+     "1793834601.17694010293"
+    ],
+    [
      "1797811200000",
-     "1850961763.74542007397",
-     "1643154586.25247007242"
+     "2967112519.794030129911",
+     "2845666869.082100135724"
     ],
     [
      "1797724800000",
@@ -16474,11 +16308,6 @@
      "1789344000000",
      "4107068914.03953018259",
      "4207047723.23547017228"
-    ],
-    [
-     "1789257600000",
-     "2552367835.041240128404",
-     "2414220566.083970105148"
     ]
    ]
   },
@@ -16486,6 +16315,33 @@
    "ok": true,
    "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=ETH-USDT-SWAP&limit=100",
    "data": [
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0000293673618982",
+     "fundingTime": "1797926400000",
+     "instId": "ETH-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0000293673618982"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0000333437978967",
+     "fundingTime": "1797897600000",
+     "instId": "ETH-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0000333437978967"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.000019347615855",
+     "fundingTime": "1797868800000",
+     "instId": "ETH-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.000019347615855"
+    },
     {
      "formulaType": "withRate",
      "fundingRate": "0.0000320000713352",
@@ -18915,195 +18771,6 @@
      "instType": "SWAP",
      "method": "current_period",
      "realizedRate": "0.0000570862834719"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000774000801592",
-     "fundingTime": "1790064000000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000774000801592"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000207394154529",
-     "fundingTime": "1790035200000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000207394154529"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000109616503395",
-     "fundingTime": "1790006400000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000109616503395"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000794075120523",
-     "fundingTime": "1789977600000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000794075120523"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000361732078078",
-     "fundingTime": "1789948800000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000361732078078"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000262548422972",
-     "fundingTime": "1789920000000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000262548422972"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000444469896585",
-     "fundingTime": "1789891200000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000444469896585"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000632459051249",
-     "fundingTime": "1789862400000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000632459051249"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000368269314162",
-     "fundingTime": "1789833600000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000368269314162"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.000081149713026",
-     "fundingTime": "1789804800000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.000081149713026"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789776000000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.000098214674002",
-     "fundingTime": "1789747200000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.000098214674002"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000966188692278",
-     "fundingTime": "1789718400000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000966188692278"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000623463630662",
-     "fundingTime": "1789689600000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000623463630662"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.000064613276465",
-     "fundingTime": "1789660800000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.000064613276465"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000080923889959",
-     "fundingTime": "1789632000000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000080923889959"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000457572955238",
-     "fundingTime": "1789603200000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000457572955238"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000226156973371",
-     "fundingTime": "1789574400000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000226156973371"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000003390412665",
-     "fundingTime": "1789545600000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000003390412665"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.0000009978293787",
-     "fundingTime": "1789516800000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.0000009978293787"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.0000068499187956",
-     "fundingTime": "1789488000000",
-     "instId": "ETH-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.0000068499187956"
     }
    ]
   },
@@ -19112,9 +18779,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=ETH&period=1D",
    "data": [
     [
+     "1797868800000",
+     "1285225931.8358",
+     "5036812925.7453"
+    ],
+    [
      "1797782400000",
-     "1319141966.6564",
-     "4786301315.0411"
+     "1308114074.7863",
+     "6014008167.4049"
     ],
     [
      "1797696000000",
@@ -20005,11 +19677,6 @@
      "1782403200000",
      "1431657847.1203",
      "13787943534.2423"
-    ],
-    [
-     "1782316800000",
-     "1504225596.5692",
-     "6789906324.5014"
     ]
    ]
   },
@@ -20018,8 +19685,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio?ccy=ETH&period=1D",
    "data": [
     [
+     "1797868800000",
+     "2.8"
+    ],
+    [
      "1797782400000",
-     "2.36"
+     "2.51"
     ],
     [
      "1797696000000",
@@ -20732,10 +20403,6 @@
     [
      "1782403200000",
      "3.25"
-    ],
-    [
-     "1782316800000",
-     "2.81"
     ]
    ]
   },
@@ -20744,9 +20411,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=ETH&instType=CONTRACTS&period=1D",
    "data": [
     [
+     "1797868800000",
+     "2517019066.3795",
+     "2543130383.8314"
+    ],
+    [
      "1797782400000",
-     "2593750937.3308",
-     "2401900839.4558"
+     "3098738560.2593",
+     "2915269607.1456"
     ],
     [
      "1797696000000",
@@ -21097,11 +20769,6 @@
      "1791734400000",
      "1037896713.5967",
      "1083518630.8348"
-    ],
-    [
-     "1791648000000",
-     "877351790.6548",
-     "926991630.0961"
     ]
    ]
   }
@@ -21112,15 +20779,26 @@
    "url": "https://www.okx.com/api/v5/market/history-candles?instId=SOL-USDT-SWAP&bar=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "58.01",
+     "58.31",
+     "56.44",
+     "57.29",
+     "6101029.74",
+     "6101029.74",
+     "350299546.7536",
+     "0"
+    ],
+    [
      "1797811200000",
      "59.46",
      "59.49",
-     "57.52",
-     "57.57",
-     "5753748.8",
-     "5753748.8",
-     "336600971.2556",
-     "0"
+     "56.55",
+     "58.01",
+     "10607764.43",
+     "10607764.43",
+     "615613163.7972",
+     "1"
     ],
     [
      "1797724800000",
@@ -25499,17 +25177,6 @@
      "13205475.92",
      "1804919435.352",
      "1"
-    ],
-    [
-     "1763337600000",
-     "137.14",
-     "143.29",
-     "128.69",
-     "130.92",
-     "14824944.26",
-     "14824944.26",
-     "2018946856.6936",
-     "1"
     ]
    ]
   },
@@ -25518,10 +25185,16 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=SOL-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "2815019.6600000026",
+     "2815019.6600000026",
+     "161188025.731600148876"
+    ],
+    [
      "1797811200000",
-     "2814708.89000000364",
-     "2814969.45000000351",
-     "162155379.1529002097004"
+     "2822309.14000000291",
+     "2822309.14000000291",
+     "163665707.0286001687509"
     ],
     [
      "1797724800000",
@@ -26110,12 +25783,6 @@
      "2705521.62000000007",
      "2705521.62000000007",
      "277234800.4014000071729"
-    ],
-    [
-     "1789257600000",
-     "2753166.34999999976",
-     "2753166.34999999976",
-     "273169165.2469999761872"
     ]
    ]
   },
@@ -26124,8 +25791,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio-contract?instId=SOL-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "3.1518452284181434"
+    ],
+    [
      "1797811200000",
-     "2.9183955739972337"
+     "3.1771457085828343"
     ],
     [
      "1797724800000",
@@ -26518,10 +26189,6 @@
     [
      "1789344000000",
      "1.8527365491651206"
-    ],
-    [
-     "1789257600000",
-     "2.2146636432350718"
     ]
    ]
   },
@@ -26530,9 +26197,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=SOL-USDT-SWAP&period=1Dutc&unit=2&limit=100",
    "data": [
     [
+     "1797897600000",
+     "186704358.7262000000554",
+     "163449981.9779000014388"
+    ],
+    [
      "1797811200000",
-     "176081726.91500000056",
-     "159951703.414399999237"
+     "315449207.112400002008",
+     "300163956.6847999981278"
     ],
     [
      "1797724800000",
@@ -27023,11 +26695,6 @@
      "1789344000000",
      "474246972.636199999698",
      "467899255.4399000023274"
-    ],
-    [
-     "1789257600000",
-     "336110441.6322999979092",
-     "293153647.6363999981015"
     ]
    ]
   },
@@ -27035,6 +26702,33 @@
    "ok": true,
    "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=SOL-USDT-SWAP&limit=100",
    "data": [
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0000850076576075",
+     "fundingTime": "1797926400000",
+     "instId": "SOL-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0000850076576075"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0000521895037598",
+     "fundingTime": "1797897600000",
+     "instId": "SOL-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0000521895037598"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0000056010806252",
+     "fundingTime": "1797868800000",
+     "instId": "SOL-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0000056010806252"
+    },
     {
      "formulaType": "withRate",
      "fundingRate": "0.0000791099313814",
@@ -29464,204 +29158,6 @@
      "instType": "SWAP",
      "method": "current_period",
      "realizedRate": "0.0000002471102046"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1790064000000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1790035200000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000223816216074",
-     "fundingTime": "1790006400000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000223816216074"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789977600000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789948800000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789920000000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789891200000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789862400000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789833600000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789804800000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789776000000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789747200000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789718400000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000694471141241",
-     "fundingTime": "1789689600000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000694471141241"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000494811926952",
-     "fundingTime": "1789660800000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000494811926952"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000316578410474",
-     "fundingTime": "1789632000000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000316578410474"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000386152468738",
-     "fundingTime": "1789603200000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000386152468738"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.0000149167885747",
-     "fundingTime": "1789574400000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.0000149167885747"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.0000054604079664",
-     "fundingTime": "1789545600000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.0000054604079664"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.0000588701389294",
-     "fundingTime": "1789516800000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.0000588701389294"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.000039696202999",
-     "fundingTime": "1789488000000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.000039696202999"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.0000070853844611",
-     "fundingTime": "1789459200000",
-     "instId": "SOL-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.0000070853844611"
     }
    ]
   },
@@ -29670,9 +29166,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=SOL&period=1D",
    "data": [
     [
+     "1797868800000",
+     "193605750.0828",
+     "544502382.8427"
+    ],
+    [
      "1797782400000",
-     "193372540.8182",
-     "550968391.061"
+     "194948542.1525",
+     "663562500.9213"
     ],
     [
      "1797696000000",
@@ -30563,11 +30064,6 @@
      "1782403200000",
      "224404568.2284",
      "1366332422.911"
-    ],
-    [
-     "1782316800000",
-     "235500986.0304",
-     "758372778.2219"
     ]
    ]
   },
@@ -30576,8 +30072,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio?ccy=SOL&period=1D",
    "data": [
     [
+     "1797868800000",
+     "3.3"
+    ],
+    [
      "1797782400000",
-     "3.01"
+     "3.14"
     ],
     [
      "1797696000000",
@@ -31290,10 +30790,6 @@
     [
      "1782403200000",
      "2.84"
-    ],
-    [
-     "1782316800000",
-     "2.61"
     ]
    ]
   },
@@ -31302,9 +30798,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=SOL&instType=CONTRACTS&period=1D",
    "data": [
     [
+     "1797868800000",
+     "279095869.9226",
+     "258203036.1855"
+    ],
+    [
      "1797782400000",
-     "275894251.8694",
-     "266442808.2107"
+     "336835923.4278",
+     "326726577.4935"
     ],
     [
      "1797696000000",
@@ -31655,11 +31156,6 @@
      "1791734400000",
      "199543742.9018",
      "214405169.2549"
-    ],
-    [
-     "1791648000000",
-     "196600551.3875",
-     "200517280.5121"
     ]
    ]
   }
@@ -31670,15 +31166,26 @@
    "url": "https://www.okx.com/api/v5/market/history-candles?instId=XRP-USDT-SWAP&bar=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "0.7539",
+     "0.7593",
+     "0.7366",
+     "0.7405",
+     "1272095.89",
+     "127209589",
+     "94900603.2117",
+     "0"
+    ],
+    [
      "1797811200000",
      "0.7778",
      "0.7783",
-     "0.7505",
-     "0.7533",
-     "1057288.68",
-     "105728868",
-     "80754809.575",
-     "0"
+     "0.743",
+     "0.7539",
+     "2197590.13",
+     "219759013",
+     "166268439.3363",
+     "1"
     ],
     [
      "1797724800000",
@@ -36057,17 +35564,6 @@
      "204905858",
      "446311521.5368",
      "1"
-    ],
-    [
-     "1763337600000",
-     "2.2137",
-     "2.306",
-     "2.1132",
-     "2.1625",
-     "2420992.61",
-     "242099261",
-     "535078255.6445",
-     "1"
     ]
    ]
   },
@@ -36076,10 +35572,16 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=XRP-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "815586.589999999991",
+     "81558658.9999999991",
+     "60443122.18489999933301"
+    ],
+    [
      "1797811200000",
-     "824879.619999999836",
-     "82487961.9999999836",
-     "62138181.77459998764588"
+     "822664.18999999986",
+     "82266418.999999986",
+     "62004200.0002999894482"
     ],
     [
      "1797724800000",
@@ -36668,12 +36170,6 @@
      "752046.319999999826",
      "75204631.9999999826",
      "106978589.0199999752485"
-    ],
-    [
-     "1789257600000",
-     "716642.359999999804",
-     "71664235.9999999804",
-     "96037242.66359997373404"
     ]
    ]
   },
@@ -36682,8 +36178,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio-contract?instId=XRP-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "2.1624365482233503"
+    ],
+    [
      "1797811200000",
-     "2.1002066115702479"
+     "2.0977822580645161"
     ],
     [
      "1797724800000",
@@ -37076,10 +36576,6 @@
     [
      "1789344000000",
      "2.0360079387581514"
-    ],
-    [
-     "1789257600000",
-     "2.8884328358208955"
     ]
    ]
   },
@@ -37088,9 +36584,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=XRP-USDT-SWAP&period=1Dutc&unit=2&limit=100",
    "data": [
     [
+     "1797897600000",
+     "52885980.4995000003083",
+     "41925697.9808999999805"
+    ],
+    [
      "1797811200000",
-     "43824216.1090000003053",
-     "36615606.7050000002271"
+     "87325217.3273000006532",
+     "78943222.0090000002278"
     ],
     [
      "1797724800000",
@@ -37581,11 +37082,6 @@
      "1789344000000",
      "320481723.899599999005",
      "328615472.6382999994557"
-    ],
-    [
-     "1789257600000",
-     "96749367.3991000002474",
-     "88942501.28290000050057"
     ]
    ]
   },
@@ -37593,6 +37089,33 @@
    "ok": true,
    "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=XRP-USDT-SWAP&limit=100",
    "data": [
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.000012424960255",
+     "fundingTime": "1797926400000",
+     "instId": "XRP-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.000012424960255"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0000069063479058",
+     "fundingTime": "1797897600000",
+     "instId": "XRP-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0000069063479058"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0000029224170374",
+     "fundingTime": "1797868800000",
+     "instId": "XRP-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0000029224170374"
+    },
     {
      "formulaType": "withRate",
      "fundingRate": "0.0000300141939858",
@@ -40022,204 +39545,6 @@
      "instType": "SWAP",
      "method": "current_period",
      "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1790064000000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1790035200000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1790006400000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789977600000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789948800000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000176396613541",
-     "fundingTime": "1789920000000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000176396613541"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789891200000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789862400000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789833600000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789804800000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789776000000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789747200000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000846843512267",
-     "fundingTime": "1789718400000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000846843512267"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.000002553299683",
-     "fundingTime": "1789689600000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.000002553299683"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000103775145196",
-     "fundingTime": "1789660800000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000103775145196"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000666254470624",
-     "fundingTime": "1789632000000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000666254470624"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.000008316514484",
-     "fundingTime": "1789603200000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.000008316514484"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000326013140219",
-     "fundingTime": "1789574400000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000326013140219"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.0000272353600162",
-     "fundingTime": "1789545600000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.0000272353600162"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000302425028129",
-     "fundingTime": "1789516800000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000302425028129"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000582717084921",
-     "fundingTime": "1789488000000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000582717084921"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789459200000",
-     "instId": "XRP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
     }
    ]
   },
@@ -40228,9 +39553,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=XRP&period=1D",
    "data": [
     [
+     "1797868800000",
+     "72749714.2875",
+     "155008516.7884"
+    ],
+    [
      "1797782400000",
-     "75592543.0924",
-     "126126504.5662"
+     "74408225.0628",
+     "163058857.5083"
     ],
     [
      "1797696000000",
@@ -41121,11 +40451,6 @@
      "1782403200000",
      "94727415.1962",
      "218177409.0309"
-    ],
-    [
-     "1782316800000",
-     "98926850.1952",
-     "167666976.9723"
     ]
    ]
   },
@@ -41134,8 +40459,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio?ccy=XRP&period=1D",
    "data": [
     [
+     "1797868800000",
+     "2.39"
+    ],
+    [
      "1797782400000",
-     "2.37"
+     "2.36"
     ],
     [
      "1797696000000",
@@ -41848,10 +41177,6 @@
     [
      "1782403200000",
      "2.68"
-    ],
-    [
-     "1782316800000",
-     "2.78"
     ]
    ]
   },
@@ -41860,9 +41185,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=XRP&instType=CONTRACTS&period=1D",
    "data": [
     [
+     "1797868800000",
+     "82108584.1993",
+     "72901853.6235"
+    ],
+    [
      "1797782400000",
-     "65433761.6689",
-     "59280596.3677"
+     "86523872.1827",
+     "76534985.3256"
     ],
     [
      "1797696000000",
@@ -42213,11 +41543,6 @@
      "1791734400000",
      "57495561.3934",
      "59239430.2637"
-    ],
-    [
-     "1791648000000",
-     "61603696.1933",
-     "70392779.9524"
     ]
    ]
   }
@@ -42228,15 +41553,26 @@
    "url": "https://www.okx.com/api/v5/market/history-candles?instId=DOGE-USDT-SWAP&bar=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "0.04773",
+     "0.04823",
+     "0.04664",
+     "0.04737",
+     "1746959.62",
+     "1746959620",
+     "82912325.5225",
+     "0"
+    ],
+    [
      "1797811200000",
      "0.04881",
      "0.04886",
-     "0.04759",
-     "0.04767",
-     "1405051.15",
-     "1405051150",
-     "67587497.2012",
-     "0"
+     "0.0469",
+     "0.04772",
+     "2419729.88",
+     "2419729880",
+     "115913865.2482",
+     "1"
     ],
     [
      "1797724800000",
@@ -46615,17 +45951,6 @@
      "4329937110",
      "676142797.0113",
      "1"
-    ],
-    [
-     "1763337600000",
-     "0.15849",
-     "0.16509",
-     "0.15055",
-     "0.15205",
-     "5049692.86",
-     "5049692860",
-     "798172205.9544",
-     "1"
     ]
    ]
   },
@@ -46634,10 +45959,16 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=DOGE-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "855992.5599999995",
+     "855992559.9999995",
+     "40531247.715999976325"
+    ],
+    [
      "1797811200000",
-     "855670.039999999764",
-     "855670039.999999764",
-     "40832574.30879998873808"
+     "827544.73999999953",
+     "827544739.99999953",
+     "39490434.9927999775716"
     ],
     [
      "1797724800000",
@@ -47226,12 +46557,6 @@
      "1012874.90999999957",
      "1012874909.99999957",
      "84676342.475999964052"
-    ],
-    [
-     "1789257600000",
-     "1077529.41999999991",
-     "1077529419.99999991",
-     "88745323.0311999925876"
     ]
    ]
   },
@@ -47240,8 +46565,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio-contract?instId=DOGE-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "2.6887149028077754"
+    ],
+    [
      "1797811200000",
-     "2.6035069353572363"
+     "2.7335164835164835"
     ],
     [
      "1797724800000",
@@ -47634,10 +46963,6 @@
     [
      "1789344000000",
      "4.2160258291752275"
-    ],
-    [
-     "1789257600000",
-     "4.5633504687027517"
     ]
    ]
   },
@@ -47646,9 +46971,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=DOGE-USDT-SWAP&period=1Dutc&unit=2&limit=100",
    "data": [
     [
+     "1797897600000",
+     "41480187.5767000001682",
+     "40658745.2469000004667"
+    ],
+    [
      "1797811200000",
-     "34934678.9878000000769",
-     "31990583.2566000002385"
+     "59462962.2890000001361",
+     "56450902.95920000056157"
     ],
     [
      "1797724800000",
@@ -48139,11 +47469,6 @@
      "1789344000000",
      "125483643.2017999999442",
      "128068530.6870000002337"
-    ],
-    [
-     "1789257600000",
-     "78940470.43400000065872",
-     "71424724.3739999995313"
     ]
    ]
   },
@@ -48151,6 +47476,33 @@
    "ok": true,
    "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=DOGE-USDT-SWAP&limit=100",
    "data": [
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0000053802137875",
+     "fundingTime": "1797926400000",
+     "instId": "DOGE-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0000053802137875"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "-0.0000130120371309",
+     "fundingTime": "1797897600000",
+     "instId": "DOGE-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "-0.0000130120371309"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.000024376430683",
+     "fundingTime": "1797868800000",
+     "instId": "DOGE-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.000024376430683"
+    },
     {
      "formulaType": "withRate",
      "fundingRate": "0.0000959742361548",
@@ -50580,195 +49932,6 @@
      "instType": "SWAP",
      "method": "current_period",
      "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1790064000000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1790035200000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1790006400000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789977600000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789948800000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000177342175103",
-     "fundingTime": "1789920000000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000177342175103"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789891200000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789862400000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789833600000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789804800000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789776000000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789747200000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0001",
-     "fundingTime": "1789718400000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0001"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000855224438777",
-     "fundingTime": "1789689600000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000855224438777"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000589416256337",
-     "fundingTime": "1789660800000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000589416256337"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000398118222241",
-     "fundingTime": "1789632000000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000398118222241"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000278386909816",
-     "fundingTime": "1789603200000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000278386909816"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000046524458474",
-     "fundingTime": "1789574400000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000046524458474"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000672463363582",
-     "fundingTime": "1789545600000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000672463363582"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000830045279551",
-     "fundingTime": "1789516800000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000830045279551"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000171300600216",
-     "fundingTime": "1789488000000",
-     "instId": "DOGE-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000171300600216"
     }
    ]
   },
@@ -50777,9 +49940,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=DOGE&period=1D",
    "data": [
     [
+     "1797868800000",
+     "55139290.6184",
+     "116838449.0598"
+    ],
+    [
      "1797782400000",
-     "55495293.8686",
-     "111171131.8485"
+     "54696935.5204",
+     "132279169.333"
     ],
     [
      "1797696000000",
@@ -51670,11 +50838,6 @@
      "1782403200000",
      "77135381.9088",
      "398524993.0914"
-    ],
-    [
-     "1782316800000",
-     "90198959.1975",
-     "287153811.5882"
     ]
    ]
   },
@@ -51683,8 +50846,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio?ccy=DOGE&period=1D",
    "data": [
     [
+     "1797868800000",
+     "2.81"
+    ],
+    [
      "1797782400000",
-     "2.68"
+     "2.73"
     ],
     [
      "1797696000000",
@@ -52397,10 +51564,6 @@
     [
      "1782403200000",
      "4.1"
-    ],
-    [
-     "1782316800000",
-     "4.49"
     ]
    ]
   },
@@ -52409,9 +51572,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=DOGE&instType=CONTRACTS&period=1D",
    "data": [
     [
+     "1797868800000",
+     "58010375.1486",
+     "57187551.6854"
+    ],
+    [
      "1797782400000",
-     "58493477.4266",
-     "53423600.3578"
+     "68955287.9409",
+     "63323881.3921"
     ],
     [
      "1797696000000",
@@ -52762,11 +51930,6 @@
      "1791734400000",
      "58004727.384",
      "58763876.7408"
-    ],
-    [
-     "1791648000000",
-     "65681116.5202",
-     "67778164.937"
     ]
    ]
   }
@@ -52777,15 +51940,26 @@
    "url": "https://www.okx.com/api/v5/market/history-candles?instId=PUMP-USDT-SWAP&bar=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "0.002593",
+     "0.002646",
+     "0.002557",
+     "0.002569",
+     "4828028",
+     "4828028000",
+     "12565830.171",
+     "0"
+    ],
+    [
      "1797811200000",
      "0.002802",
      "0.002802",
-     "0.002687",
-     "0.002687",
-     "5014512",
-     "5014512000",
-     "13799747.721",
-     "0"
+     "0.002582",
+     "0.002593",
+     "8815806",
+     "8815806000",
+     "23823366.604",
+     "1"
     ],
     [
      "1797724800000",
@@ -57164,17 +56338,6 @@
      "51640132000",
      "155862689.515",
      "1"
-    ],
-    [
-     "1763337600000",
-     "0.003419",
-     "0.003481",
-     "0.002855",
-     "0.002889",
-     "63937155",
-     "63937155000",
-     "201100276.071",
-     "1"
     ]
    ]
   },
@@ -57183,10 +56346,16 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=PUMP-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "4325335",
+     "4325335000",
+     "11085833.605"
+    ],
+    [
      "1797811200000",
-     "5106077",
-     "5106077000",
-     "13760877.515"
+     "4449880",
+     "4449880000",
+     "11538538.84"
     ],
     [
      "1797724800000",
@@ -57775,12 +56944,6 @@
      "5601889",
      "5601889000",
      "20648562.854"
-    ],
-    [
-     "1789257600000",
-     "5837268",
-     "5837268000",
-     "20255319.96"
     ]
    ]
   },
@@ -57789,8 +56952,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio-contract?instId=PUMP-USDT-SWAP&period=1Dutc&limit=100",
    "data": [
     [
+     "1797897600000",
+     "2.6214833759590793"
+    ],
+    [
      "1797811200000",
-     "2.3064894448788116"
+     "2.4785831960461285"
     ],
     [
      "1797724800000",
@@ -58183,10 +57350,6 @@
     [
      "1789344000000",
      "1.478082992402104"
-    ],
-    [
-     "1789257600000",
-     "1.5968858131487889"
     ]
    ]
   },
@@ -58195,9 +57358,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=PUMP-USDT-SWAP&period=1Dutc&unit=2&limit=100",
    "data": [
     [
+     "1797897600000",
+     "6270856.50600000005929",
+     "0"
+    ],
+    [
      "1797811200000",
-     "7709222.27200000003803",
-     "5945907.1999999999899"
+     "12599449.0060000000747",
+     "11223917.59800000002548"
     ],
     [
      "1797724800000",
@@ -58688,11 +57856,6 @@
      "1789344000000",
      "40239254.59600000000809",
      "39605822.4169999999703"
-    ],
-    [
-     "1789257600000",
-     "53556509.98700000008331",
-     "49475097.8339999999801"
     ]
    ]
   },
@@ -58700,6 +57863,33 @@
    "ok": true,
    "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=PUMP-USDT-SWAP&limit=100",
    "data": [
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0000826901160553",
+     "fundingTime": "1797926400000",
+     "instId": "PUMP-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0000826901160553"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0001",
+     "fundingTime": "1797897600000",
+     "instId": "PUMP-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0001"
+    },
+    {
+     "formulaType": "withRate",
+     "fundingRate": "0.0001",
+     "fundingTime": "1797868800000",
+     "instId": "PUMP-USDT-SWAP",
+     "instType": "SWAP",
+     "method": "current_period",
+     "realizedRate": "0.0001"
+    },
     {
      "formulaType": "withRate",
      "fundingRate": "0.0001",
@@ -61840,393 +61030,6 @@
      "instType": "SWAP",
      "method": "current_period",
      "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1790064000000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1790049600000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000149736778332",
-     "fundingTime": "1790035200000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000149736778332"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000390999121852",
-     "fundingTime": "1790020800000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000390999121852"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.0000204812348919",
-     "fundingTime": "1790006400000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.0000204812348919"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000049626178137",
-     "fundingTime": "1789992000000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000049626178137"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789977600000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789963200000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789948800000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789934400000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000434072935693",
-     "fundingTime": "1789920000000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000434072935693"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789905600000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789891200000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789876800000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789862400000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789848000000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789833600000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789819200000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789804800000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789790400000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789776000000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789761600000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789747200000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000214282761157",
-     "fundingTime": "1789732800000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000214282761157"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000401980633253",
-     "fundingTime": "1789718400000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000401980633253"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789704000000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789689600000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789675200000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000291105547716",
-     "fundingTime": "1789660800000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000291105547716"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000143809484853",
-     "fundingTime": "1789646400000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000143809484853"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000173373932188",
-     "fundingTime": "1789632000000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000173373932188"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.000042131447018",
-     "fundingTime": "1789617600000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.000042131447018"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000484220537835",
-     "fundingTime": "1789603200000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000484220537835"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.0000226206725909",
-     "fundingTime": "1789588800000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.0000226206725909"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789574400000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.000035536933774",
-     "fundingTime": "1789560000000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.000035536933774"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "-0.000041389354871",
-     "fundingTime": "1789545600000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "-0.000041389354871"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789531200000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789516800000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789502400000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789488000000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.0000399672838857",
-     "fundingTime": "1789473600000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.0000399672838857"
-    },
-    {
-     "formulaType": "withRate",
-     "fundingRate": "0.00005",
-     "fundingTime": "1789459200000",
-     "instId": "PUMP-USDT-SWAP",
-     "instType": "SWAP",
-     "method": "current_period",
-     "realizedRate": "0.00005"
     }
    ]
   },
@@ -62235,9 +61038,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=PUMP&period=1D",
    "data": [
     [
+     "1797868800000",
+     "11898082.263",
+     "18782000.89"
+    ],
+    [
      "1797782400000",
-     "14543755.42",
-     "21442694.603"
+     "13172585.673",
+     "25877244.666"
     ],
     [
      "1797696000000",
@@ -63128,11 +61936,6 @@
      "1782403200000",
      "7872234.643",
      "46297946.596"
-    ],
-    [
-     "1782316800000",
-     "7147579.762",
-     "27698870.587"
     ]
    ]
   },
@@ -63141,8 +61944,12 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio?ccy=PUMP&period=1D",
    "data": [
     [
+     "1797868800000",
+     "2.7"
+    ],
+    [
      "1797782400000",
-     "2.38"
+     "2.47"
     ],
     [
      "1797696000000",
@@ -63855,10 +62662,6 @@
     [
      "1782403200000",
      "2.27"
-    ],
-    [
-     "1782316800000",
-     "2.57"
     ]
    ]
   },
@@ -63867,9 +62670,14 @@
    "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=PUMP&instType=CONTRACTS&period=1D",
    "data": [
     [
+     "1797868800000",
+     "9358988.123",
+     "9423603.854"
+    ],
+    [
      "1797782400000",
-     "10850150.768",
-     "9103500.283"
+     "14096524.96",
+     "11780719.706"
     ],
     [
      "1797696000000",
@@ -64220,11 +63028,6 @@
      "1791734400000",
      "53591966.149",
      "53527302.03"
-    ],
-    [
-     "1791648000000",
-     "67026590.86",
-     "63155360.414"
     ]
    ]
   }

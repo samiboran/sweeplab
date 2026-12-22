@@ -1,21 +1,21 @@
 {
- "date": "2026-12-20",
- "built_utc": "2026-12-21T13:42:50+00:00",
+ "date": "2026-12-21",
+ "built_utc": "2026-12-22T13:01:02+00:00",
  "layers": {
   "regime": {
    "name": "Rejim",
-   "status": "yellow",
+   "status": "green",
    "alarms": 0
   },
   "risk": {
    "name": "Risk iştahı",
-   "status": "green",
+   "status": "yellow",
    "alarms": 0
   },
   "pos": {
    "name": "Pozisyon",
-   "status": "green",
-   "alarms": 0
+   "status": "red",
+   "alarms": 2
   },
   "macro": {
    "name": "Altın & Makro",
@@ -24,51 +24,68 @@
   },
   "corr": {
    "name": "Korelasyonlar",
-   "status": "green",
-   "alarms": 0
+   "status": "red",
+   "alarms": 1
   }
  },
- "alarms": [],
+ "alarms": [
+  {
+   "layer": "corr",
+   "rule": "z",
+   "text": "ETH–Altın 30 günlük ortalamasından 2.2 std düşük (0.24)"
+  },
+  {
+   "layer": "pos",
+   "rule": "ls",
+   "text": "BTC long/short hesap oranı 2.71 (>2.5): kalabalık long'da"
+  },
+  {
+   "layer": "pos",
+   "rule": "ls",
+   "text": "ETH long/short hesap oranı 2.70 (>2.5): kalabalık long'da"
+  }
+ ],
  "indicators": {
   "netliq": {
    "layer": "regime",
    "label": "Net likidite",
-   "value": null,
-   "display": "–",
-   "z": null,
-   "asof": null
+   "value": 5890132.0,
+   "display": "5.89 T$",
+   "z": 1.42,
+   "asof": "2026-12-16",
+   "wk_chg": 14.8
   },
   "real10y": {
    "layer": "regime",
    "label": "Reel faiz (10y)",
-   "value": null,
-   "display": "–",
-   "z": null,
-   "asof": null
+   "value": 2.84,
+   "display": "%2.84",
+   "z": 0.28,
+   "asof": "2026-12-18"
   },
   "dxy": {
    "layer": "regime",
    "label": "DXY",
-   "value": 106.290001,
-   "display": "106.29",
-   "z": 1.51,
-   "asof": "2026-12-18"
+   "value": 106.160004,
+   "display": "106.16",
+   "z": 1.27,
+   "asof": "2026-12-21"
   },
   "stables": {
    "layer": "regime",
    "label": "Stablecoin arzı",
-   "value": 279004693427.0,
-   "display": "279.0 B$",
-   "z": -1.35,
-   "asof": "2026-12-20"
+   "value": 279076667504.0,
+   "display": "279.1 B$",
+   "z": -1.2,
+   "asof": "2026-12-21"
   },
   "gold": {
    "layer": "macro",
    "label": "Altın",
-   "value": 3677.899902,
-   "display": "3,678",
-   "z": -0.07,
-   "asof": "2026-12-18"
+   "value": 3635.899902,
+   "display": "3,636",
+   "z": -0.64,
+   "asof": "2026-12-21"
   },
   "gold_cot": {
    "layer": "macro",
@@ -89,104 +106,104 @@
   "wti": {
    "layer": "macro",
    "label": "WTI",
-   "value": 81.25,
-   "display": "81.25",
-   "z": -0.19,
-   "asof": "2026-12-18"
+   "value": 81.940002,
+   "display": "81.94",
+   "z": 0.09,
+   "asof": "2026-12-21"
   },
   "brent": {
    "layer": "macro",
    "label": "Brent",
-   "value": 90.019997,
-   "display": "90.02",
-   "z": -0.21,
-   "asof": "2026-12-18"
+   "value": 90.610001,
+   "display": "90.61",
+   "z": -0.03,
+   "asof": "2026-12-21"
   },
   "spx": {
    "layer": "risk",
    "label": "S&P 500",
-   "value": null,
-   "display": "–",
-   "z": null,
-   "asof": null
+   "value": 7301.33,
+   "display": "7,301",
+   "z": 0.64,
+   "asof": "2026-12-18"
   },
   "ndx": {
    "layer": "risk",
    "label": "Nasdaq",
-   "value": null,
-   "display": "–",
-   "z": null,
-   "asof": null
+   "value": 25017.28,
+   "display": "25,017",
+   "z": 1.62,
+   "asof": "2026-12-21"
   },
   "vix": {
    "layer": "risk",
    "label": "VIX",
-   "value": null,
-   "display": "–",
-   "z": null,
-   "asof": null
+   "value": 17.39,
+   "display": "17.39",
+   "z": -1.36,
+   "asof": "2026-12-18"
   },
   "hy": {
    "layer": "risk",
    "label": "HY spread",
-   "value": null,
-   "display": "–",
-   "z": null,
-   "asof": null
+   "value": 3.65,
+   "display": "%3.65",
+   "z": -0.26,
+   "asof": "2026-12-18"
   },
   "btc_oi": {
    "layer": "pos",
    "label": "BTC açık poz. (coin)",
-   "value": 30259.377,
-   "display": "30.3K",
-   "z": -1.08,
-   "asof": "2026-12-20",
-   "chg24": 1.54,
-   "chg24_usd": -3.11,
-   "usd": 1405048781.929505
+   "value": 31274.9615,
+   "display": "31.3K",
+   "z": -0.39,
+   "asof": "2026-12-21",
+   "chg24": -1.41,
+   "chg24_usd": -0.95,
+   "usd": 1407560917.269006
   },
   "eth_oi": {
    "layer": "pos",
    "label": "ETH açık poz. (coin)",
-   "value": 687151.964,
-   "display": "687.2K",
-   "z": 0.43,
-   "asof": "2026-12-20",
-   "chg24": 0.36,
-   "chg24_usd": -4.95,
-   "usd": 1058983634.759682
+   "value": 663413.575,
+   "display": "663.4K",
+   "z": -0.51,
+   "asof": "2026-12-21",
+   "chg24": -2.31,
+   "chg24_usd": -3.82,
+   "usd": 986223986.459252
   },
   "btc_fund": {
    "layer": "pos",
    "label": "BTC funding",
-   "value": 0.009468,
-   "display": "%0.009",
-   "z": 0.34,
-   "asof": "2026-12-20"
+   "value": 0.004424,
+   "display": "%0.004",
+   "z": -0.28,
+   "asof": "2026-12-21"
   },
   "eth_fund": {
    "layer": "pos",
    "label": "ETH funding",
-   "value": 0.00427,
-   "display": "%0.004",
-   "z": 0.03,
-   "asof": "2026-12-20"
+   "value": 0.008469,
+   "display": "%0.008",
+   "z": 0.44,
+   "asof": "2026-12-21"
   },
   "btc_ls": {
    "layer": "pos",
    "label": "BTC L/S",
-   "value": 2.086435,
-   "display": "2.09",
-   "z": -0.53,
-   "asof": "2026-12-20"
+   "value": 2.713125,
+   "display": "2.71",
+   "z": 0.65,
+   "asof": "2026-12-21"
   },
   "eth_ls": {
    "layer": "pos",
    "label": "ETH L/S",
-   "value": 2.013418,
-   "display": "2.01",
-   "z": -1.28,
-   "asof": "2026-12-20"
+   "value": 2.699383,
+   "display": "2.70",
+   "z": -0.36,
+   "asof": "2026-12-21"
   },
   "btc_cot": {
    "layer": "pos",
@@ -199,60 +216,60 @@
   "btc_spx": {
    "layer": "corr",
    "label": "BTC–S&P",
-   "value": null,
-   "display": "–",
-   "z": null,
-   "asof": "2026-12-20",
-   "corr7": null
+   "value": 0.499511,
+   "display": "0.50",
+   "z": -0.59,
+   "asof": "2026-12-21",
+   "corr7": 0.92
   },
   "btc_ndx": {
    "layer": "corr",
    "label": "BTC–Nasdaq",
-   "value": null,
-   "display": "–",
-   "z": null,
-   "asof": "2026-12-20",
-   "corr7": null
+   "value": 0.500935,
+   "display": "0.50",
+   "z": -0.63,
+   "asof": "2026-12-21",
+   "corr7": 0.91
   },
   "btc_dxy": {
    "layer": "corr",
    "label": "BTC–DXY",
-   "value": -0.102412,
-   "display": "-0.10",
-   "z": -0.91,
-   "asof": "2026-12-20",
-   "corr7": -0.2
+   "value": -0.12217,
+   "display": "-0.12",
+   "z": -1.07,
+   "asof": "2026-12-21",
+   "corr7": -0.15
   },
   "btc_eth": {
    "layer": "corr",
    "label": "BTC–ETH",
-   "value": 0.87261,
-   "display": "0.87",
-   "z": -0.62,
-   "asof": "2026-12-20",
-   "corr7": 0.87
+   "value": 0.878691,
+   "display": "0.88",
+   "z": -0.43,
+   "asof": "2026-12-21",
+   "corr7": 0.89
   },
   "btc_gold": {
    "layer": "corr",
    "label": "BTC–Altın",
-   "value": 0.104567,
-   "display": "0.10",
-   "z": -0.93,
-   "asof": "2026-12-20",
-   "corr7": 0.09
+   "value": 0.023005,
+   "display": "0.02",
+   "z": -1.22,
+   "asof": "2026-12-21",
+   "corr7": 0.12
   },
   "eth_gold": {
    "layer": "corr",
    "label": "ETH–Altın",
-   "value": 0.377116,
-   "display": "0.38",
-   "z": -0.59,
-   "asof": "2026-12-20",
-   "corr7": 0.47
+   "value": 0.239398,
+   "display": "0.24",
+   "z": -2.18,
+   "asof": "2026-12-21",
+   "corr7": 0.49
   }
  },
  "macro_ctx": {
-  "gold_from_high_pct": -21.710161,
+  "gold_from_high_pct": -22.604197,
   "gold_high120_date": "2026-08-24",
   "gold_src": "Altın vadeli (COMEX, GC=F)",
   "cot_gold_mm_net_wk_chg": 8059.0,
@@ -262,164 +279,167 @@
   "btc": {
    "trend": "ayi",
    "trend_text": "Ayı",
-   "dist200_pct": -32.56,
-   "ma50": 59642.59,
-   "ma200": 68835.62,
-   "close": 46421.0,
-   "flow": "temizlik",
-   "flow_text": "Temizlik (fiyat↓ OI↓)",
-   "crowded_long": false,
+   "dist200_pct": -34.5,
+   "ma50": 58976.98,
+   "ma200": 68741.52,
+   "close": 45028.1,
+   "flow": "yeni_short",
+   "flow_text": "Yeni short (fiyat↓ OI↑)",
+   "crowded_long": true,
    "crowded_short": false,
-   "reading": "pozisyonlanma dengeli"
+   "reading": "long kalabalığı → çöküş riski"
   },
   "eth": {
    "trend": "ayi",
    "trend_text": "Ayı",
-   "dist200_pct": -24.42,
-   "ma50": 1738.89,
-   "ma200": 2038.85,
-   "close": 1540.96,
+   "dist200_pct": -27.03,
+   "ma50": 1723.14,
+   "ma200": 2037.43,
+   "close": 1486.77,
    "flow": "temizlik",
    "flow_text": "Temizlik (fiyat↓ OI↓)",
-   "crowded_long": false,
+   "crowded_long": true,
    "crowded_short": false,
-   "reading": "pozisyonlanma dengeli"
+   "reading": "long kalabalığı → çöküş riski"
   }
  },
  "watch": {
   "sol": {
-   "close": 59.46,
-   "chg_pct": -1.343952,
-   "oi_coin": 2662973.56,
-   "oi_usd": 162142240.3200002,
-   "oi_z": -0.57,
-   "oi24": 0.22,
-   "oi24_usd": -5.85,
+   "close": 58.01,
+   "chg_pct": -2.438614,
+   "oi_coin": 2822309.14,
+   "oi_usd": 161188025.73160014,
+   "oi_z": 0.51,
+   "oi24": -0.11,
+   "oi24_usd": -0.72,
    "oi_mcap_pct": 0.47,
-   "funding": 0.01585,
-   "ls": 2.771801,
-   "flow": "temizlik",
-   "flow_text": "Temizlik (fiyat↓ OI↓)",
+   "funding": 0.01369,
+   "ls": 3.177146,
+   "flow": "yeni_short",
+   "flow_text": "Yeni short (fiyat↓ OI↑)",
    "alarms": [
-    "SOL long/short hesap oranı 2.77"
+    "SOL long/short hesap oranı 3.18"
    ]
   },
   "xrp": {
-   "close": 0.7779,
-   "chg_pct": -1.91653,
-   "oi_coin": 79578729.0,
-   "oi_usd": 62156013.06539998,
-   "oi_z": 1.01,
-   "oi24": -0.38,
-   "oi24_usd": -5.65,
+   "close": 0.7539,
+   "chg_pct": -3.085229,
+   "oi_coin": 82266419.0,
+   "oi_usd": 60414601.9029,
+   "oi_z": 1.25,
+   "oi24": -2.89,
+   "oi24_usd": -4.72,
    "oi_mcap_pct": 0.13,
-   "funding": 0.02053,
-   "ls": 2.078591,
-   "flow": "temizlik",
-   "flow_text": "Temizlik (fiyat↓ OI↓)",
+   "funding": 0.003984,
+   "ls": 2.097782,
+   "flow": "yeni_short",
+   "flow_text": "Yeni short (fiyat↓ OI↑)",
    "alarms": []
   },
   "doge": {
-   "close": 0.04881,
-   "chg_pct": -2.652573,
-   "oi_coin": 849328120.0,
-   "oi_usd": 40866067.29249999,
-   "oi_z": -0.41,
-   "oi24": -5.14,
-   "oi24_usd": -10.76,
+   "close": 0.04772,
+   "chg_pct": -2.233149,
+   "oi_coin": 827544740.0,
+   "oi_usd": 40531247.715999976,
+   "oi_z": -0.56,
+   "oi24": -0.86,
+   "oi24_usd": -1.69,
    "oi_mcap_pct": 0.54,
-   "funding": 0.03,
-   "ls": 2.634365,
+   "funding": 0.010734,
+   "ls": 2.733516,
    "flow": "temizlik",
    "flow_text": "Temizlik (fiyat↓ OI↓)",
    "alarms": [
-    "DOGE long/short hesap oranı 2.63"
+    "DOGE long/short hesap oranı 2.73"
    ]
   },
   "pump": {
-   "close": 0.002803,
-   "chg_pct": -3.311487,
-   "oi_coin": 5009061000.0,
-   "oi_usd": 13734169.432,
-   "oi_z": -0.74,
-   "oi24": 3.09,
-   "oi24_usd": -4.21,
-   "oi_mcap_pct": 1.47,
+   "close": 0.002593,
+   "chg_pct": -7.491973,
+   "oi_coin": 4449880000.0,
+   "oi_usd": 11084187.27,
+   "oi_z": -1.42,
+   "oi24": -15.58,
+   "oi24_usd": -20.22,
+   "oi_mcap_pct": 1.24,
    "funding": 0.03,
-   "ls": 2.262642,
-   "flow": "oi_sabit",
-   "flow_text": "OI sabit (fiyat oynadı, pozisyon değişmedi)",
-   "alarms": []
+   "ls": 2.478583,
+   "flow": "temizlik",
+   "flow_text": "Temizlik (fiyat↓ OI↓)",
+   "alarms": [
+    "PUMP açık pozisyon 24 saatte coin bazında %16 düştü"
+   ]
   }
  },
  "watch_alarms": [
-  "SOL long/short hesap oranı 2.77",
-  "DOGE long/short hesap oranı 2.63"
+  "SOL long/short hesap oranı 3.18",
+  "DOGE long/short hesap oranı 2.73",
+  "PUMP açık pozisyon 24 saatte coin bazında %16 düştü"
  ],
  "levels": {
   "btc": {
-   "close": 46421.0,
-   "ma50": 59642.59,
-   "ma200": 68835.62,
-   "d50_pct": -22.17,
-   "hi20": 61485.0,
+   "close": 45028.1,
+   "ma50": 58976.98,
+   "ma200": 68741.52,
+   "d50_pct": -23.65,
+   "hi20": 60728.6,
    "lo20": 40762.0,
-   "atr": 2457.79,
-   "atr_pct": 5.29,
-   "long_stop": 39533.1,
-   "short_stop": 62713.9,
-   "long_stop_pct": 14.84,
-   "short_stop_pct": 35.1,
-   "max_lev_long": 5,
+   "atr": 2394.69,
+   "atr_pct": 5.32,
+   "long_stop": 39564.66,
+   "short_stop": 61925.94,
+   "long_stop_pct": 12.13,
+   "short_stop_pct": 37.53,
+   "max_lev_long": 6,
    "max_lev_short": 2,
    "below_ma50_days": 10
   },
   "eth": {
-   "close": 1540.96,
-   "ma50": 1738.89,
-   "ma200": 2038.85,
-   "d50_pct": -11.38,
-   "hi20": 1726.39,
+   "close": 1486.77,
+   "ma50": 1723.14,
+   "ma200": 2037.43,
+   "d50_pct": -13.72,
+   "hi20": 1697.9,
    "lo20": 1242.15,
-   "atr": 88.9,
-   "atr_pct": 5.77,
-   "long_stop": 1197.7,
-   "short_stop": 1770.84,
-   "long_stop_pct": 22.28,
-   "short_stop_pct": 14.92,
-   "max_lev_long": 3,
-   "max_lev_short": 5,
+   "atr": 87.48,
+   "atr_pct": 5.88,
+   "long_stop": 1198.41,
+   "short_stop": 1741.64,
+   "long_stop_pct": 19.4,
+   "short_stop_pct": 17.14,
+   "max_lev_long": 4,
+   "max_lev_short": 4,
    "below_ma50_days": 10
   }
  },
  "stocks": {
   "SPCX": {
    "name": "SpaceX",
-   "date": "2026-12-18",
-   "close": 154.0,
-   "high": 156.97,
-   "low": 148.48,
-   "chg_pct": 1.04,
-   "ma20": 138.46,
+   "date": "2026-12-21",
+   "close": 151.77,
+   "high": 156.76,
+   "low": 150.83,
+   "chg_pct": -1.45,
+   "ma20": 139.66,
    "hi3m": 176.42,
    "lo3m": 112.93,
    "levels": [
     {
      "kind": "dip",
      "price": 150,
-     "dist_pct": -2.6,
-     "hit": true
+     "dist_pct": -1.2,
+     "hit": false
     },
     {
      "kind": "dip",
      "price": 135,
-     "dist_pct": -12.3,
+     "dist_pct": -11.0,
      "hit": false
     },
     {
      "kind": "breakout",
      "price": 180,
-     "dist_pct": 16.9,
+     "dist_pct": 18.6,
      "hit": false
     }
    ],
@@ -427,25 +447,25 @@
   },
   "PLUG": {
    "name": "Plug Power",
-   "date": "2026-12-18",
-   "close": 1.13,
-   "high": 1.13,
-   "low": 1.06,
-   "chg_pct": 5.61,
-   "ma20": 1.09,
-   "hi3m": 2.14,
+   "date": "2026-12-21",
+   "close": 1.12,
+   "high": 1.18,
+   "low": 1.11,
+   "chg_pct": -0.88,
+   "ma20": 1.1,
+   "hi3m": 2.13,
    "lo3m": 0.83,
    "levels": [],
    "notes": "Spekülatif (hidrojen). Bilanço kasım başı (tarih teyit edilecek). Seviyeler henüz belirlenmedi."
   },
   "EOSE": {
    "name": "Eos Energy",
-   "date": "2026-12-18",
-   "close": 1.48,
-   "high": 1.48,
-   "low": 1.25,
-   "chg_pct": 14.73,
-   "ma20": 1.44,
+   "date": "2026-12-21",
+   "close": 1.39,
+   "high": 1.6,
+   "low": 1.38,
+   "chg_pct": -6.08,
+   "ma20": 1.45,
    "hi3m": 4.35,
    "lo3m": 1.11,
    "levels": [],
@@ -453,25 +473,25 @@
   },
   "MRNA": {
    "name": "Moderna",
-   "date": "2026-12-18",
-   "close": 240.76,
-   "high": 247.88,
-   "low": 226.3,
-   "chg_pct": -0.53,
-   "ma20": 235.35,
+   "date": "2026-12-21",
+   "close": 245.66,
+   "high": 250.25,
+   "low": 232.51,
+   "chg_pct": 2.04,
+   "ma20": 237.88,
    "hi3m": 282.5,
-   "lo3m": 159.06,
+   "lo3m": 168.3,
    "levels": [],
    "notes": "15.10 228 kırılımı → 245'e çıktı, 23.10 stop 204 altında kapattı (200,10): kurulum bitti, plandan çıkarıldı."
   },
   "SHOP": {
    "name": "Shopify",
-   "date": "2026-12-18",
-   "close": 165.71,
-   "high": 171.3,
-   "low": 161.0,
-   "chg_pct": -0.55,
-   "ma20": 148.06,
+   "date": "2026-12-21",
+   "close": 173.65,
+   "high": 174.32,
+   "low": 164.28,
+   "chg_pct": 4.79,
+   "ma20": 150.56,
    "hi3m": 180.88,
    "lo3m": 122.83,
    "levels": [],
@@ -479,12 +499,12 @@
   },
   "PLTR": {
    "name": "Palantir",
-   "date": "2026-12-18",
-   "close": 204.26,
-   "high": 206.32,
-   "low": 194.15,
-   "chg_pct": 4.86,
-   "ma20": 176.96,
+   "date": "2026-12-21",
+   "close": 207.04,
+   "high": 210.97,
+   "low": 204.71,
+   "chg_pct": 1.36,
+   "ma20": 180.14,
    "hi3m": 212.94,
    "lo3m": 142.28,
    "levels": [],
@@ -492,19 +512,19 @@
   },
   "ZS": {
    "name": "Zscaler",
-   "date": "2026-12-18",
-   "close": 284.45,
-   "high": 293.5,
-   "low": 275.01,
-   "chg_pct": 5.78,
-   "ma20": 259.67,
+   "date": "2026-12-21",
+   "close": 286.19,
+   "high": 290.28,
+   "low": 279.37,
+   "chg_pct": 0.61,
+   "ma20": 264.23,
    "hi3m": 309.58,
    "lo3m": 180.47,
    "levels": [
     {
      "kind": "dip",
      "price": 218,
-     "dist_pct": -23.4,
+     "dist_pct": -23.8,
      "hit": false
     }
    ],
@@ -512,237 +532,235 @@
    "stop": 206
   }
  },
- "stock_alarms": [
-  "SpaceX (SPCX) alım seviyesine indi: 150 (gün dibi 148.48, kapanış 154.00). Planlı ekleme zamanı; tek seferde değil, parça parça."
- ],
+ "stock_alarms": [],
  "band_sweeps": [
-  {
-   "coin": "btc",
-   "side": "long",
-   "price": 45691.49,
-   "lev": 25,
-   "reclaimed": true,
-   "close": 46421.0
-  },
   {
    "coin": "eth",
    "side": "long",
-   "price": 1523.17,
+   "price": 1473.25,
    "lev": 25,
    "reclaimed": true,
-   "close": 1540.96
+   "close": 1486.77
+  },
+  {
+   "coin": "eth",
+   "side": "short",
+   "price": 1532.47,
+   "lev": 25,
+   "reclaimed": true,
+   "close": 1486.77
   },
   {
    "coin": "sol",
-   "side": "short",
-   "price": 61.34,
-   "lev": 10,
+   "side": "long",
+   "price": 56.98,
+   "lev": 25,
    "reclaimed": true,
-   "close": 59.46
+   "close": 58.01
   }
  ],
  "liq_map": {
-  "built_utc": "2026-12-21T13:36:04+00:00",
+  "built_utc": "2026-12-22T13:00:08+00:00",
   "coins": {
    "btc": {
-    "price": 44961.4,
+    "price": 45208.0,
     "long_bands": [
      {
-      "price": 43949.77,
-      "from": 43837.37,
-      "to": 44062.17,
-      "amt": 287.298,
-      "usd": 12917320,
-      "share_pct": 16.8,
-      "dist_pct": -2.25,
+      "price": 43964.78,
+      "from": 43851.76,
+      "to": 44077.8,
+      "amt": 195.345,
+      "usd": 8831157,
+      "share_pct": 13.6,
+      "dist_pct": -2.75,
       "lev": 25
      },
      {
-      "price": 41364.49,
-      "from": 41252.08,
-      "to": 41476.89,
-      "amt": 347.069,
-      "usd": 15604708,
-      "share_pct": 20.2,
-      "dist_pct": -8.0,
+      "price": 41365.32,
+      "from": 41252.3,
+      "to": 41478.34,
+      "amt": 235.985,
+      "usd": 10668410,
+      "share_pct": 16.5,
+      "dist_pct": -8.5,
       "lev": 10
      },
      {
-      "price": 40914.87,
-      "from": 40802.47,
-      "to": 41027.28,
-      "amt": 148.298,
-      "usd": 6667686,
-      "share_pct": 8.6,
-      "dist_pct": -9.0,
+      "price": 40913.24,
+      "from": 40800.22,
+      "to": 41026.26,
+      "amt": 175.816,
+      "usd": 7948290,
+      "share_pct": 12.3,
+      "dist_pct": -9.5,
       "lev": 10
      }
     ],
     "short_bands": [
      {
-      "price": 46647.45,
-      "from": 46535.05,
-      "to": 46759.86,
-      "amt": 242.709,
-      "usd": 10912536,
-      "share_pct": 13.8,
-      "dist_pct": 3.75,
+      "price": 46677.26,
+      "from": 46564.24,
+      "to": 46790.28,
+      "amt": 282.794,
+      "usd": 12784551,
+      "share_pct": 19.5,
+      "dist_pct": 3.25,
       "lev": 25
      },
      {
-      "price": 47209.47,
-      "from": 47097.07,
-      "to": 47321.87,
-      "amt": 287.298,
-      "usd": 12917320,
-      "share_pct": 16.4,
-      "dist_pct": 5.0,
+      "price": 47129.34,
+      "from": 47016.32,
+      "to": 47242.36,
+      "amt": 195.345,
+      "usd": 8831157,
+      "share_pct": 13.4,
+      "dist_pct": 4.25,
       "lev": 25
      },
      {
-      "price": 49907.15,
-      "from": 49794.75,
-      "to": 50019.56,
-      "amt": 335.301,
-      "usd": 15075602,
-      "share_pct": 19.1,
-      "dist_pct": 11.0,
+      "price": 49728.8,
+      "from": 49615.78,
+      "to": 49841.82,
+      "amt": 228.084,
+      "usd": 10311221,
+      "share_pct": 15.7,
+      "dist_pct": 10.0,
       "lev": 10
      }
     ],
     "error": null
    },
    "eth": {
-    "price": 1480.65,
+    "price": 1464.3,
     "long_bands": [
      {
-      "price": 1473.25,
-      "from": 1469.55,
-      "to": 1476.95,
-      "amt": 7979.668,
-      "usd": 11815095,
-      "share_pct": 18.0,
-      "dist_pct": -0.5,
+      "price": 1431.35,
+      "from": 1427.69,
+      "to": 1435.01,
+      "amt": 6326.968,
+      "usd": 9264579,
+      "share_pct": 17.8,
+      "dist_pct": -2.25,
+      "lev": 50
+     },
+     {
+      "price": 1405.73,
+      "from": 1402.07,
+      "to": 1409.39,
+      "amt": 9526.854,
+      "usd": 13950172,
+      "share_pct": 26.8,
+      "dist_pct": -4.0,
       "lev": 25
      },
      {
-      "price": 1428.83,
-      "from": 1425.13,
-      "to": 1432.53,
-      "amt": 5891.186,
-      "usd": 8722785,
-      "share_pct": 13.3,
-      "dist_pct": -3.5,
-      "lev": 25
-     },
-     {
-      "price": 1380.71,
-      "from": 1377.0,
-      "to": 1384.41,
-      "amt": 6802.789,
-      "usd": 10072550,
-      "share_pct": 15.4,
-      "dist_pct": -6.75,
+      "price": 1314.21,
+      "from": 1310.55,
+      "to": 1317.87,
+      "amt": 9428.985,
+      "usd": 13806863,
+      "share_pct": 26.6,
+      "dist_pct": -10.25,
       "lev": 10
      }
     ],
     "short_bands": [
      {
-      "price": 1532.47,
-      "from": 1528.77,
-      "to": 1536.17,
-      "amt": 5883.008,
-      "usd": 8710676,
-      "share_pct": 17.2,
-      "dist_pct": 3.5,
+      "price": 1577.78,
+      "from": 1574.12,
+      "to": 1581.44,
+      "amt": 1694.419,
+      "usd": 2481138,
+      "share_pct": 8.7,
+      "dist_pct": 7.75,
       "lev": 25
      },
      {
-      "price": 1602.8,
-      "from": 1599.1,
-      "to": 1606.51,
-      "amt": 5029.288,
-      "usd": 7446615,
-      "share_pct": 14.7,
-      "dist_pct": 8.25,
-      "lev": 25
+      "price": 1588.77,
+      "from": 1585.1,
+      "to": 1592.43,
+      "amt": 9428.985,
+      "usd": 13806863,
+      "share_pct": 48.6,
+      "dist_pct": 8.5,
+      "lev": 10
      },
      {
-      "price": 1625.01,
-      "from": 1621.31,
-      "to": 1628.72,
-      "amt": 6401.317,
-      "usd": 9478110,
-      "share_pct": 18.7,
-      "dist_pct": 9.75,
+      "price": 1603.41,
+      "from": 1599.75,
+      "to": 1607.07,
+      "amt": 2887.048,
+      "usd": 4227504,
+      "share_pct": 14.9,
+      "dist_pct": 9.5,
       "lev": 10
      }
     ],
     "error": null
    },
    "sol": {
-    "price": 57.56,
+    "price": 57.27,
     "long_bands": [
      {
-      "price": 56.98,
-      "from": 56.84,
-      "to": 57.13,
-      "amt": 40316.521,
-      "usd": 2320619,
-      "share_pct": 17.6,
-      "dist_pct": -1.01,
+      "price": 55.98,
+      "from": 55.84,
+      "to": 56.12,
+      "amt": 52496.177,
+      "usd": 3006456,
+      "share_pct": 24.5,
+      "dist_pct": -2.25,
       "lev": 25
      },
      {
-      "price": 53.53,
-      "from": 53.39,
-      "to": 53.67,
-      "amt": 39564.45,
-      "usd": 2277330,
-      "share_pct": 17.3,
-      "dist_pct": -7.0,
+      "price": 53.55,
+      "from": 53.4,
+      "to": 53.69,
+      "amt": 29491.417,
+      "usd": 1688973,
+      "share_pct": 13.8,
+      "dist_pct": -6.5,
       "lev": 10
      },
      {
-      "price": 52.24,
-      "from": 52.09,
-      "to": 52.38,
-      "amt": 50965.714,
-      "usd": 2933586,
-      "share_pct": 22.3,
-      "dist_pct": -9.24,
+      "price": 52.4,
+      "from": 52.26,
+      "to": 52.55,
+      "amt": 78865.562,
+      "usd": 4516631,
+      "share_pct": 36.8,
+      "dist_pct": -8.5,
       "lev": 10
      }
     ],
     "short_bands": [
      {
-      "price": 60.01,
-      "from": 59.86,
-      "to": 60.15,
-      "amt": 36922.73,
-      "usd": 2125272,
-      "share_pct": 27.0,
-      "dist_pct": 4.26,
+      "price": 58.84,
+      "from": 58.7,
+      "to": 58.99,
+      "amt": 24474.526,
+      "usd": 1401656,
+      "share_pct": 11.3,
+      "dist_pct": 2.74,
+      "lev": 50
+     },
+     {
+      "price": 59.99,
+      "from": 59.85,
+      "to": 60.13,
+      "amt": 64234.063,
+      "usd": 3678685,
+      "share_pct": 29.6,
+      "dist_pct": 4.75,
       "lev": 25
      },
      {
-      "price": 63.32,
-      "from": 63.17,
-      "to": 63.46,
-      "amt": 48859.029,
-      "usd": 2812326,
-      "share_pct": 35.7,
-      "dist_pct": 10.01,
-      "lev": 10
-     },
-     {
-      "price": 63.6,
-      "from": 63.46,
-      "to": 63.75,
-      "amt": 29799.203,
-      "usd": 1715242,
-      "share_pct": 21.8,
-      "dist_pct": 10.49,
+      "price": 63.43,
+      "from": 63.28,
+      "to": 63.57,
+      "amt": 64631.473,
+      "usd": 3701444,
+      "share_pct": 29.8,
+      "dist_pct": 10.76,
       "lev": 10
      }
     ],
@@ -752,22 +770,22 @@
  },
  "ratios": {
   "eth_btc": {
-   "value": 0.033195,
+   "value": 0.033019,
    "hi30": 0.033222,
    "lo30": 0.027603,
-   "chg30_pct": 18.57,
-   "ma20": 0.030848
+   "chg30_pct": 17.33,
+   "ma20": 0.031106
   },
   "sol_btc": {
-   "value": 0.001281,
+   "value": 0.001288,
    "hi30": 0.001318,
    "lo30": 0.001154,
-   "chg30_pct": 9.72,
-   "ma20": 0.001249
+   "chg30_pct": 11.62,
+   "ma20": 0.001253
   }
  },
  "upcoming": [],
  "today_events": [],
- "report_day": "2026-12-21",
- "message": "<b>Kaldıraç Gözlem Defteri · 21.12.2026</b>\n\n🟡 <b>Rejim</b>\n   BTC trend: Ayı, 200g ort. -32.6%\n   ETH trend: Ayı, 200g ort. -24.4%\n🟢 <b>Risk iştahı</b>\n🟢 <b>Pozisyon</b>\n   BTC: Temizlik (fiyat↓ OI↓) · pozisyonlanma dengeli\n   ETH: Temizlik (fiyat↓ OI↓) · pozisyonlanma dengeli\n🟢 <b>Altın & Makro</b>\n🟢 <b>Korelasyonlar</b>\n\nBTC OI 30.3K BTC (24s coin +1.5%, $ -3.1%) · L/S 2.09 · funding %0.009\nETH OI 687.2K ETH (24s coin +0.4%, $ -5.0%) · L/S 2.01 · funding %0.004\nAltın 3,678 (120g zirveden -21.7%) · WTI 81.25 · Brent 90.02\nVIX – · HY – · DXY 106.29 · Reel faiz –\n\n<b>Seviyeler · likidite olmayalım</b>\nBTC 46,421 · MA50 59,643 (-22.2%) · 20g 40,762–61,485 · ATR %5.3\n   Long: stop &lt;39,533 (−%14.8) → tavan 5x · Short: stop &gt;62,714 (+%35.1) → tavan 2x\nETH 1,541 · MA50 1,739 (-11.4%) · 20g 1,242–1,726 · ATR %5.8\n   Long: stop &lt;1,198 (−%22.3) → tavan 3x · Short: stop &gt;1,771 (+%14.9) → tavan 5x\n   BTC tahmini likidasyon: long ↓ 43,950 (25x), 41,364 (10x), 40,915 (10x) · short ↑ 46,647 (25x), 47,209 (25x), 49,907 (10x)\n   ETH tahmini likidasyon: long ↓ 1,473 (25x), 1,429 (25x), 1,381 (10x) · short ↑ 1,532 (25x), 1,603 (25x), 1,625 (10x)\n   Dün süpürülen bantlar: BTC long 45,691 (25x) → geri alındı · ETH long 1,523 (25x) → geri alındı · SOL short 61.34 (10x) → geri alındı\n   ETH/BTC 0.0332 (30g +18.6%, aralık 0.0276–0.0332)\n   <i>Tavan: bunun üstünde stoptan önce likide olursun. Boyutu kaldıraç değil risk belirler: işlem başı hesabın en fazla %1'i.</i>\n\n<b>Hisse planı</b>\nSpaceX 154.00 (+1.0%) · al 150 (-2.6%) · al 135 (-12.3%) · ekle↑ 180 (+16.9%)\nPlug Power 1.13 (+5.6%) · \nEos Energy 1.48 (+14.7%) · \nModerna 240.76 (-0.5%) · \nShopify 165.71 (-0.6%) · \nPalantir 204.26 (+4.9%) · \nZscaler 284.45 (+5.8%) · al 218 (-23.4%)\n⚠️ SpaceX (SPCX) alım seviyesine indi: 150 (gün dibi 148.48, kapanış 154.00). Planlı ekleme zamanı; tek seferde değil, parça parça.\n\nAlarm yok.\n\n<b>Altcoin izleme</b>\n• SOL long/short hesap oranı 2.77\n• DOGE long/short hesap oranı 2.63"
+ "report_day": "2026-12-22",
+ "message": "<b>Kaldıraç Gözlem Defteri · 22.12.2026</b>\n\n🟢 <b>Rejim</b>\n   BTC trend: Ayı, 200g ort. -34.5%\n   ETH trend: Ayı, 200g ort. -27.0%\n🟡 <b>Risk iştahı</b>\n🔴 <b>Pozisyon</b>\n   BTC: Yeni short (fiyat↓ OI↑) · long kalabalığı → çöküş riski\n   ETH: Temizlik (fiyat↓ OI↓) · long kalabalığı → çöküş riski\n🟢 <b>Altın & Makro</b>\n🔴 <b>Korelasyonlar</b>\n\nBTC OI 31.3K BTC (24s coin -1.4%, $ -0.9%) · L/S 2.71 · funding %0.004\nETH OI 663.4K ETH (24s coin -2.3%, $ -3.8%) · L/S 2.70 · funding %0.008\nAltın 3,636 (120g zirveden -22.6%) · WTI 81.94 · Brent 90.61\nVIX 17.39 · HY %3.65 · DXY 106.16 · Reel faiz %2.84\n\n<b>Seviyeler · likidite olmayalım</b>\nBTC 45,028 · MA50 58,977 (-23.6%) · 20g 40,762–60,729 · ATR %5.3\n   Long: stop &lt;39,565 (−%12.1) → tavan 6x · Short: stop &gt;61,926 (+%37.5) → tavan 2x\nETH 1,487 · MA50 1,723 (-13.7%) · 20g 1,242–1,698 · ATR %5.9\n   Long: stop &lt;1,198 (−%19.4) → tavan 4x · Short: stop &gt;1,742 (+%17.1) → tavan 4x\n   BTC tahmini likidasyon: long ↓ 43,965 (25x), 41,365 (10x), 40,913 (10x) · short ↑ 46,677 (25x), 47,129 (25x), 49,729 (10x)\n   ETH tahmini likidasyon: long ↓ 1,431 (50x), 1,406 (25x), 1,314 (10x) · short ↑ 1,578 (25x), 1,589 (10x), 1,603 (10x)\n   Dün süpürülen bantlar: ETH long 1,473 (25x) → geri alındı · ETH short 1,532 (25x) → geri alındı · SOL long 56.98 (25x) → geri alındı\n   ETH/BTC 0.0330 (30g +17.3%, aralık 0.0276–0.0332)\n   <i>Tavan: bunun üstünde stoptan önce likide olursun. Boyutu kaldıraç değil risk belirler: işlem başı hesabın en fazla %1'i.</i>\n\n<b>Hisse planı</b>\nSpaceX 151.77 (-1.4%) · al 150 (-1.2%) · al 135 (-11.0%) · ekle↑ 180 (+18.6%)\nPlug Power 1.12 (-0.9%) · \nEos Energy 1.39 (-6.1%) · \nModerna 245.66 (+2.0%) · \nShopify 173.65 (+4.8%) · \nPalantir 207.04 (+1.4%) · \nZscaler 286.19 (+0.6%) · al 218 (-23.8%)\n\n<b>Alarmlar</b>\n• ETH–Altın 30 günlük ortalamasından 2.2 std düşük (0.24)\n• BTC long/short hesap oranı 2.71 (&gt;2.5): kalabalık long&#x27;da\n• ETH long/short hesap oranı 2.70 (&gt;2.5): kalabalık long&#x27;da\n\n<b>Altcoin izleme</b>\n• SOL long/short hesap oranı 3.18\n• DOGE long/short hesap oranı 2.73\n• PUMP açık pozisyon 24 saatte coin bazında %16 düştü"
 }
