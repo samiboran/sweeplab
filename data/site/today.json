@@ -2,7 +2,7 @@
  "source": "Piyasa Hava Durumu",
  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
  "rules_version": "v1",
- "generated_at": "2026-12-22T13:00:17Z",
+ "generated_at": "2026-12-23T12:44:28Z",
  "license": "CC BY 4.0 (yalnızca kamu kaynaklı türetilmiş alanlar)",
  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — türetilmiş veri, CC BY 4.0",
  "schema_version": 1,
@@ -10,10 +10,10 @@
  "license_note": "Yalnızca görüntüleme: K1, K2, K3, D1 ve N1 kurallarının işaret/yön/değer alanları (lisanslı girdiler: ICE BofA, Nasdaq, ICE, Cboe) ve Yahoo kaynaklı altın/petrol yüzdeleri. Ayrıntı: veri.html",
  "status": "güncel",
  "mode": "live",
- "data_date": "2026-12-20",
- "publish_date": "2026-12-22",
- "compare_date": "2026-11-30",
- "last_good_date": "2026-12-20",
+ "data_date": "2026-12-21",
+ "publish_date": "2026-12-23",
+ "compare_date": "2026-12-01",
+ "last_good_date": "2026-12-21",
  "level": "YESIL",
  "level_word": "YEŞİL",
  "raw_score": 2,
@@ -21,10 +21,10 @@
  "raw_level": "YESIL",
  "level_held": false,
  "held_note": null,
- "headline": "22 Aralık 2026 — Makro hava: YEŞİL",
+ "headline": "23 Aralık 2026 — Makro hava: YEŞİL",
  "level_en": "GREEN",
  "held_note_en": null,
- "headline_en": "22 December 2026 — Macro weather: GREEN",
+ "headline_en": "23 December 2026 — Macro weather: GREEN",
  "groups": {
   "Likidite": {
    "points": 1,
@@ -53,10 +53,10 @@
    "group": "Likidite",
    "title": "Stablecoin arzı",
    "flag": 1,
-   "sentence": "Stablecoin arzı son 7 günde %0,7 azaldı; 20 günde %0,5 azaldı.",
+   "sentence": "Stablecoin arzı son 7 günde %0,7 azaldı; 20 günde %0,1 azaldı.",
    "title_en": "Stablecoin supply",
    "group_en": "Liquidity",
-   "sentence_en": "Stablecoin supply fell 0.7% over 7 days; fell 0.5% over 20 days."
+   "sentence_en": "Stablecoin supply fell 0.7% over 7 days; fell 0.1% over 20 days."
   },
   {
    "code": "L2",
@@ -73,10 +73,10 @@
    "group": "Likidite",
    "title": "Reel faiz",
    "flag": 0,
-   "sentence": "10 yıllık reel faiz %2,84; 20 günde 6 baz puan yükseldi.",
+   "sentence": "10 yıllık reel faiz %2,87; 20 günde 1 baz puan düştü.",
    "title_en": "Real yield",
    "group_en": "Liquidity",
-   "sentence_en": "10-year real yield 2.84%; it rose 6 bp over 20 days."
+   "sentence_en": "10-year real yield 2.87%; it fell 1 bp over 20 days."
   },
   {
    "code": "D1",
@@ -103,10 +103,10 @@
    "group": "Kredi / risk",
    "title": "Oynaklık (VIX)",
    "flag": 0,
-   "sentence": "VIX oynaklık endeksi 17,4: 18'in altında, sakin bölgede.",
+   "sentence": "VIX oynaklık endeksi 17,0: 18'in altında, sakin bölgede.",
    "title_en": "Volatility (VIX)",
    "group_en": "Credit / risk",
-   "sentence_en": "VIX volatility index 17.4: below 18, a calm zone."
+   "sentence_en": "VIX volatility index 17.0: below 18, a calm zone."
   },
   {
    "code": "K3",
@@ -123,66 +123,66 @@
    "group": "Nakde kaçış",
    "title": "Altın ve dolar",
    "flag": 0,
-   "sentence": "Altın 20 günde %0,3 yükseldi, dolar endeksi yükseldi.",
+   "sentence": "Altın 20 günde %0,2 yükseldi, dolar endeksi yükseldi.",
    "title_en": "Gold and dollar",
    "group_en": "Dash for cash",
-   "sentence_en": "Gold rose 0.3% over 20 days, the dollar index rose."
+   "sentence_en": "Gold rose 0.2% over 20 days, the dollar index rose."
   },
   {
    "code": "P1",
    "group": "Petrol",
    "title": "Petrol",
    "flag": 0,
-   "sentence": "Ham petrol (WTI) 20 günde %1,4 geriledi.",
+   "sentence": "Ham petrol (WTI) 20 günde %5,2 geriledi.",
    "title_en": "Oil",
    "group_en": "Oil",
-   "sentence_en": "Crude oil (WTI) fell 1.4% over 20 days."
+   "sentence_en": "Crude oil (WTI) fell 5.2% over 20 days."
   }
  ],
  "values": {
   "stables_7d_pct": -0.7,
   "netliq_20g_pct": 1.04,
-  "real10y": 2.84,
-  "real10y_20g_bp": 6,
+  "real10y": 2.87,
+  "real10y_20g_bp": -1,
   "dxy_20g_yon": "yükseldi",
   "hy_oas_20g_yon": "açıldı",
-  "vix": 17.4,
+  "vix": 17.0,
   "ndx_20g_yon": "yükseldi",
-  "gold_20g_pct": 0.3,
-  "wti_20g_pct": -1.4,
-  "stables_20g_pct": -0.5,
-  "wti_60g_pct": -21.3,
+  "gold_20g_pct": 0.2,
+  "wti_20g_pct": -5.2,
+  "stables_20g_pct": -0.1,
+  "wti_60g_pct": -20.7,
   "wti_60g_days": 58,
   "wti_base_near_peak": false
  },
  "trend": {
   "btc": {
    "state": "ayi",
-   "close": 46421.0,
-   "ma50": 59642.59,
-   "ma200": 68835.62,
-   "dist200_pct": -32.56,
-   "dist50_pct": -22.17
+   "close": 45028.1,
+   "ma50": 58976.98,
+   "ma200": 68741.52,
+   "dist200_pct": -34.5,
+   "dist50_pct": -23.65
   },
   "eth": {
    "state": "ayi",
-   "close": 1540.96,
-   "ma50": 1738.89,
-   "ma200": 2038.85,
-   "dist200_pct": -24.42,
-   "dist50_pct": -11.38
+   "close": 1486.77,
+   "ma50": 1723.14,
+   "ma200": 2037.43,
+   "dist200_pct": -27.03,
+   "dist50_pct": -13.72
   }
  },
  "inputs_asof": {
-  "stables": "2026-12-20",
+  "stables": "2026-12-21",
   "netliq": "2026-12-16",
-  "real10y": "2026-12-18",
-  "dxy": "2026-12-18",
-  "hy_oas": "2026-12-18",
-  "vix": "2026-12-18",
-  "ndx": "2026-12-18",
-  "gold": "2026-12-18",
-  "wti": "2026-12-18"
+  "real10y": "2026-12-21",
+  "dxy": "2026-12-21",
+  "hy_oas": "2026-12-21",
+  "vix": "2026-12-21",
+  "ndx": "2026-12-21",
+  "gold": "2026-12-21",
+  "wti": "2026-12-21"
  },
  "disclaimer": "Yatırım tavsiyesi değildir. Veriler bilgi amaçlıdır.",
  "answers": [
@@ -190,16 +190,16 @@
    "id": "hava",
    "q": "Bugün makro hava nasıl?",
    "a": [
-    "22 Aralık 2026 itibarıyla makro hava: YEŞİL.",
+    "23 Aralık 2026 itibarıyla makro hava: YEŞİL.",
     "Dokuz kuraldan 2 tanesi işaret veriyor (ham skor 2/9).",
-    "Veriler 20 Aralık 2026 kapanışına ait."
+    "Veriler 21 Aralık 2026 kapanışına ait."
    ]
   },
   {
    "id": "isaretler",
    "q": "Hangi kurallar işaret veriyor?",
    "a": [
-    "Stablecoin arzı son 7 günde %0,7 azaldı; 20 günde %0,5 azaldı.",
+    "Stablecoin arzı son 7 günde %0,7 azaldı; 20 günde %0,1 azaldı.",
     "Dolar endeksi 20 günde %1'den fazla yükseldi."
    ]
   },
@@ -214,8 +214,8 @@
    "id": "kripto",
    "q": "BTC ve ETH ortalamalara göre nerede?",
    "a": [
-    "BTC günlük kapanışı 46.421 $; 200 günlük ortalamanın %32,6 altında, 50 günlük ortalamanın %22,2 altında.",
-    "ETH günlük kapanışı 1.541 $; 200 günlük ortalamanın %24,4 altında, 50 günlük ortalamanın %11,4 altında."
+    "BTC günlük kapanışı 45.028 $; 200 günlük ortalamanın %34,5 altında, 50 günlük ortalamanın %23,6 altında.",
+    "ETH günlük kapanışı 1.487 $; 200 günlük ortalamanın %27,0 altında, 50 günlük ortalamanın %13,7 altında."
    ]
   },
   {
@@ -234,16 +234,16 @@
    "id": "hava",
    "q": "What is the macro weather today?",
    "a": [
-    "Macro weather as of 22 December 2026: GREEN.",
+    "Macro weather as of 23 December 2026: GREEN.",
     "2 of the nine rules give a signal (raw score 2/9).",
-    "Data as of the 20 December 2026 close."
+    "Data as of the 21 December 2026 close."
    ]
   },
   {
    "id": "isaretler",
    "q": "Which rules are signalling?",
    "a": [
-    "Stablecoin supply fell 0.7% over 7 days; fell 0.5% over 20 days.",
+    "Stablecoin supply fell 0.7% over 7 days; fell 0.1% over 20 days.",
     "The dollar index rose more than 1% over 20 days."
    ]
   },
@@ -258,8 +258,8 @@
    "id": "kripto",
    "q": "Where are BTC and ETH versus their averages?",
    "a": [
-    "BTC daily close $46,421; 32.6% below its 200-day average, 22.2% below its 50-day average.",
-    "ETH daily close $1,541; 24.4% below its 200-day average, 11.4% below its 50-day average."
+    "BTC daily close $45,028; 34.5% below its 200-day average, 23.6% below its 50-day average.",
+    "ETH daily close $1,487; 27.0% below its 200-day average, 13.7% below its 50-day average."
    ]
   },
   {
