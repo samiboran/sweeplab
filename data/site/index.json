@@ -4,7 +4,7 @@
  "source": "Piyasa Hava Durumu",
  "site_url": "https://samiboran.github.io/sweeplab/piyasa/",
  "docs": "https://samiboran.github.io/sweeplab/piyasa/veri.html",
- "generated_at": "2026-12-25T02:38:37Z",
+ "generated_at": "2026-12-25T12:42:57Z",
  "attribution": "Kaynak: Piyasa Hava Durumu (samiboran.github.io/sweeplab/piyasa) — türetilmiş veri, CC BY 4.0",
  "license": "karışık (alan düzeyinde; veri.html)",
  "base_url_now": "https://raw.githubusercontent.com/samiboran/sweeplab/data-feed/data/site/",
@@ -105,8 +105,8 @@
    "description": "Geçmiş haftalık baskılar.",
    "exists": true,
    "first": "2026-11-21",
-   "last": "2026-12-21",
-   "count": 10
+   "last": "2026-12-25",
+   "count": 11
   },
   {
    "path": "og.png",
