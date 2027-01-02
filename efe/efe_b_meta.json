@@ -1,15 +1,15 @@
 {
- "calisma": "2027-01-01T19:04:52Z",
+ "calisma": "2027-01-02T17:34:29Z",
  "efe_api": {
   "adres": "https://www.winningcircle.io/api/efe-yolda/okx",
-  "zaman": "2027-01-01T19:04:52Z",
+  "zaman": "2027-01-02T17:34:29Z",
   "http": 200,
   "satir": 112,
-  "yeni_satir": 28
+  "yeni_satir": 8
  },
- "veri_sonu": "2027-01-01 00:00:00",
+ "veri_sonu": "2027-01-02 00:00:00",
  "sembol": 913,
  "funding_sonu": "2026-12-31 16:00:00.001000",
- "yeni_sinyal": 101,
- "yeni_sonuc": 99
+ "yeni_sinyal": 39,
+ "yeni_sonuc": 42
 }
